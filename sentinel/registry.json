@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T11:40:33Z",
+ "maj": "2026-11-28T18:35:16Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -381,6 +381,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-28T18:35:16Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -707,6 +718,27 @@
     "rag"
    ],
    "vu": "2026-11-28T11:40:33Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "ddb6ea6b12734048",
+   "titre": "arbigenix/syntara",
+   "url": "https://github.com/arbigenix/syntara",
+   "source": "GitHub",
+   "resume": "VEXELYN — local-first autonomous AI workspace: agents, missions, workflows, tools and a security boundary that does not trust the model.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-11-28T18:35:16Z",
    "statut": "candidat"
   },
   {
@@ -1629,6 +1661,64 @@
     "workflow"
    ],
    "vu": "2026-11-28T10:41:20Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b3d1b9dcfe428101",
+   "titre": "vaishzz-18/course-project-notes-assignment-organizer-app",
+   "url": "https://github.com/vaishzz-18/course-project-notes-assignment-organizer-app",
+   "source": "GitHub",
+   "resume": "Autonomous multi-agent academic intelligence platform built with FastAPI, React, LangGraph, and FastMCP. Features 7 specialized agents, vector RAG, and human-in-the-loop rubric grading.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-11-28T18:35:16Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a4be224659250afa",
+   "titre": "Jeuners/local-rag-injection-filter",
+   "url": "https://github.com/Jeuners/local-rag-injection-filter",
+   "source": "GitHub",
+   "resume": "Local knowledge service for autonomous AI agents that checks retrieved text before the model sees it (injection filter, reference framing). Archived public fork, not maintained.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-11-28T18:35:16Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c4128fa2e165b2ed",
+   "titre": "AI45Lab/OpenART",
+   "url": "https://github.com/AI45Lab/OpenART",
+   "source": "GitHub",
+   "resume": "OpenART is an open-source framework designed to evaluate the safety and robustness of autonomous AI agents in dynamic, long-horizon, and stateful environments. It stress-tests agent runtimes against multi-step state poisoning, privilege esc",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "tool-use"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-28T18:35:16Z",
    "statut": "candidat"
   },
   {
@@ -3950,74 +4040,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-27T10:33:54Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "3bfeab0f18fe898a",
-   "titre": "haoit/agentic-autopentest",
-   "url": "https://github.com/haoit/agentic-autopentest",
-   "source": "GitHub",
-   "resume": "Autonomous AI penetration-testing skill for coding agents (Claude Code, Cursor, Copilot, Codex, Windsurf, Cline, Gemini, Aider) — proof-gated OWASP Web + API findings",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T10:33:54Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "dec29011dc63a5d9",
-   "titre": "stagewise-io/klex",
-   "url": "https://github.com/stagewise-io/klex",
-   "source": "GitHub",
-   "resume": "Meet Klex Bots - Your own team of digital coworkers. Fully autonomous agents that work like your team does. Self-hostable and model-agnostic.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T10:33:54Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e26fd385451fcab1",
-   "titre": "extremespecification/xs",
-   "url": "https://github.com/extremespecification/xs",
-   "source": "GitHub",
-   "resume": "Extreme Specification: a method for autonomous programming. People specify; agents build, verify and integrate.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T10:49:36Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0db2cabdacc4873f",
-   "titre": "MachinaIO/SigabaNeo",
-   "url": "https://github.com/MachinaIO/SigabaNeo",
-   "source": "GitHub",
-   "resume": "Autonomous cryptographic research, from cryptanalysis to optimization. Untrusted AI agents design, prove and attack; a deterministic Lean harness verifies everything.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T10:49:36Z",
    "statut": "candidat"
   }
  ],
