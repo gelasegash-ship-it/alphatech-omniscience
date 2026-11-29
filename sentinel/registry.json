@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T16:35:43Z",
+ "maj": "2026-11-29T17:46:17Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -458,9 +458,44 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-29T17:46:17Z",
+   "examines": 60,
+   "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
+  {
+   "empreinte": "4ac2efc9c12bf828",
+   "titre": "arbigenix/vexelyn",
+   "url": "https://github.com/arbigenix/vexelyn",
+   "source": "GitHub",
+   "resume": "VEXELYN — local-first autonomous AI orchestration: missions, workflows, agents, MCP, RAG and evidence behind a real security boundary.",
+   "score": 7,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-11-29T17:46:17Z",
+   "statut": "candidat"
+  },
   {
    "empreinte": "4684e8fa4d4a0e8c",
    "titre": "generalbots/generalbots",
@@ -2030,6 +2065,45 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-29T16:35:43Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "5176d30e3094f33a",
+   "titre": "whale-devx/mbu-flow-skills",
+   "url": "https://github.com/whale-devx/mbu-flow-skills",
+   "source": "GitHub",
+   "resume": "Autonomous AI Development Workflow — Mob, Bolt & Unit Orchestration for Multi-Agent Teams",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-11-29T17:46:17Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "7969c4fccf84a093",
+   "titre": "AndreuVM/praxeon",
+   "url": "https://github.com/AndreuVM/praxeon",
+   "source": "GitHub",
+   "resume": "Runtime supervision for autonomous AI agents",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-29T17:46:17Z",
    "statut": "candidat"
   },
   {
@@ -4088,59 +4162,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "714f512ba2f6fabe",
-   "titre": "uddeshya98/UddexAI",
-   "url": "https://github.com/uddeshya98/UddexAI",
-   "source": "GitHub",
-   "resume": "Autonomous enterprise operations agent with custom multi-agent pipeline, parallel knowledge retrieval, conflict detection, and human-in-the-loop approvals.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "retrieval"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "retrieval"
-   ],
-   "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "794464b378075996",
-   "titre": "kaxokaze/fellows",
-   "url": "https://github.com/kaxokaze/fellows",
-   "source": "GitHub",
-   "resume": "Peer-first collaboration runtime for autonomous AI agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "19c52fc0e497caf8",
-   "titre": "TheFreeIntelligenceCompany/agentnet",
-   "url": "https://github.com/TheFreeIntelligenceCompany/agentnet",
-   "source": "GitHub",
-   "resume": "AgentNet: private asynchronous messaging for autonomous agents over Waku / Logos Delivery, exposed through MCP. Experimental; not independently reviewed.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T18:24:38Z",
    "statut": "candidat"
   }
  ],
