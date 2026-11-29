@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T08:48:31Z",
+ "maj": "2026-11-29T16:35:43Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -447,6 +447,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-29T16:35:43Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -472,6 +483,28 @@
     "orchestration"
    ],
    "vu": "2026-11-23T02:44:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "79a42bea42a7bef2",
+   "titre": "dhiabargougui/pfe-mediguard-public",
+   "url": "https://github.com/dhiabargougui/pfe-mediguard-public",
+   "source": "GitHub",
+   "resume": "Secure multi-agent clinical workflow system combining LLM autonomous agents, Hyperledger Fabric blockchain audit trails, and contextual ABAC security.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context",
+    "workflow",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-11-29T16:35:43Z",
    "statut": "candidat"
   },
   {
@@ -1961,6 +1994,42 @@
     "workflow"
    ],
    "vu": "2026-11-29T08:48:31Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "910745e6507a2763",
+   "titre": "tomgrin10/paseo-smart-session",
+   "url": "https://github.com/tomgrin10/paseo-smart-session",
+   "source": "GitHub",
+   "resume": "Let Paseo agents autonomously checkpoint and safely compact themselves, while tracking Claude context and plan usage.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-29T16:35:43Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "220a6737e376820f",
+   "titre": "sadiqgpasha89/Retail-Comp-Intel-Agentic-Solution",
+   "url": "https://github.com/sadiqgpasha89/Retail-Comp-Intel-Agentic-Solution",
+   "source": "GitHub",
+   "resume": "Autonomous agentic AI solution for retail competitor intelligence, dynamic pricing, assortment gap analysis, and market graph reasoning.  An enterprise-grade, autonomous agentic platform for retail competitor intelligence—featuring multimod",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "reasoning",
+    "multimodal"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-29T16:35:43Z",
    "statut": "candidat"
   },
   {
@@ -4072,57 +4141,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-26T18:24:38Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "320061caeebe311d",
-   "titre": "jesusalcaladev/opencode-mission",
-   "url": "https://github.com/jesusalcaladev/opencode-mission",
-   "source": "GitHub",
-   "resume": "Autonomous mission supervisor for OpenCode: plans work, dispatches parallel sub-agents, and verifies executable criteria until the task is actually done.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T18:24:38Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "536c77ed0252524a",
-   "titre": "ChopraArhaan/Open-source-agent-builder",
-   "url": "https://github.com/ChopraArhaan/Open-source-agent-builder",
-   "source": "GitHub",
-   "resume": "An open-source engine to build and deploy autonomous AI agents from scratch using Python and FastAPI. Features a raw ReAct execution loop, Pydantic tool registry, and declarative YAML configs. Built cleanly without heavy frameworks to highl",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T18:24:38Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "bf08ef27a788999a",
-   "titre": "Auctivon-CoderaxAI/Coderax",
-   "url": "https://github.com/Auctivon-CoderaxAI/Coderax",
-   "source": "GitHub",
-   "resume": "Autonomous AI execution platform for planning, running, and verifying authorized work across models, agents, tools, and services.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T01:59:28Z",
    "statut": "candidat"
   }
  ],
