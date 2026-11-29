@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T07:46:24Z",
+ "maj": "2026-11-29T08:48:31Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -436,6 +436,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-29T08:48:31Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -828,6 +839,29 @@
     "memory"
    ],
    "vu": "2026-11-29T07:46:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "fca2bc3cd5c1c917",
+   "titre": "TAMBESANTOSH077/Python-Autonomous-AI-Agent-Python-FastAPI-OpenAI-Gemini-API-LangGraph-LangChain-Docker",
+   "url": "https://github.com/TAMBESANTOSH077/Python-Autonomous-AI-Agent-Python-FastAPI-OpenAI-Gemini-API-LangGraph-LangChain-Docker",
+   "source": "GitHub",
+   "resume": "Developed an autonomous AI agent that plans and executes multi-step tasks from user requests.   • Integrated LangGraph and LangChain for workflow orchestration, tool calling, and memory.   • Built scalable APIs with FastAPI and automated .d",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-11-29T08:48:31Z",
    "statut": "candidat"
   },
   {
@@ -1886,6 +1920,47 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-29T07:46:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "57dc5b9e56323822",
+   "titre": "lemonstraw025/redboy",
+   "url": "https://github.com/lemonstraw025/redboy",
+   "source": "GitHub",
+   "resume": "Autonomous AI software engineering agent that takes GitHub issues from task planning to verified pull requests using LangGraph, MCP tools, Docker sandboxing, iterative code execution, automated testing, and mutation-testing evaluation.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "evaluation",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "sandbox"
+   ],
+   "vu": "2026-11-29T08:48:31Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a540c510f4f0460c",
+   "titre": "PKBAJPAI12/AutonomIQ---Autonomous-Intelligence-Workflow-Execution",
+   "url": "https://github.com/PKBAJPAI12/AutonomIQ---Autonomous-Intelligence-Workflow-Execution",
+   "source": "GitHub",
+   "resume": "Represents AI agents that understand goals, make decisions, and execute tasks.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-11-29T08:48:31Z",
    "statut": "candidat"
   },
   {
@@ -4047,59 +4122,6 @@
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
-   "vu": "2026-11-27T01:59:28Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9d95a585673b782a",
-   "titre": "itsoumya-d/certiflow-ai",
-   "url": "https://github.com/itsoumya-d/certiflow-ai",
-   "source": "GitHub",
-   "resume": "AI-powered compliance automation platform — autonomous agents verify SOC 2, ISO 27001 controls 24/7",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T01:59:28Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ccc1bf0378def9e4",
-   "titre": "heymegabyte/agent-skills",
-   "url": "https://github.com/heymegabyte/agent-skills",
-   "source": "GitHub",
-   "resume": "Agent Skills — agent-neutral autonomous product-building OS for 32+ AI coding tools. 23 skill categories · 28 agents · 149 reference docs · 37 platform variants. One-line prompts → deployed products on Cloudflare Workers.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T01:59:28Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "65d2406b711a5bd4",
-   "titre": "Trixxy98/FINMIND---Autonomous-AI-Financial-Behavior-Sandbox-",
-   "url": "https://github.com/Trixxy98/FINMIND---Autonomous-AI-Financial-Behavior-Sandbox-",
-   "source": "GitHub",
-   "resume": "FINMIND is a controlled experimental platform that grants an AI agent autonomy to manage simulated financial resources and records what it actually attempts to do. ",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "sandbox"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "sandbox"
-   ],
    "vu": "2026-11-27T01:59:28Z",
    "statut": "candidat"
   }
