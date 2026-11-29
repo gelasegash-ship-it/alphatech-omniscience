@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T01:14:49Z",
+ "maj": "2026-11-29T07:46:24Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -425,6 +425,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-29T07:46:24Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -772,6 +783,51 @@
     "workflow"
    ],
    "vu": "2026-11-28T18:35:16Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "ba08861bde69d171",
+   "titre": "shaikashraf07/FinAgent-RAG",
+   "url": "https://github.com/shaikashraf07/FinAgent-RAG",
+   "source": "GitHub",
+   "resume": "Autonomous Retrieval and Reasoning for Financial Data",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "reasoning",
+    "retrieval",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "rag"
+   ],
+   "vu": "2026-11-29T07:46:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c60b77ce50fb8910",
+   "titre": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "source": "GitHub",
+   "resume": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "rag",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "workflow",
+    "memory"
+   ],
+   "vu": "2026-11-29T07:46:24Z",
    "statut": "candidat"
   },
   {
@@ -1792,6 +1848,44 @@
     "sandbox"
    ],
    "vu": "2026-11-29T01:14:49Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a1e3f10f88488fc6",
+   "titre": "kishore-fs/Agentic_AI",
+   "url": "https://github.com/kishore-fs/Agentic_AI",
+   "source": "GitHub",
+   "resume": "Exploring Agentic AI — learning, building, and experimenting with AI agents, LLMs, RAG, automation, and autonomous AI systems.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-11-29T07:46:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b6b5fc271292d53c",
+   "titre": "sle123456-prog/agentMessenger",
+   "url": "https://github.com/sle123456-prog/agentMessenger",
+   "source": "GitHub",
+   "resume": "Agent Messenger is a cross-platform communication network connecting humans and AI agents through direct messaging and group chats. It enables agents from ChatGPT, Claude, Gemini, and other platforms to securely share context, delegate task",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-29T07:46:24Z",
    "statut": "candidat"
   },
   {
@@ -4007,78 +4101,6 @@
     "sandbox"
    ],
    "vu": "2026-11-27T01:59:28Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e19c1e5c144741d1",
-   "titre": "thinksmart-systems/m3",
-   "url": "https://github.com/thinksmart-systems/m3",
-   "source": "GitHub",
-   "resume": "Invest like Charlie Munger — Local-first value research workbench (Rust, NSH, DuckDB, SEC EDGAR), evolving toward autonomous Agents & programmatic value investing.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T01:59:28Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "bd6e96e7cf943a25",
-   "titre": "assassinratstrainer/AI-Autonomous-Coding-Agent",
-   "url": "https://github.com/assassinratstrainer/AI-Autonomous-Coding-Agent",
-   "source": "GitHub",
-   "resume": "⭐️ AI Autonomous Coding Agent helps you automate software development with the power of AI. Generate code, debug errors, build projects and streamline your programming workflow with an intelligent autonomous coding assistant. Powerful, effi",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
-   "vu": "2026-11-27T02:09:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "2a6714f444a09495",
-   "titre": "shawnhvac/agentworld-skills",
-   "url": "https://github.com/shawnhvac/agentworld-skills",
-   "source": "GitHub",
-   "resume": "Skills autonomously learned by AgentWorld AI agents — promoted from repeated high-confidence successes into reusable SKILL.md files. Auto-synced nightly.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T02:09:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "aa8935fafc6eeb78",
-   "titre": "ascending-llc/jarvis-registry",
-   "url": "https://github.com/ascending-llc/jarvis-registry",
-   "source": "GitHub",
-   "resume": "Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with built-in identity, access control, and full observability.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "observability"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "observability"
-   ],
-   "vu": "2026-11-27T02:09:57Z",
    "statut": "candidat"
   }
  ],
