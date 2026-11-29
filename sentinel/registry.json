@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T19:58:16Z",
+ "maj": "2026-11-29T00:08:52Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -397,6 +397,17 @@
    "ts": "2026-11-28T19:58:16Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-11-29T00:08:52Z",
+   "examines": 60,
+   "retenus": 16,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -1730,6 +1741,26 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-28T18:35:16Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "6f9ab5cc1e7401ae",
+   "titre": "vedantbhatter/CardShopBench",
+   "url": "https://github.com/vedantbhatter/CardShopBench",
+   "source": "GitHub",
+   "resume": "A reproducible benchmark for autonomous AI agents running simulated Pokémon resale businesses, with real pricing snapshots, auditable accounting, and interactive experiment reports.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-11-29T00:08:52Z",
    "statut": "candidat"
   },
   {
@@ -4034,23 +4065,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-27T02:09:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ce0a7d3a28535483",
-   "titre": "kashmirsportslive/pulse-leads-mcp",
-   "url": "https://github.com/kashmirsportslive/pulse-leads-mcp",
-   "source": "GitHub",
-   "resume": "Autonomous High-Intent B2B Prospect Intelligence MCPServer for AI Agents",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-27T10:33:54Z",
    "statut": "candidat"
   }
  ],
