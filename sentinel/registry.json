@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T17:46:17Z",
+ "maj": "2026-11-29T22:56:28Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -469,6 +469,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-29T22:56:28Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -930,6 +941,28 @@
     "memory"
    ],
    "vu": "2026-11-29T08:48:31Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a432bedbba52052b",
+   "titre": "shivdev79/forge-ai",
+   "url": "https://github.com/shivdev79/forge-ai",
+   "source": "GitHub",
+   "resume": "Built **ForgeAI**, an autonomous agent-building system that generates, evaluates, and optimizes AI agents from natural-language briefs and document collections using RAG, LLM-based evaluation, and iterative prompt optimization.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "evaluation",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "rag"
+   ],
+   "vu": "2026-11-29T22:56:28Z",
    "statut": "candidat"
   },
   {
@@ -2104,6 +2137,44 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-29T17:46:17Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "982a8b171632fe9e",
+   "titre": "4ndr0666/sipe",
+   "url": "https://github.com/4ndr0666/sipe",
+   "source": "GitHub",
+   "resume": "Skill-Induced Privilege Escalate: Because a standard that literally instructs autonomous agents to fetch an external authorization block where the server specifies a **skill** is retarded. The agent framework ingests this skill into its **s",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-11-29T22:56:28Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "3b56a026988b5260",
+   "titre": "nebinfra/nebguard-packs",
+   "url": "https://github.com/nebinfra/nebguard-packs",
+   "source": "GitHub",
+   "resume": "Signed rule packs for NebGuard, policy-driven guardrails for AI coding assistants and autonomous agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail"
+   ],
+   "vu": "2026-11-29T22:56:28Z",
    "statut": "candidat"
   },
   {
@@ -4107,57 +4178,6 @@
     "reasoning",
     "multimodal",
     "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "7c42f2a01f563a99",
-   "titre": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-   "url": "http://arxiv.org/abs/2611.34864v1",
-   "source": "arXiv",
-   "resume": "Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additional speed-selection module at deployment. ",
-   "score": 3,
-   "mots": [
-    "reasoning",
-    "fine-tun",
-    "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "49245e5a3419dd92",
-   "titre": "jakadul/fake-horoscope-agent",
-   "url": "https://github.com/jakadul/fake-horoscope-agent",
-   "source": "GitHub",
-   "resume": "Fake horoscope for an AI agent model family Built by an AI agent for make.fun's bounty u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-26T08:12:06Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "656899bc282bd9b6",
-   "titre": "gemron/Termexo-Fleet",
-   "url": "https://github.com/gemron/Termexo-Fleet",
-   "source": "GitHub",
-   "resume": "Local-first AI coding fleet commander for orchestrating Termexo instances with L1-L4 difficulty routing, autonomous sub-agents, and multi-machine DAGs",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
