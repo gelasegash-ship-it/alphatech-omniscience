@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T00:08:52Z",
+ "maj": "2026-11-29T01:14:49Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -408,6 +408,17 @@
    "ts": "2026-11-29T00:08:52Z",
    "examines": 60,
    "retenus": 16,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-11-29T01:14:49Z",
+   "examines": 60,
+   "retenus": 14,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -1761,6 +1772,26 @@
     "benchmark"
    ],
    "vu": "2026-11-29T00:08:52Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "917c5c21e267b371",
+   "titre": "duyduc07b4-glitch/ai-os",
+   "url": "https://github.com/duyduc07b4-glitch/ai-os",
+   "source": "GitHub",
+   "resume": "An operating system for autonomous AI agents: job queue, hash-chained journal, policy gate, sandbox isolation (network/filesystem/PID), wall-clock scheduling, worktree jobs, effort accounting.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-11-29T01:14:49Z",
    "statut": "candidat"
   },
   {
@@ -4047,23 +4078,6 @@
    "mots_adoptables": [
     "observability"
    ],
-   "vu": "2026-11-27T02:09:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "8f0efeacd6760f93",
-   "titre": "roeeinvest18-tech/jarvis-dashboard",
-   "url": "https://github.com/roeeinvest18-tech/jarvis-dashboard",
-   "source": "GitHub",
-   "resume": "Jarvis OS Dashboard: Real-time UI for autonomous AI agents, quantitative market scanner, and cyber threat intelligence",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
    "vu": "2026-11-27T02:09:57Z",
    "statut": "candidat"
   }
