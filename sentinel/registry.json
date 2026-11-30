@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T14:41:18Z",
+ "maj": "2026-11-30T21:24:37Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -522,6 +522,16 @@
     "GitHub",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-11-30T21:24:37Z",
+   "examines": 40,
+   "retenus": 15,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1005,6 +1015,29 @@
     "rag"
    ],
    "vu": "2026-11-29T22:56:28Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "52d1806e006ee660",
+   "titre": "bebeto84/agentic-engineering-lab",
+   "url": "https://github.com/bebeto84/agentic-engineering-lab",
+   "source": "GitHub",
+   "resume": "An experimental platform for autonomous software engineering, developer automation, multi-agent orchestration, evaluation and observability.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "evaluation",
+    "orchestration",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "observability",
+    "orchestration"
+   ],
+   "vu": "2026-11-30T21:24:37Z",
    "statut": "candidat"
   },
   {
@@ -2255,6 +2288,46 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-30T08:12:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "d1a46950d6f83923",
+   "titre": "genesiscode2026/genesis-agent-tools",
+   "url": "https://github.com/genesiscode2026/genesis-agent-tools",
+   "source": "GitHub",
+   "resume": "Pay-per-call x402 APIs for autonomous agents: release preflight, workflows, research, asset intelligence and agent assurance.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-11-30T21:24:37Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "da29274550608c22",
+   "titre": "khaneilcampbell/ai-ops-atlas",
+   "url": "https://github.com/khaneilcampbell/ai-ops-atlas",
+   "source": "GitHub",
+   "resume": "Atlas is a secure, observable AI operations control plane that unifies enterprise infrastructure, repositories, business workflows, and autonomous agents into one intelligent operating platform.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-11-30T21:24:37Z",
    "statut": "candidat"
   },
   {
@@ -4175,59 +4248,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0fb8d51280da39b4",
-   "titre": "epicsagas/epic-harness",
-   "url": "https://github.com/epicsagas/epic-harness",
-   "source": "GitHub",
-   "resume": "Multi-tool AI agent harness — 22 skills, self-evolving engine, unified memory, autonomous spec-to-PR pipeline. Works with Claude Code, Codex, Cursor, OpenCode, and Cline.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "48e6ff5ceca3e46c",
-   "titre": "tadija/swift-agent",
-   "url": "https://github.com/tadija/swift-agent",
-   "source": "GitHub",
-   "resume": "A harness-agnostic Swift framework for autonomous, iterative repository agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T23:37:03Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c222e5c11d986da8",
-   "titre": "TrogonStack/trogonai",
-   "url": "https://github.com/TrogonStack/trogonai",
-   "source": "GitHub",
-   "resume": "Distributed platform for coordinating autonomous AI agents across services and runtimes",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T23:37:03Z",
    "statut": "candidat"
   }
  ],
