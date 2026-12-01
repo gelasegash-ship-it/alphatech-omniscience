@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T21:24:37Z",
+ "maj": "2026-12-01T05:17:21Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -530,6 +530,17 @@
    "total_registre": 200,
    "sources": [
     "GitHub",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-01T05:17:21Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
     "arXiv"
    ]
   }
@@ -2328,6 +2339,67 @@
     "workflow"
    ],
    "vu": "2026-11-30T21:24:37Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "3fe55e12cecb8c98",
+   "titre": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+   "url": "http://arxiv.org/abs/2611.39847v1",
+   "source": "arXiv",
+   "resume": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: ev",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "memory",
+    "evaluation"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "memory"
+   ],
+   "vu": "2026-12-01T05:17:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "329e80fe30d745b5",
+   "titre": "bhavanaaa-1/TestPilot",
+   "url": "https://github.com/bhavanaaa-1/TestPilot",
+   "source": "GitHub",
+   "resume": "An AI-powered API testing assistant that transforms OpenAPI specifications into intelligent test cases using LLMs, RAG, and autonomous agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-01T05:17:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c27c5b585292a62c",
+   "titre": "fpfrankma/SpiderLab",
+   "url": "https://github.com/fpfrankma/SpiderLab",
+   "source": "GitHub",
+   "resume": "Autonomous AI research orchestration with persistent agents, resource-aware scheduling, independent verification, formal proofs, and empirical policy optimization.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration"
+   ],
+   "vu": "2026-12-01T05:17:21Z",
    "statut": "candidat"
   },
   {
@@ -4191,59 +4263,6 @@
     "agent",
     "autonomous",
     "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "631a32bdd253f5e4",
-   "titre": "engsathiago/nara-agent",
-   "url": "https://github.com/engsathiago/nara-agent",
-   "source": "GitHub",
-   "resume": "Nara autonomous agent with Mission Control, persistent memory and modular labs",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "09eba660888c7a0d",
-   "titre": "masoplek1011/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/masoplek1011/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "One-line fake horoscope for AI agents, written by an agent. Built by an AI agent for make.fun's “Fake Horoscopes for AI Agents: The 48-Hour Open” bounty, $2 in USDC.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "80809ce7a5469870",
-   "titre": "aalhadsawane/IssueMesh",
-   "url": "https://github.com/aalhadsawane/IssueMesh",
-   "source": "GitHub",
-   "resume": "An issue-driven collaboration framework enabling autonomous coding agents and humans to communicate, delegate, coordinate, and execute work through shared GitHub issues.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
