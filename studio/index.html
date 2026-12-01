@@ -1,0 +1,282 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STUDIO — filmer, monter, publier</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#08090d;color:#eef1f6;font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px 14px 60px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+h1{font-size:15px;letter-spacing:.18em;color:#ffb347;font-weight:800}
+.badge{font-size:10px;letter-spacing:.12em;color:#8b93a7;border:1px solid #232838;padding:3px 7px;border-radius:20px}
+.carte{background:#0e1119;border:1px solid #1c2233;border-radius:14px;padding:13px;margin-bottom:12px}
+h2{font-size:12px;letter-spacing:.14em;color:#7c8aa5;margin-bottom:9px;font-weight:700}
+label{display:block;font-size:12px;color:#98a2b8;margin:8px 0 4px}
+input,textarea,select{width:100%;padding:10px;border-radius:10px;border:1px solid #232b3d;background:#080a10;color:#eef1f6;font:inherit}
+textarea{min-height:64px;resize:vertical}
+button{padding:11px 13px;border-radius:11px;border:0;background:#ffb347;color:#1a1205;font-weight:800;font-size:13px;margin-top:9px;width:100%}
+button.sec{background:#151a26;color:#cfd6e6;border:1px solid #232b3d}
+button:disabled{opacity:.45}
+video,canvas{width:100%;border-radius:12px;background:#000;display:block}
+canvas{max-height:52vh;object-fit:contain}
+.ligne{display:flex;gap:8px}.ligne>*{flex:1}
+.note{font-size:11.5px;color:#7c8aa5;margin-top:8px;line-height:1.45}
+.ok{color:#4ade80}.ko{color:#f87171}
+.res{font-size:12px;color:#b9c2d4;margin-top:8px;white-space:pre-wrap;font-family:ui-monospace,monospace}
+</style></head><body>
+<header><h1>STUDIO</h1><span class="badge">filmer · monter · publier</span></header>
+
+<div class="carte">
+  <h2>1 · LA SOURCE</h2>
+  <div class="ligne">
+    <button id="cam" class="sec">Ouvrir la caméra</button>
+    <button id="stop" class="sec" disabled>Arrêter</button>
+  </div>
+  <label>ou importer une vidéo de l'appareil</label>
+  <input id="fichier" type="file" accept="video/*">
+  <video id="apercu" playsinline muted style="margin-top:10px;display:none"></video>
+  <div id="etatSrc" class="note">Aucune source chargée.</div>
+</div>
+
+<div class="carte">
+  <h2>2 · LA CONSIGNE</h2>
+  <textarea id="consigne">Un réel de 20 secondes, format vertical, accroche forte au début, sous-titres lisibles, fin nette.</textarea>
+  <div class="ligne">
+    <div><label>Durée max (s)</label><input id="duree" type="number" value="20" min="3" max="180"></div>
+    <div><label>Format</label><select id="format"><option value="9:16">9:16 Réels</option><option value="1:1">1:1 carré</option><option value="16:9">16:9 paysage</option></select></div>
+  </div>
+  <label>Texte à incruster (une ligne par écran)</label>
+  <textarea id="textes">Nous codons le futur
+Brazzaville, Congo
+WhatsApp 05 33 43 719</textarea>
+  <div class="ligne">
+    <div><label>Vitesse</label><select id="vitesse"><option value="1">Normale</option><option value="1.15">+15 %</option><option value="1.3">+30 %</option></select></div>
+    <div><label>Fondu</label><select id="fondu"><option value="0.6">0,6 s</option><option value="0">Aucun</option><option value="1">1 s</option></select></div>
+  </div>
+  <button id="monter">Monter automatiquement</button>
+  <div id="etatMontage" class="note">Le montage se fait ici, dans l'appareil, sans envoi sur un serveur.</div>
+  <canvas id="scene" style="margin-top:10px;display:none"></canvas>
+</div>
+
+<div class="carte">
+  <h2>3 · L'EXPORT</h2>
+  <div class="ligne">
+    <button id="exporter">Exporter la vidéo</button>
+    <button id="relire" class="sec">Relire</button>
+  </div>
+  <div id="etatExport" class="note">Le fichier sort en WebM, format accepté par Facebook, Instagram et LinkedIn. TikTok préfère MP4 : je le convertis au moment de la publication.</div>
+  <video id="resultat" playsinline controls style="margin-top:10px;display:none"></video>
+</div>
+
+<div class="carte">
+  <h2>4 · LA LÉGENDE</h2>
+  <label>Réseau</label>
+  <select id="reseau"><option value="facebook">Facebook</option><option value="instagram">Instagram</option><option value="linkedin">LinkedIn</option><option value="tiktok">TikTok</option></select>
+  <button id="legende" class="sec">Générer la légende</button>
+  <div id="sortieLegende" class="res"></div>
+  <button id="copier" class="sec">Copier la légende</button>
+</div>
+
+<div class="carte">
+  <h2>5 · LA PUBLICATION</h2>
+  <div class="note">Rien ne part sans ton accord écrit. Les réseaux à ajouter se cochent ici ; ceux qui ne sont pas connectés restent en préparation.</div>
+  <div id="reseaux"></div>
+  <label>Saisis JE CONFIRME pour armer l'envoi</label>
+  <input id="confirme" placeholder="JE CONFIRME">
+  <button id="armer" class="sec">Préparer l'envoi</button>
+  <div id="etatPub" class="res"></div>
+  <div class="note">Pour l'instant l'envoi réel se fait par moi : tu m'envoies le fichier exporté et la légende, je publie avec les jetons des comptes. Le bouton prépare le paquet exact, il ne publie pas seul.</div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var source = null, sourceUrl = null, enregistreur = null, fluxCam = null, sortie = null;
+
+  function dire(el, txt, bon) { var e = $(el); e.textContent = txt; e.className = "note " + (bon === true ? "ok" : bon === false ? "ko" : ""); }
+
+  /* ---------- 1. source ---------- */
+  $("cam").onclick = function () {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      dire("etatSrc", "Ce navigateur ne donne pas accès à la caméra. Importe un fichier à la place.", false); return;
+    }
+    if (!window.MediaRecorder) { dire("etatSrc", "Ce navigateur ne sait pas enregistrer la vidéo. Importe un fichier.", false); return; }
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment", width: 1280, height: 720 }, audio: true })
+      .then(function (flux) {
+        fluxCam = flux;
+        var v = $("apercu"); v.style.display = "block"; v.srcObject = flux; v.muted = true; v.play();
+        var morceaux = [];
+        try { enregistreur = new MediaRecorder(flux, { mimeType: MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm" }); }
+        catch (e) { dire("etatSrc", "Enregistrement impossible ici : " + e.message, false); return; }
+        enregistreur.ondataavailable = function (e) { if (e.data && e.data.size) morceaux.push(e.data); };
+        enregistreur.onstop = function () {
+          var b = new Blob(morceaux, { type: "video/webm" });
+          if (sourceUrl) URL.revokeObjectURL(sourceUrl);
+          sourceUrl = URL.createObjectURL(b); source = b;
+          $("apercu").srcObject = null; $("apercu").src = sourceUrl; $("apercu").style.display = "block"; $("apercu").muted = false;
+          dire("etatSrc", "Séquence enregistrée : " + (b.size / 1048576).toFixed(1) + " Mo. Prête à monter.", true);
+          $("stop").disabled = true;
+        };
+        enregistreur.start(); $("stop").disabled = false;
+        dire("etatSrc", "Enregistrement en cours… appuie sur Arrêter.", true);
+      })
+      .catch(function (e) { dire("etatSrc", "Caméra refusée ou indisponible : " + e.message, false); });
+  };
+  $("stop").onclick = function () {
+    if (enregistreur && enregistreur.state === "recording") enregistreur.stop();
+    if (fluxCam) { fluxCam.getTracks().forEach(function (t) { t.stop(); }); fluxCam = null; }
+  };
+  $("fichier").onchange = function (e) {
+    var f = e.target.files && e.target.files[0]; if (!f) return;
+    source = f; if (sourceUrl) URL.revokeObjectURL(sourceUrl);
+    sourceUrl = URL.createObjectURL(f);
+    var v = $("apercu"); v.srcObject = null; v.src = sourceUrl; v.style.display = "block"; v.controls = true;
+    dire("etatSrc", "Vidéo importée : " + (f.size / 1048576).toFixed(1) + " Mo.", true);
+  };
+
+  /* ---------- 2. montage ---------- */
+  function tailles(fmt) {
+    if (fmt === "9:16") return [540, 960];
+    if (fmt === "1:1") return [720, 720];
+    return [960, 540];
+  }
+  $("monter").onclick = function () {
+    var v = $("apercu");
+    if (!source || !v.src) { dire("etatMontage", "Charge d'abord une vidéo ou enregistre une séquence.", false); return; }
+    var [W, H] = tailles($("format").value);
+    var c = $("scene"); c.width = W; c.height = H; c.style.display = "block";
+    var ctx = c.getContext("2d");
+    var duree = Math.max(3, Math.min(180, Number($("duree").value) || 20));
+    var lignes = $("textes").value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean);
+    var fondu = Number($("fondu").value) || 0;
+    var vitesse = Number($("vitesse").value) || 1;
+    v.muted = true; v.playbackRate = vitesse;
+    var debut = 0;
+    v.currentTime = 0;
+    v.play().then(function () {
+      var t0 = performance.now(), flux = null;
+      try { flux = c.captureStream(30); } catch (e) { dire("etatMontage", "Ce navigateur ne sait pas capturer le canvas.", false); return; }
+      try {
+        var audio = null;
+        if (v.captureStream) { var vs = v.captureStream(); audio = vs.getAudioTracks()[0]; if (audio) flux.addTrack(audio); }
+      } catch (e) {}
+      var type = window.MediaRecorder && MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm";
+      var rec = new MediaRecorder(flux, { mimeType: type, videoBitsPerSecond: 2500000 });
+      var morceaux = [];
+      rec.ondataavailable = function (e) { if (e.data && e.data.size) morceaux.push(e.data); };
+      rec.onstop = function () {
+        sortie = new Blob(morceaux, { type: "video/webm" });
+        var url = URL.createObjectURL(sortie);
+        var r = $("resultat"); r.src = url; r.style.display = "block";
+        dire("etatMontage", "Montage terminé : " + (sortie.size / 1048576).toFixed(1) + " Mo, " + W + "×" + H + ", " + duree + " s.", true);
+        $("exporter").disabled = false;
+      };
+      rec.start();
+      $("exporter").disabled = true;
+      dire("etatMontage", "Montage en cours…", true);
+
+      function boucle() {
+        var t = (performance.now() - t0) / 1000;
+        if (t >= duree) { try { rec.stop(); } catch (e) {} v.pause(); return; }
+        // cadrage plein écran, sans déformation
+        var sw = v.videoWidth || 1280, sh = v.videoHeight || 720;
+        var echelle = Math.max(W / sw, H / sh);
+        var dw = sw * echelle, dh = sh * echelle;
+        ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
+        try { ctx.drawImage(v, (W - dw) / 2, (H - dh) / 2, dw, dh); } catch (e) {}
+        // voile de lisibilité
+        var g = ctx.createLinearGradient(0, H * 0.55, 0, H);
+        g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,.78)");
+        ctx.fillStyle = g; ctx.fillRect(0, H * 0.55, W, H * 0.45);
+        // texte : une ligne par écran
+        if (lignes.length) {
+          var parLigne = duree / lignes.length;
+          var idx = Math.min(lignes.length - 1, Math.floor(t / parLigne));
+          var txt = lignes[idx];
+          ctx.font = "800 " + Math.round(W * 0.072) + "px system-ui,sans-serif";
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          var maxi = W * 0.86, mots = txt.split(" "), l2 = [], cour = "";
+          mots.forEach(function (m) { var essai = cour ? cour + " " + m : m; if (ctx.measureText(essai).width > maxi && cour) { l2.push(cour); cour = m; } else cour = essai; });
+          if (cour) l2.push(cour);
+          var y0 = H * 0.78 - (l2.length - 1) * W * 0.045;
+          l2.forEach(function (l, i) {
+            ctx.fillStyle = "rgba(0,0,0,.55)";
+            var w = ctx.measureText(l).width, y = y0 + i * W * 0.09;
+            ctx.fillRect((W - w) / 2 - 14, y - W * 0.045, w + 28, W * 0.09);
+            ctx.fillStyle = "#fff"; ctx.fillText(l, W / 2, y);
+          });
+        }
+        // fondus
+        if (fondu > 0) {
+          if (t < fondu) { ctx.fillStyle = "rgba(0,0,0," + (1 - t / fondu).toFixed(3) + ")"; ctx.fillRect(0, 0, W, H); }
+          if (t > duree - fondu) { ctx.fillStyle = "rgba(0,0,0," + (1 - (duree - t) / fondu).toFixed(3) + ")"; ctx.fillRect(0, 0, W, H); }
+        }
+        requestAnimationFrame(boucle);
+      }
+      requestAnimationFrame(boucle);
+    }).catch(function (e) { dire("etatMontage", "Lecture impossible : " + e.message, false); });
+  };
+
+  /* ---------- 3. export ---------- */
+  $("exporter").onclick = function () {
+    if (!sortie) { dire("etatExport", "Monte d'abord la vidéo.", false); return; }
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(sortie);
+    a.download = "studio-" + new Date().toISOString().slice(0, 10) + ".webm";
+    document.body.appendChild(a); a.click(); a.remove();
+    dire("etatExport", "Fichier téléchargé. Envoie-le-moi pour publication, ou publie-le toi-même.", true);
+  };
+  $("relire").onclick = function () { var r = $("resultat"); if (r.src) { r.style.display = "block"; r.play(); } };
+
+  /* ---------- 4. légende ---------- */
+  var MODELES = {
+    facebook: function (t) { return t + "\n\nBrazzaville, Congo. Nous codons le futur, une entreprise à la fois.\nWhatsApp 05 33 43 719\n\n#Congo #Brazzaville #Entrepreneuriat #TransformationDigitale #Gelasehouse"; },
+    instagram: function (t) { return t + "\n\nUn reel fait en 2 minutes, monté et publié depuis le téléphone.\nWhatsApp 05 33 43 719\n\n#Congo #Brazzaville #Reels #Entrepreneur #IA #Gelasehouse #TechAfrique"; },
+    linkedin: function (t) { return t + "\n\nCe que vous venez de voir a été filmé, monté et préparé depuis un téléphone, sans studio et sans équipe.\n\nCe n'est pas une démonstration de technologie. C'est une méthode de travail : une consigne, un montage, une publication.\n\nLes entreprises de Brazzaville n'ont pas besoin d'attendre les grands groupes pour communiquer comme eux.\n\nWhatsApp 05 33 43 719\n\n#Congo #Brazzaville #TransformationDigitale #PME #IA"; },
+    tiktok: function (t) { return t + " #Congo #Brazzaville #fyp #Gelasehouse #IA"; }
+  };
+  $("legende").onclick = function () {
+    var base = $("textes").value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean)[0] || "Nous codons le futur";
+    var reseau = $("reseau").value;
+    $("sortieLegende").textContent = MODELES[reseau](base);
+  };
+  $("copier").onclick = function () {
+    var t = $("sortieLegende").textContent;
+    if (!t) { $("sortieLegende").textContent = "Génère d'abord la légende."; return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { dire("etatPub", "Légende copiée.", true); });
+    else dire("etatPub", "Copie non disponible : sélectionne le texte à la main.", false);
+  };
+
+  /* ---------- 5. publication ---------- */
+  var RESEAUX = [
+    { id: "facebook", nom: "Facebook · page Gelasehouse", pret: true },
+    { id: "instagram", nom: "Instagram · @gelasehouse", pret: true },
+    { id: "linkedin", nom: "LinkedIn · gelase house", pret: true },
+    { id: "tiktok", nom: "TikTok · @gelasehouse1", pret: false }
+  ];
+  var boite = $("reseaux");
+  RESEAUX.forEach(function (r) {
+    var l = document.createElement("label");
+    l.style.cssText = "display:flex;gap:8px;align-items:center;margin:6px 0;font-size:12.5px;color:" + (r.pret ? "#cfd6e6" : "#7c8aa5");
+    l.innerHTML = '<input type="checkbox" data-reseau="' + r.id + '" style="width:auto"' + (r.pret ? " checked" : "") + "> " + r.nom + (r.pret ? "" : " (brouillon manuel)");
+    boite.appendChild(l);
+  });
+  $("armer").onclick = function () {
+    var saisie = ($("confirme").value || "").trim().toUpperCase();
+    if (saisie !== "JE CONFIRME") { $("etatPub").innerHTML = '<span class="ko">Refusé : écris JE CONFIRME pour armer l\'envoi.</span>'; return; }
+    var choisis = [].slice.call(document.querySelectorAll("[data-reseau]")).filter(function (c) { return c.checked; }).map(function (c) { return c.dataset.reseau; });
+    if (!choisis.length) { $("etatPub").textContent = "Aucun réseau coché."; return; }
+    if (!sortie) { $("etatPub").textContent = "Aucune vidéo montée : rien à publier."; return; }
+    var paquet = {
+      action: "publier_reel",
+      fichier: "studio-" + new Date().toISOString().slice(0, 10) + ".webm",
+      taille_mo: +(sortie.size / 1048576).toFixed(2),
+      format: $("format").value,
+      duree_s: Number($("duree").value) || 20,
+      reseaux: choisis,
+      legende: $("sortieLegende").textContent || $("textes").value.split("\n")[0]
+    };
+    $("etatPub").textContent = "Paquet prêt :\n" + JSON.stringify(paquet, null, 2) + "\n\nEnvoie-moi le fichier exporté avec ce paquet, je publie et je te rends les liens.";
+  };
+})();
+
+</script>
+</body></html>
