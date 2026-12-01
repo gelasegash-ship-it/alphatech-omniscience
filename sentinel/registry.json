@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T05:17:21Z",
+ "maj": "2026-12-01T10:51:42Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -543,6 +543,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-01T10:51:42Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1049,6 +1060,25 @@
     "orchestration"
    ],
    "vu": "2026-11-30T21:24:37Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "581b7f6b29ddbe99",
+   "titre": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+   "url": "http://arxiv.org/abs/2611.41807v1",
+   "source": "arXiv",
+   "resume": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-a",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "reasoning",
+    "fine-tun"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-01T10:51:42Z",
    "statut": "candidat"
   },
   {
@@ -4246,23 +4276,6 @@
     "agent",
     "agents",
     "reasoning"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "24b0f8a62b108e8e",
-   "titre": "SudhirDevOps1/drishti-browser-ai",
-   "url": "https://github.com/SudhirDevOps1/drishti-browser-ai",
-   "source": "GitHub",
-   "resume": "Drishti Browser AI (दृष्टि) — Autonomous Multi-Agent Browser Automation & Control Deck for Chrome/Brave via Model Context Protocol (MCP)",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "context"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
