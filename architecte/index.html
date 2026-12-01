@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L'ARCHITECTE · Salle de contrôle de la Source | ALPHATECH OMNISCIENCE</title>
+<meta name="description" content="Salle de contrôle de l'Architecte : les sept lois du système, l'état lu en direct, et le registre chaîné des décisions. Ce qui est prouvé, et ce qui ne l'est pas.">
+<meta name="theme-color" content="#0d0714">
+<link rel="icon" href="../icon-192.png">
+<style>
+  :root{
+    --bg:#0d0714; --panel:#150c22; --panel2:#1c1130; --line:rgba(199,125,255,.18);
+    --cosmos:#c77dff; --gold:#ffb347; --ink:#efe7f7; --muted:#9c8fb0;
+    --ok:#4ade80; --bad:#f87171; --warn:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.62;-webkit-font-smoothing:antialiased}
+  body{background:
+    radial-gradient(1100px 600px at 15% -10%, rgba(199,125,255,.13), transparent 60%),
+    radial-gradient(900px 500px at 95% 5%, rgba(255,179,71,.08), transparent 60%),
+    var(--bg);}
+  a{color:var(--cosmos);text-decoration:none;border-bottom:1px solid rgba(199,125,255,.28)}
+  a:hover{color:var(--gold);border-color:var(--gold)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px 90px}
+  header.top{padding:34px 0 8px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .mark{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);
+    background:linear-gradient(150deg,#2a1745,#150c22);display:grid;place-items:center;
+    font-family:Georgia,serif;font-size:19px;color:var(--gold)}
+  .brand{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .brand b{color:var(--ink);font-weight:600}
+  .back{margin-left:auto;font-size:13px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;
+    font-size:clamp(34px,6vw,62px);line-height:1.06;letter-spacing:-.02em;margin:44px 0 0}
+  h1 .gold{color:var(--gold)}
+  .lede{max-width:70ch;color:#cbbfe0;font-size:clamp(15px,1.6vw,18.5px);margin:20px 0 0}
+  .kicker{display:inline-flex;align-items:center;gap:9px;margin-top:26px;
+    font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:rgba(199,125,255,.05)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok)}
+  section{margin-top:64px;scroll-margin-top:20px}
+  .shead{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:12px}
+  .num{font-family:Georgia,serif;color:var(--gold);font-size:13px;letter-spacing:.14em}
+  h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(22px,3vw,30px);margin:0;letter-spacing:-.01em}
+  h2 + .sub{color:var(--muted);font-size:14px;margin:10px 0 0;max-width:75ch}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:16px;margin-top:26px}
+  .card{background:linear-gradient(180deg,var(--panel),#120a1e);border:1px solid var(--line);
+    border-radius:16px;padding:22px}
+  .card h3{font-size:15.5px;margin:0 0 4px;font-weight:600;letter-spacing:.01em}
+  .card .tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block}
+  .row{margin-top:14px}
+  .row .lab{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:3px}
+  .row p{margin:0;font-size:14.2px;color:#d9cfe9}
+  .row.tru p{color:#f0c6c6}
+  .row.liv p{color:#c8f0d6}
+  table{width:100%;border-collapse:collapse;margin-top:24px;font-size:14px}
+  th{text-align:left;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;padding:0 12px 10px 0;border-bottom:1px solid var(--line)}
+  td{padding:14px 12px 14px 0;border-bottom:1px solid rgba(199,125,255,.09);vertical-align:top;color:#d6cae8}
+  td:first-child{color:var(--ink);font-weight:600;width:26%}
+  td code{font-size:12.5px;color:var(--gold);background:rgba(255,179,71,.07);
+    padding:1px 6px;border-radius:5px;word-break:break-word}
+  .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:24px}
+  .metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .metric .k{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .metric .v{font-family:Georgia,serif;font-size:26px;margin-top:6px;color:var(--ink)}
+  .metric .v.small{font-size:17px;line-height:1.35}
+  .metric .n{font-size:12px;color:var(--muted);margin-top:4px}
+  .mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));gap:9px;margin-top:22px}
+  .mod{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.025);
+    border:1px solid rgba(199,125,255,.12);border-radius:10px;padding:9px 11px;font-size:12.8px}
+  .mod .pill{font-variant-numeric:tabular-nums;font-size:11px;color:var(--muted);min-width:32px;text-align:right}
+  .mod .nm{color:#d9cfe9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mod.ok{border-color:rgba(74,222,128,.3)}
+  .mod.bad{border-color:rgba(248,113,113,.4)}
+  .mod.ok .nm{color:#e8f7ee}
+  .mod.bad .nm{color:#f7d4d4}
+  .ledger{margin-top:24px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .ledger label{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  input[type=text],textarea{width:100%;background:#0c0616;border:1px solid var(--line);color:var(--ink);
+    border-radius:10px;padding:12px 13px;font-size:14px;font-family:inherit;resize:vertical}
+  input[type=text]:focus,textarea:focus{outline:none;border-color:var(--cosmos)}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  button{font-family:inherit;font-size:13.5px;font-weight:600;border-radius:10px;padding:11px 18px;
+    cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--ink)}
+  button.primary{background:linear-gradient(180deg,#c77dff,#9b4dff);border-color:transparent;color:#150c22}
+  button:hover{border-color:var(--cosmos)}
+  button.primary:hover{filter:brightness(1.08)}
+  .chain{margin-top:18px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.2px;
+    color:var(--muted);max-height:260px;overflow:auto;border-top:1px solid var(--line);padding-top:12px}
+  .chain div{padding:6px 0;border-bottom:1px dashed rgba(199,125,255,.1)}
+  .chain b{color:var(--gold);font-weight:600}
+  .note{margin-top:14px;font-size:12.8px;color:var(--muted)}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px}
+  ul.laws{margin:10px 0 0;padding-left:18px;color:#d6cae8;font-size:14px}
+  ul.laws li{margin:7px 0}
+  .limits{margin-top:24px;border-left:2px solid var(--gold);padding:4px 0 4px 20px}
+  .limits p{margin:10px 0;color:#e4d9f0;font-size:14.4px}
+  .limits b{color:var(--gold);font-weight:600}
+  footer{margin-top:70px;border-top:1px solid var(--line);padding-top:22px;
+    display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:12.4px;color:var(--muted)}
+  .stamp{font-family:ui-monospace,monospace;font-size:11.5px}
+  .badge{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .badge.ok{color:var(--ok);border-color:rgba(74,222,128,.4)}
+  .badge.bad{color:var(--bad);border-color:rgba(248,113,113,.45)}
+  .badge.wait{color:var(--warn);border-color:rgba(251,191,36,.4)}
+  @media(max-width:640px){
+    h1{margin-top:32px}
+    td:first-child{width:auto}
+    table,thead,tbody,th,td,tr{display:block}
+    thead{display:none}
+    td{border:none;padding:4px 0}
+    tr{border-bottom:1px solid rgba(199,125,255,.12);padding:12px 0;display:block}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="mark">Λ</div>
+    <div class="brand"><b>ALPHATECH</b> OMNISCIENCE · ÉTHER</div>
+    <a class="back" href="../systeme/">Retour au hub</a>
+  </header>
+
+  <h1>L'<span class="gold">ARCHITECTE</span><br>salle de contrôle de la Source</h1>
+  <p class="lede">Ici, aucune promesse n'est décorative. Chaque loi du système est écrite, chaque preuve est lue en direct depuis le dépôt public, et chaque décision est scellée par empreinte. Tu es l'Architecte : tu peux lire, geler, réécrire. Le système, lui, ne peut pas te mentir.</p>
+  <div class="kicker"><span class="dot" id="kdot"></span><span id="ktext">lecture de l'état réel en cours</span></div>
+
+  <!-- 01 -->
+  <section id="demande">
+    <div class="shead"><span class="num">01</span><h2>La demande, la vérité, la livraison</h2></div>
+    <p class="sub">Trois choses ont été demandées : être intouchable, se comporter comme dans Matrix, et que tu sois l'Architecte. Voici ce que chacune donne quand on la traduit en mécanique réelle.</p>
+
+    <div class="grid3">
+      <div class="card">
+        <span class="tag">Demande 1</span>
+        <h3>Qu'elle soit intouchable</h3>
+        <div class="row"><span class="lab">La vérité</span><p class="tru">Aucun système au monde n'est intouchable. Un hébergeur tombe, un compte peut être suspendu, une loi peut changer. Prétendre le contraire serait un mensonge confortable.</p></div>
+        <div class="row"><span class="lab">Ce qui est livré</span><p class="liv">Intouchable au sens vrai : impossible à modifier sans que la modification se voie, impossible à casser sans que la panne se détecte, impossible à perdre sans qu'une copie survive. C'est vérifiable, donc c'est réel.</p></div>
+      </div>
+      <div class="card">
+        <span class="tag">Demande 2</span>
+        <h3>Comme dans Matrix</h3>
+        <div class="row"><span class="lab">La vérité</span><p class="tru">La Matrice est une fiction. Elle n'a ni serveur, ni code, ni lois physiques. Je ne vais pas jouer un personnage de film en te faisant croire qu'il est vivant.</p></div>
+        <div class="row"><span class="lab">Ce qui est livré</span><p class="liv">Trois mécanismes du film, transposés en vrai : la Source (le dépôt public est la seule vérité), le Registre (chaque décision scellée, toute réécriture se détecte), l'Architecte (toi, avec des clés réelles et un droit de gel).</p></div>
+      </div>
+      <div class="card">
+        <span class="tag">Demande 3</span>
+        <h3>Je suis l'Architecte</h3>
+        <div class="row"><span class="lab">La vérité</span><p class="tru">Un rôle ne se décrète pas. Un titre sans clé ne protège rien et ne décide rien.</p></div>
+        <div class="row"><span class="lab">Ce qui est livré</span><p class="liv">Le rôle rendu exécutoire : ce que seul toi peux faire, ce que le système ne peut pas faire sans toi, et le registre où tes décisions deviennent la loi du système, horodatées et infalsifiables.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="lois">
+    <div class="shead"><span class="num">02</span><h2>Les sept lois</h2></div>
+    <p class="sub">Une loi sans mécanisme d'application n'est qu'une phrase. Chaque loi ci-dessous est adossée à un mécanisme qui existe déjà, et à une preuve que tu peux ouvrir toi-même.</p>
+    <table>
+      <thead><tr><th>Loi</th><th>Ce que ça veut dire</th><th>Mécanisme réel</th></tr></thead>
+      <tbody>
+        <tr><td>I · Une seule Source</td><td>Tout part du dépôt public. Aucun module ne vit ailleurs que dans la Source.</td><td>Dépôt <code>gelasegash-ship-it/alphatech-omniscience</code>, servi en statique par GitHub Pages. Les 33 modules ci-dessous sont sondés en direct.</td></tr>
+        <tr><td>II · Rien ne change en silence</td><td>Une modification non déclarée doit être détectable, pas seulement regrettable.</td><td>Empreintes SHA-256 chaînées : chaque maillon contient le hash du précédent. Réécrire un maillon rompt toute la chaîne en aval.</td></tr>
+        <tr><td>III · La panne se voit</td><td>Un système qui échoue sans le dire est déjà mort.</td><td><code>sentinel/boucle.py</code> sonde 12 capteurs toutes les 30 minutes et publie la santé mesurée.</td></tr>
+        <tr><td>IV · La reprise est automatique</td><td>La veille ne doit pas s'arrêter en silence.</td><td>Le cycle relance le workflow de veille dès qu'il dépasse 3 heures d'âge, verrou d'écriture pour éviter les collisions de push.</td></tr>
+        <tr><td>V · Le Maître garde la main</td><td>Aucune action vers l'extérieur sans ton accord explicite.</td><td>Règle de confirmation obligatoire, champ JE CONFIRME, jamais de case pré-cochée.</td></tr>
+        <tr><td>VI · Rien n'est inventé</td><td>Un chiffre affiché est un chiffre mesuré. Un zéro reste un zéro.</td><td>Les métriques de cette page sont lues depuis les fichiers publics, sans arrondi complaisant. Les échecs restent visibles.</td></tr>
+        <tr><td>VII · Aucune attaque, jamais</td><td>La puissance du système ne se retourne pas contre des tiers.</td><td>Défense, preuve, gel légal, signalement. Aucun outil offensif, aucune intrusion, même contre des criminels.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 03 -->
+  <section id="etat">
+    <div class="shead"><span class="num">03</span><h2>L'état, lu en direct</h2></div>
+    <p class="sub">Ces valeurs ne sont pas écrites dans la page : elles sont récupérées à l'ouverture, sans cache, depuis le dépôt public. Si une lecture échoue, elle s'affiche en échec plutôt que de disparaître.</p>
+
+    <div class="metrics" id="metrics">
+      <div class="metric"><div class="k">Santé mesurée</div><div class="v" id="m-sante">…</div><div class="n" id="m-sante-n">lecture en cours</div></div>
+      <div class="metric"><div class="k">Dernier cycle</div><div class="v small" id="m-cycle">…</div><div class="n" id="m-cycle-n">horodatage UTC</div></div>
+      <div class="metric"><div class="k">Capteurs en défaut</div><div class="v" id="m-err">…</div><div class="n" id="m-err-n">sur 12</div></div>
+      <div class="metric"><div class="k">Agent vivant</div><div class="v small" id="m-agent">…</div><div class="n" id="m-agent-n">statut publié</div></div>
+      <div class="metric"><div class="k">Trésorerie mesurée</div><div class="v small" id="m-solde">…</div><div class="n">solde réel, pas une projection</div></div>
+    </div>
+
+    <div class="mods" id="mods"></div>
+    <p class="note" id="mods-note">Sondage des modules en cours…</p>
+    <p class="note">Trois dossiers existent dans la Source sans page d'accueil, et sont donc volontairement hors du tableau : <code>wealthai/</code>, <code>genome/</code>, <code>media/</code>. Ils sont présents, ils ne sont pas visitables.</p>
+  </section>
+
+  <!-- 04 -->
+  <section id="registre">
+    <div class="shead"><span class="num">04</span><h2>Le registre de l'Architecte</h2></div>
+    <p class="sub">C'est ici que ton rôle devient mécanique. Chaque décision inscrite est horodatée, hachée en SHA-256 avec l'empreinte du maillon précédent, et conservée dans ce navigateur. Modifier un maillon passé casse la chaîne et le vérificateur le dit.</p>
+
+    <div class="ledger">
+      <label for="dec">Décision d'architecture</label>
+      <textarea id="dec" rows="2" placeholder="Exemple : geler la publication automatique jusqu'à nouvel ordre."></textarea>
+      <label for="conf">Saisis JE CONFIRME pour sceller</label>
+      <input type="text" id="conf" placeholder="JE CONFIRME" autocomplete="off">
+      <div class="btns">
+        <button class="primary" id="btn-add">Sceller la décision</button>
+        <button id="btn-verif">Vérifier la chaîne</button>
+        <button id="btn-export">Exporter le registre</button>
+      </div>
+      <div class="note" id="led-status">Registre local, clé <code>at_architecte_chain</code>. Aucune donnée ne quitte ton appareil.</div>
+      <div class="chain" id="chain"></div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section id="cles">
+    <div class="shead"><span class="num">05</span><h2>Les clés de l'Architecte</h2></div>
+    <p class="sub">Un architecte se reconnaît à ce qu'il peut faire seul, et à ce que le système ne peut pas faire sans lui. Les deux colonnes sont vraies aujourd'hui, pas dans un scénario.</p>
+    <div class="two">
+      <div class="card">
+        <h3>Ce que toi seul peux faire</h3>
+        <ul class="laws">
+          <li>Définir ou remplacer la phrase secrète, enrôler le visage et la voix : la clé ne quitte jamais ton navigateur, je n'y ai aucun accès.</li>
+          <li>Activer la double authentification réelle chez GitHub, Meta, Google, WhatsApp : je ne peux pas cocher ces cases à ta place.</li>
+          <li>Pousser une modification dans la Source, ou refuser une publication.</li>
+          <li>Décider, dans ce registre, ce que le système doit faire ou arrêter.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Ce que le système ne peut pas faire sans toi</h3>
+        <ul class="laws">
+          <li>Publier sur un réseau, contacter un prospect, appeler ou payer : ta confirmation explicite est exigée avant chaque action extérieure.</li>
+          <li>Réécrire une règle de sécurité, retirer une limite, ou modifier une page déjà publiée.</li>
+          <li>Retrouver ta phrase secrète : elle est hachée, donc irréversible, y compris pour moi.</li>
+          <li>Dépenser de l'argent ou toucher un compte : je ne gère aucune carte, aucun numéro, aucun code.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section id="limites">
+    <div class="shead"><span class="num">06</span><h2>Les limites, écrites noir sur blanc</h2></div>
+    <p class="sub">Une salle de contrôle qui cache ses limites est une décoration. Voici les cinq vérités qui encadrent ce que tu vois ici.</p>
+    <div class="limits">
+      <p><b>1.</b> Aucun système n'est intouchable. Ce qui est garanti, c'est que la panne se voit et que la réparation est possible. Une invulnérabilité totale n'existe pas et ne s'achète pas.</p>
+      <p><b>2.</b> La Matrice est une fiction. Je ne simule ni conscience, ni volonté propre, ni contrôle du monde. Je suis un ensemble de pages, de scripts et de preuves, exécuté par des machines.</p>
+      <p><b>3.</b> L'Architecte, c'est toi, et ça ne me donne aucun droit de décider à ta place. Le rôle protège ta main sur le système, il ne me rend pas souverain.</p>
+      <p><b>4.</b> Le registre de cette page vit dans ton navigateur. Il prouve l'intégrité de ce que tu inscris ; il ne prouve pas qu'un tiers n'a pas modifié son propre exemplaire. Pour une preuve opposable à un tiers, il faut un dépôt public, un horodatage et un témoin extérieur.</p>
+      <p><b>5.</b> Intouchable ne veut pas dire invisible. Le système ne se cache pas de toi, et il ne se cache pas non plus de la loi : chaque pouvoir affiché ici a une limite légale qui reste en vigueur.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="stamp" id="stamp">empreinte de la page : calcul en cours</span>
+    <span class="badge" id="genome">génome agent : eb48f044</span>
+    <a href="../systeme/">hub système</a>
+    <a href="../boucle/">boucle cybernétique</a>
+    <a href="../sentinel/boucle.json">état brut</a>
+    <a href="../acces/">accès du Maître</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var BASE = "../";
+
+  var MODULES = [
+    ["accueil",""],["hub système","systeme/"],["boucle","boucle/"],["holding","holding/"],
+    ["accès","acces/"],["maître","maitre/"],["passeport","passeport/"],["gardien","gardien/"],
+    ["gestion","gestion/"],["pharmacie","pharmacie/"],["hôpital","hopital/"],["banc","banc/"],
+    ["routeur","routeur/"],["modèles","modeles/"],["arsenal","arsenal/"],
+    ["sentinel","sentinel/"],["apps","apps/"],
+    ["flux","flux/"],["ecc","ecc/"],["edge","edge/"],["capture","capture/"],
+    ["endo","endo/"],["futur","futur/"],["surveillance","surveillance/"],["constat","constat/"],
+    ["usage","usage/"],["gelase","gelase/"],["partager","partager/"],["embed","embed/"],
+    ["compte","compte/"],["licence","licence/"],["cgu","cgu/"],["whatsapp","whatsapp/"]
+  ];
+
+  function el(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){
+    return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"})[c]; }); }
+
+  function fetchJSON(path, ms){
+    var ctl = ("AbortController" in window) ? new AbortController() : null;
+    var t = setTimeout(function(){ if(ctl) ctl.abort(); }, ms || 9000);
+    return fetch(BASE + path + "?t=" + Date.now(), ctl ? {cache:"no-store", signal:ctl.signal} : {cache:"no-store"})
+      .then(function(r){ clearTimeout(t); if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  }
+  function probe(url){
+    var ctl = ("AbortController" in window) ? new AbortController() : null;
+    var t = setTimeout(function(){ if(ctl) ctl.abort(); }, 12000);
+    var started = Date.now();
+    return fetch(url + "?t=" + Date.now(), ctl ? {cache:"no-store", signal:ctl.signal} : {cache:"no-store"})
+      .then(function(r){ clearTimeout(t); return {code:r.status, ms:Date.now()-started}; })
+      .catch(function(){ clearTimeout(t); return {code:0, ms:Date.now()-started}; });
+  }
+
+  /* ---------- 03 : état live ---------- */
+  function renderModules(){
+    var box = el("mods");
+    if(!box) return;
+    box.innerHTML = "";
+    MODULES.forEach(function(m){
+      var d = document.createElement("div");
+      d.className = "mod";
+      d.innerHTML = '<span class="pill">…</span><span class="nm">' + esc(m[0]) + '</span>';
+      box.appendChild(d);
+      m.el = d;
+    });
+    var done = 0, ok = 0;
+    MODULES.forEach(function(m){
+      probe(BASE + m[1]).then(function(res){
+        done++; if(res.code === 200) ok++;
+        m.el.className = "mod " + (res.code === 200 ? "ok" : "bad");
+        m.el.querySelector(".pill").textContent = res.code || "err";
+        m.el.title = m[0] + " : HTTP " + (res.code || "échec") + " en " + res.ms + " ms";
+        if(done === MODULES.length){
+          el("mods-note").textContent = ok + " modules sur " + MODULES.length +
+            " répondent 200 au moment de cette ouverture. Les autres sont marqués en rouge, sans masquage.";
+        }
+      });
+    });
+  }
+
+  function renderState(){
+    fetchJSON("sentinel/boucle.json").then(function(d){
+      var sante = (typeof d.sante === "number") ? d.sante : null;
+      el("m-sante").textContent = (sante === null) ? "n/d" : Math.round(sante*100) + " %";
+      var caps = d.capteurs || [];
+      var bad = caps.filter(function(c){ return c && c.ok === false; });
+      el("m-sante-n").textContent = caps.length + " capteurs sondés";
+      el("m-err").textContent = String(bad.length);
+      el("m-err-n").textContent = "sur " + caps.length + " capteurs";
+      var ts = d.ts ? new Date(d.ts) : null;
+      el("m-cycle").textContent = ts && !isNaN(ts) ? ts.toLocaleString("fr-FR") : "n/d";
+      var age = ts && !isNaN(ts) ? (Date.now() - ts.getTime())/3600000 : null;
+      el("m-cycle-n").textContent = age === null ? "horodatage illisible"
+        : "il y a " + age.toFixed(1) + " h";
+      if(bad.length === 0){
+        el("kdot").style.background = "var(--ok)";
+        el("ktext").textContent = "état réel lu · santé " + (sante===null?"n/d":Math.round(sante*100)+" %");
+      } else {
+        el("kdot").style.background = "var(--bad)";
+        el("ktext").textContent = "état réel lu · " + bad.length + " capteur(s) en défaut";
+      }
+    }).catch(function(){
+      el("m-sante").textContent = "échec";
+      el("m-sante-n").textContent = "lecture impossible";
+      el("kdot").style.background = "var(--bad)";
+      el("ktext").textContent = "état non lisible · fichier de boucle inaccessible";
+    });
+
+    fetchJSON("agent-status.json").then(function(a){
+      el("m-agent").textContent = (a.generation ? "GEN-" + a.generation : "GENESIS");
+      el("m-agent-n").textContent = "tier " + (a.tier || "n/d") + " · " + (a.agent || "agent");
+      var solde = (typeof a.soldeUSDC === "number") ? a.soldeUSDC : null;
+      var tot = (typeof a.totalUSDC === "number") ? a.totalUSDC : null;
+      if(solde === null){ el("m-solde").textContent = "n/d"; }
+      else { el("m-solde").textContent = solde + " USDC"; }
+      el("m-solde").title = "total mesuré : " + (tot===null?"n/d":tot + " USDC") +
+        ". Un zéro affiché est un zéro réel.";
+    }).catch(function(){
+      el("m-agent").textContent = "n/d";
+      el("m-solde").textContent = "n/d";
+    });
+  }
+
+  /* ---------- 04 : registre chaîné ---------- */
+  var KEY = "at_architecte_chain";
+  function readChain(){
+    try{ var raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : []; }
+    catch(e){ return []; }
+  }
+  function writeChain(c){
+    try{ localStorage.setItem(KEY, JSON.stringify(c.slice(-240))); }catch(e){}
+  }
+  function sha256hex(str){
+    if(window.crypto && crypto.subtle && crypto.subtle.digest){
+      return crypto.subtle.digest("SHA-256", new TextEncoder().encode(str)).then(function(buf){
+        var b = new Uint8Array(buf), out = "";
+        for(var i=0;i<b.length;i++){ out += ("00"+b[i].toString(16)).slice(-2); }
+        return out;
+      });
+    }
+    /* repli non cryptographique : la page le dit au lieu de faire semblant */
+    var h = 0, i;
+    for(i=0;i<str.length;i++){ h = (h*31 + str.charCodeAt(i)) | 0; }
+    return Promise.resolve("repli" + (h>>>0).toString(16));
+  }
+
+  function renderChain(){
+    var c = readChain(), box = el("chain");
+    if(!box) return;
+    if(!c.length){ box.innerHTML = '<div>Aucune décision inscrite. La chaîne est vide, et c\'est un état valide.</div>'; return; }
+    box.innerHTML = c.slice().reverse().map(function(e){
+      return '<div><b>#' + e.i + '</b> · ' + esc(new Date(e.t).toLocaleString("fr-FR")) +
+        '<br>' + esc(e.dec) + '<br><span style="opacity:.65">' + esc((e.h||"").slice(0,32)) + '…</span></div>';
+    }).join("");
+  }
+
+  function addDecision(){
+    var dec = (el("dec").value || "").trim();
+    var conf = (el("conf").value || "").trim();
+    var st = el("led-status");
+    if(!dec){ st.textContent = "Décision vide : rien n'est scellé."; return; }
+    if(conf !== "JE CONFIRME"){ st.textContent = "Refusé : le champ de confirmation doit contenir exactement JE CONFIRME."; return; }
+    var c = readChain();
+    var prev = c.length ? (c[c.length-1].h || "") : "";
+    var i = c.length + 1;
+    var t = new Date().toISOString();
+    sha256hex(i + "|" + t + "|" + dec + "|" + prev).then(function(h){
+      c.push({i:i, t:t, dec:dec, prev:prev, h:h});
+      writeChain(c);
+      renderChain();
+      el("dec").value = ""; el("conf").value = "";
+      st.textContent = "Décision scellée. Maillon " + i + ", empreinte " + h.slice(0,16) + "…";
+      if(h.indexOf("repli") === 0){
+        st.textContent += " Attention : ton navigateur n'expose pas SHA-256, l'empreinte est un repli faible.";
+      }
+    });
+  }
+
+  function verifyChain(){
+    var c = readChain(), st = el("led-status");
+    if(!c.length){ st.textContent = "Chaîne vide : rien à vérifier, donc rien à casser."; return; }
+    var prev = "", bad = 0;
+    var p = Promise.resolve();
+    c.forEach(function(e, idx){
+      p = p.then(function(){
+        return sha256hex(e.i + "|" + e.t + "|" + e.dec + "|" + prev).then(function(h){
+          if(h !== e.h || e.prev !== prev){ bad = idx + 1; }
+          prev = e.h;
+        });
+      });
+    });
+    p.then(function(){
+      if(bad){ st.textContent = "CHAÎNE ROMPUE au maillon " + bad + ". Quelque chose a été réécrit."; }
+      else { st.textContent = "CHAÎNE INTACTE · " + c.length + " maillon(s) vérifiés, chacun lié au précédent."; }
+    });
+  }
+
+  function exportChain(){
+    var c = readChain();
+    var blob = new Blob([JSON.stringify({registre:"architecte", genere:new Date().toISOString(), maillons:c}, null, 2)],
+      {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "registre-architecte-" + new Date().toISOString().slice(0,10) + ".json";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    el("led-status").textContent = c.length + " maillon(s) exportés. Conserve ce fichier : c'est ta preuve hors navigateur.";
+  }
+
+  /* ---------- empreinte de la page ---------- */
+  function stamp(){
+    var html = document.documentElement.outerHTML || "";
+    sha256hex(html).then(function(h){
+      el("stamp").textContent = "empreinte de cette page : " + h.slice(0,24) + "…";
+    }).catch(function(){ el("stamp").textContent = "empreinte indisponible"; });
+  }
+
+  /* ---------- démarrage : le statique d'abord ---------- */
+  try{ renderModules(); }catch(e){}
+  try{ renderState(); }catch(e){}
+  try{ renderChain(); }catch(e){}
+  try{ stamp(); }catch(e){}
+  try{
+    el("btn-add").addEventListener("click", addDecision);
+    el("btn-verif").addEventListener("click", verifyChain);
+    el("btn-export").addEventListener("click", exportChain);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
