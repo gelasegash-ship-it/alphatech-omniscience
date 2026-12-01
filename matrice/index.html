@@ -1,0 +1,251 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LA MATRICE — le monde réel de tes trois applications, projeté</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#05070c;color:#dfe7f3;font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;padding:18px 14px 60px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:19px;letter-spacing:.16em;color:#5ef2b0;font-weight:700}
+.sous{color:#6b7c94;font-size:12px;margin:4px 0 16px;letter-spacing:.04em}
+h2{font-size:12px;letter-spacing:.18em;color:#8fa6c4;margin:22px 0 9px;text-transform:uppercase}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}
+.carte{background:#0a1018;border:1px solid #16243a;border-radius:11px;padding:12px}
+.carte .n{font-size:20px;color:#5ef2b0;font-weight:700;letter-spacing:-.02em}
+.carte .t{font-size:10px;letter-spacing:.12em;color:#6b7c94;margin-top:3px;text-transform:uppercase}
+.carte.alerte{border-color:#4a2130}.carte.alerte .n{color:#ff7b8a}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:4px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #121d2c}
+th{color:#6b7c94;font-weight:500;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+td.d{text-align:right}
+.scen{background:#0a1018;border:1px solid #16243a;border-radius:11px;padding:13px;margin-top:9px}
+.scen label{display:block;font-size:11.5px;color:#8fa6c4;margin:9px 0 3px;letter-spacing:.05em}
+input[type=range]{width:100%;accent-color:#5ef2b0}
+.note{background:#08131a;border-left:2px solid #5ef2b0;padding:11px 13px;border-radius:0 9px 9px 0;font-size:12.5px;color:#9fb3c9;margin-top:14px}
+.refus{background:#160c11;border-left:2px solid #ff7b8a;padding:11px 13px;border-radius:0 9px 9px 0;font-size:12.5px;color:#e7b7bf;margin-top:14px}
+button{background:#12202f;border:1px solid #24405c;color:#cfe4f7;padding:8px 12px;border-radius:9px;font:inherit;font-size:12px;cursor:pointer}
+button:hover{border-color:#5ef2b0;color:#5ef2b0}
+.badge{display:inline-block;font-size:10px;letter-spacing:.1em;padding:2px 7px;border-radius:20px;border:1px solid #24405c;color:#8fa6c4;margin-left:6px}
+.badge.vide{border-color:#4a2130;color:#ff7b8a}
+footer{margin-top:26px;font-size:11px;color:#4a5b71;line-height:1.7}
+</style></head><body><div class="wrap">
+<h1>LA MATRICE</h1>
+<div class="sous">Tes trois applications, lues sur cet appareil, projetées à 30, 60 et 90 jours <span id="etatSrc" class="badge">lecture…</span></div>
+
+<h2>1 · Le monde tel qu'il est</h2>
+<div class="grille" id="reel"></div>
+
+<h2>2 · Projection de trésorerie</h2>
+<div class="grille" id="proj"></div>
+<table id="tproj"><thead><tr><th>Horizon</th><th class="d">Entrées</th><th class="d">Sorties</th><th class="d">Solde</th></tr></thead><tbody></tbody></table>
+
+<h2>3 · Ce qui va casser, et quand</h2>
+<table id="risques"><thead><tr><th>Risque</th><th>Détail</th><th class="d">Échéance</th></tr></thead><tbody></tbody></table>
+
+<h2>4 · Scénarios — change une règle, vois le monde changer</h2>
+<div class="scen">
+  <label>Prix de vente <span id="lPrix">+0 %</span></label>
+  <input type="range" id="sPrix" min="-20" max="40" value="0">
+  <label>Taux de recouvrement des impayés <span id="lRec">60 %</span></label>
+  <input type="range" id="sRec" min="0" max="100" value="60">
+  <label>Délai de réapprovisionnement <span id="lDel">7 jours</span></label>
+  <input type="range" id="sDel" min="1" max="30" value="7">
+  <label>Ventes par jour <span id="lVol">×1,0</span></label>
+  <input type="range" id="sVol" min="50" max="200" value="100">
+</div>
+
+<div class="note" id="verdict">—</div>
+
+<div class="refus"><b>Ce que la Matrice n'est pas.</b> Matrix est une fiction : personne ne vit dans une simulation, et aucun système ne devient intouchable. Cette page ne prédit pas l'avenir : elle projette tes propres chiffres selon des règles que tu choisis, avec des hypothèses affichées. Si tes données sont vides, elle le dit au lieu d'inventer.</div>
+
+<h2>5 · Alimenter la Matrice</h2>
+<p style="font-size:12.5px;color:#8fa6c4">La Matrice lit les données déjà saisies dans <b>Gestion</b>, <b>Pharmacie</b> et <b>Hôpital</b> sur cet appareil. Rien ne sort du téléphone.</p>
+<div style="margin-top:9px"><button id="demo">Charger un jeu de démonstration</button> <button id="vider">Effacer la démonstration</button></div>
+
+<footer>
+Sources lues : at_gestion_v2, at_pharmacie_v2, at_hopital_v1 (stockage local de cet appareil).<br>
+Aucun envoi réseau, aucun compte, aucune donnée personnelle transmise. Les noms restent sur l'appareil.<br>
+Projection = arithmétique sur tes chiffres, pas une prévision. Une seule certitude : ce qui n'est pas mesuré ne se corrige pas.
+</footer>
+</div>
+<script>
+(function () {
+  "use strict";
+  var KG = "at_gestion_v2", KP = "at_pharmacie_v2", KH = "at_hopital_v1", KDEMO = "at_matrice_demo", KBK = "at_matrice_backup";
+  function lire(k) { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } }
+  function ecrire(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function n(x) { return Math.round(Number(x) || 0); }
+  function fcfa(x) { return n(x).toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ") + " FCFA"; }
+  function jours(d) { var t = new Date(d).getTime(); return isNaN(t) ? null : Math.round((t - Date.now()) / 86400000); }
+  function docTtc(d) {
+    var ht = 0; (d.lignes || []).forEach(function (l) { ht += (Number(l.qte) || 0) * (Number(l.prix) || 0); });
+    var tva = d.tva ? ht * 0.18 : 0; return ht + tva;
+  }
+  function docPaye(d) { var p = 0; (d.paiements || []).forEach(function (x) { p += Number(x.montant) || 0; }); return p; }
+  function qteProd(p) { var q = 0; (p.lots || []).forEach(function (l) { q += Number(l.qte) || 0; }); if (!p.lots) q = Number(p.qte) || 0; return q; }
+
+  function monde() {
+    var g = lire(KG), p = lire(KP), h = lire(KH), lim = Date.now() - 30 * 86400000;
+    var encG = 0, depG = 0;
+    (g.mouvements || []).forEach(function (m) { if (m.type === "entree") encG += Number(m.montant) || 0; else depG += Number(m.montant) || 0; });
+    var impG = 0, docs = g.docs || [];
+    docs.forEach(function (d) { if ((d.type || "facture") === "facture") impG += Math.max(0, docTtc(d) - docPaye(d)); });
+    var stockG = 0; (g.produits || []).forEach(function (x) { stockG += qteProd(x) * (Number(x.achat) || Number(x.prix) * 0.7 || 0); });
+    var v30 = 0, m30 = 0, ventePar = {};
+    (p.ventes || []).forEach(function (v) {
+      var t = new Date(v.date).getTime(); if (isNaN(t) || t < lim) return;
+      v30 += Number(v.total) || 0; m30 += Number(v.marge) || 0;
+      (v.lignes || []).forEach(function (l) { ventePar[l.nom] = (ventePar[l.nom] || 0) + (Number(l.qte) || 0); });
+    });
+    var pertes = 0, proches = 0, produitsP = p.produits || [];
+    produitsP.forEach(function (x) {
+      (x.lots || []).forEach(function (l) {
+        var j = jours(l.per);
+        if (j === null) return;
+        if (j < 0) pertes += (Number(l.qte) || 0) * (Number(l.achat) || 0);
+        else if (j <= 60) proches += (Number(l.qte) || 0) * (Number(l.achat) || 0);
+      });
+    });
+    var impH = 0; (h.factures || []).forEach(function (f) { impH += Math.max(0, (Number(f.total) || 0) - docPaye(f)); });
+    var lits = h.lits || [], occ = (h.admissions || []).filter(function (a) { return !a.dateSortie; }).length;
+    return {
+      encG: encG, depG: depG, impG: impG, stockG: stockG, v30: v30, m30: m30, ventePar: ventePar,
+      pertes: pertes, proches: proches, produitsP: produitsP, produitsG: g.produits || [], docs: docs,
+      impH: impH, lits: lits.length, occ: occ, cons: (h.consultations || []).filter(function (c) { var t = new Date(c.date).getTime(); return !isNaN(t) && t >= lim; }).length,
+      nbG: docs.length, nbP: produitsP.length, nbH: (h.patients || []).length
+    };
+  }
+
+  function carte(v, t, alerte) { return '<div class="carte' + (alerte ? " alerte" : "") + '"><div class="n">' + v + '</div><div class="t">' + t + "</div></div>"; }
+
+  function rendreReel(m) {
+    var enc = m.encG + m.v30, solde = enc - m.depG, impayes = m.impG + m.impH;
+    document.getElementById("reel").innerHTML =
+      carte(fcfa(solde), "solde de trésorerie", solde < 0) +
+      carte(fcfa(impayes), "impayés à récupérer", impayes > 0) +
+      carte(fcfa(m.v30), "ventes pharmacie · 30 j") +
+      carte(fcfa(m.m30), "marge pharmacie · 30 j") +
+      carte(fcfa(m.pertes), "valeur déjà périmée", m.pertes > 0) +
+      carte(fcfa(m.proches), "expire sous 60 jours", m.proches > 0) +
+      carte(m.occ + " / " + m.lits, "lits occupés", m.lits > 0 && m.occ / m.lits > 0.85) +
+      carte(m.cons, "consultations · 30 j");
+    var src = [];
+    if (m.nbG) src.push(m.nbG + " document(s) gestion");
+    if (m.nbP) src.push(m.nbP + " produit(s) pharmacie");
+    if (m.nbH) src.push(m.nbH + " patient(s) hôpital");
+    var b = document.getElementById("etatSrc");
+    b.textContent = src.length ? src.join(" · ") : "aucune donnée sur cet appareil";
+    b.className = "badge" + (src.length ? "" : " vide");
+  }
+
+  function scenario() {
+    return {
+      prix: Number(document.getElementById("sPrix").value) / 100,
+      rec: Number(document.getElementById("sRec").value) / 100,
+      del: Number(document.getElementById("sDel").value),
+      vol: Number(document.getElementById("sVol").value) / 100
+    };
+  }
+
+  function rendreProjection(m, s) {
+    var enc = m.encG + m.v30, dep = m.depG, impayes = m.impG + m.impH, base = enc - dep;
+    var parJourEntree = (enc / 30) * s.vol * (1 + s.prix * 0.6);
+    var parJourSortie = dep / 30;
+    var lignes = "", proj = "";
+    [30, 60, 90].forEach(function (H) {
+      var recup = impayes * s.rec * Math.min(1, H / 30);
+      var e = parJourEntree * H + recup, so = parJourSortie * H, solde = base + e - so;
+      lignes += "<tr><td>" + H + " jours</td><td class='d'>" + fcfa(e) + "</td><td class='d'>" + fcfa(so) + "</td><td class='d' style='color:" + (solde < 0 ? "#ff7b8a" : "#5ef2b0") + "'>" + fcfa(solde) + "</td></tr>";
+      if (H === 30) proj = carte(fcfa(solde), "solde projeté · 30 j", solde < 0);
+    });
+    var ent30 = parJourEntree * 30 + impayes * s.rec;
+    proj += carte(fcfa(ent30), "entrées projetées · 30 j") + carte(fcfa(impayes * (1 - s.rec)), "impayés non récupérés", true) + carte(fcfa(m.stockG), "stock immobilisé");
+    document.getElementById("proj").innerHTML = proj;
+    document.querySelector("#tproj tbody").innerHTML = lignes;
+  }
+
+  function rendreRisques(m, s) {
+    var L = [], vp = m.ventePar;
+    m.produitsP.forEach(function (x) {
+      var q = qteProd(x), vj = (vp[x.nom] || 0) / 30;
+      if (q <= 0) L.push(["Rupture", x.nom + " · stock épuisé", "maintenant"]);
+      else if (vj > 0) { var j = Math.floor(q / vj); if (j <= 15) L.push(["Rupture proche", x.nom + " · " + q + " en stock, " + vj.toFixed(1) + "/jour", "dans " + j + " j"]); }
+      (x.lots || []).forEach(function (l) {
+        var d = jours(l.per);
+        if (d !== null && d < 0) L.push(["Périmé", x.nom + " · lot " + (l.lot || "?") + " · " + l.qte + " unités", "depuis " + Math.abs(d) + " j"]);
+        else if (d !== null && d <= 30) L.push(["Périme bientôt", x.nom + " · lot " + (l.lot || "?") + " · " + l.qte + " unités", "dans " + d + " j"]);
+      });
+    });
+    m.produitsG.forEach(function (x) { var q = qteProd(x); if (q <= (Number(x.seuil) || 0)) L.push(["Stock bas", x.nom + " · " + q + " (seuil " + (x.seuil || 0) + ")", "à commander"]); });
+    m.docs.forEach(function (d) {
+      if ((d.type || "facture") !== "facture") return;
+      var reste = docTtc(d) - docPaye(d); if (reste <= 0) return;
+      var age = d.date ? -jours(d.date) : null;
+      if (age !== null && age > 30) L.push(["Impayé ancien", d.numero + " · " + fcfa(reste), age + " j de retard"]);
+    });
+    if (m.lits && m.occ / m.lits > 0.85) L.push(["Saturation", "lits occupés " + m.occ + "/" + m.lits, "maintenant"]);
+    if (!L.length) L.push(["Aucun risque détecté", "rien ne casse dans les 30 jours avec ces données", "—"]);
+    document.querySelector("#risques tbody").innerHTML = L.slice(0, 12).map(function (r) {
+      return "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td><td class='d'>" + r[2] + "</td></tr>";
+    }).join("");
+    return L;
+  }
+
+  function verdict(m, s, L) {
+    var enc = m.encG + m.v30, base = enc - m.depG;
+    var solde30 = base + ((enc / 30) * s.vol * (1 + s.prix * 0.6)) * 30 + (m.impG + m.impH) * s.rec - (m.depG / 30) * 30;
+    var t = "Avec ces règles, dans 30 jours ton solde serait de " + fcfa(solde30) + ". ";
+    t += solde30 < 0 ? "C'est une impasse : il faut encaisser les impayés ou réduire les sorties. " : "La trajectoire tient. ";
+    var urgent = L.filter(function (r) { return r[0] !== "Aucun risque détecté"; })[0];
+    t += urgent ? "Le premier point à traiter : " + urgent[0].toLowerCase() + " — " + urgent[1] + " (" + urgent[2] + ")." : "Aucun risque immédiat dans tes données.";
+    document.getElementById("verdict").textContent = t;
+  }
+
+  var DEMO = {
+    g: { clients: [{ nom: "Hôtel ALIMA" }], produits: [{ nom: "Ciment 50 kg", qte: 4, seuil: 10, achat: 4500, prix: 6500 }], mouvements: [{ type: "entree", montant: 420000 }, { type: "sortie", montant: 165000 }], docs: [{ type: "facture", numero: "FAC-2026-004", date: "2026-10-20", lignes: [{ qte: 4, prix: 75000 }], tva: true, paiements: [{ montant: 120000 }] }] },
+    p: { produits: [{ nom: "Paracétamol 500", seuil: 20, lots: [{ lot: "P2411", qte: 18, per: "2026-12-20", achat: 250, vente: 500 }, { lot: "P2501", qte: 120, per: "2027-08-01", achat: 250, vente: 500 }] }, { nom: "Amoxicilline 1g", seuil: 10, lots: [{ lot: "A2409", qte: 6, per: "2026-11-28", achat: 800, vente: 1500 }] }], ventes: [{ date: new Date(Date.now() - 2 * 86400000).toISOString(), total: 96000, marge: 42000, lignes: [{ nom: "Paracétamol 500", qte: 60 }, { nom: "Amoxicilline 1g", qte: 12 }] }, { date: new Date(Date.now() - 9 * 86400000).toISOString(), total: 74000, marge: 31000, lignes: [{ nom: "Paracétamol 500", qte: 48 }] }] },
+    h: { patients: [{ nom: "M." }, { nom: "S." }], lits: [{ id: "l1" }, { id: "l2" }, { id: "l3" }, { id: "l4" }], admissions: [{ patientNom: "M.", service: "Médecine", lit: "101", date: "2026-11-26" }, { patientNom: "S.", service: "Chirurgie", lit: "201", date: "2026-11-29" }], consultations: [{ date: new Date(Date.now() - 3 * 86400000).toISOString() }, { date: new Date(Date.now() - 8 * 86400000).toISOString() }], factures: [{ total: 85000, paiements: [{ montant: 30000 }] }] }
+  };
+
+  function chargerDemo() {
+    if (localStorage.getItem(KDEMO)) { alert("La démonstration est déjà chargée."); return; }
+    var bk = {};
+    [KG, KP, KH].forEach(function (k) { bk[k] = localStorage.getItem(k); });
+    ecrire(KBK, bk);
+    ecrire(KG, DEMO.g); ecrire(KP, DEMO.p); ecrire(KH, DEMO.h);
+    localStorage.setItem(KDEMO, "1");
+    alert("Jeu de démonstration chargé. Tes vraies données seront restaurées si tu cliques sur Effacer la démonstration.");
+    rendre();
+  }
+  function viderDemo() {
+    if (!localStorage.getItem(KDEMO)) { alert("Aucune démonstration chargée : tes données n'ont pas été touchées."); return; }
+    var bk = lire(KBK) || {};
+    [KG, KP, KH].forEach(function (k) { if (bk[k]) localStorage.setItem(k, bk[k]); else localStorage.removeItem(k); });
+    localStorage.removeItem(KDEMO); localStorage.removeItem(KBK);
+    alert("Démonstration effacée. Tes données réelles sont intactes.");
+    rendre();
+  }
+
+  function rendre() {
+    var m = monde(), s = scenario();
+    try { rendreReel(m); } catch (e) {}
+    try { rendreProjection(m, s); } catch (e) {}
+    var L = [];
+    try { L = rendreRisques(m, s); } catch (e) {}
+    try { verdict(m, s, L); } catch (e) {}
+  }
+
+  ["sPrix", "sRec", "sDel", "sVol"].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("input", function () {
+      document.getElementById("lPrix").textContent = (document.getElementById("sPrix").value > 0 ? "+" : "") + document.getElementById("sPrix").value + " %";
+      document.getElementById("lRec").textContent = document.getElementById("sRec").value + " %";
+      document.getElementById("lDel").textContent = document.getElementById("sDel").value + " jours";
+      document.getElementById("lVol").textContent = "×" + (document.getElementById("sVol").value / 100).toFixed(1).replace(".", ",");
+      rendre();
+    });
+  });
+  var bd = document.getElementById("demo"); if (bd) bd.onclick = chargerDemo;
+  var bv = document.getElementById("vider"); if (bv) bv.onclick = viderDemo;
+  rendre();
+})();
+
+</script></body></html>
