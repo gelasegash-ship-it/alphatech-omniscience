@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T10:51:42Z",
+ "maj": "2026-12-02T00:05:58Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -553,6 +553,16 @@
     "GitHub",
     "Hacker News",
     "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-02T00:05:58Z",
+   "examines": 35,
+   "retenus": 11,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News"
    ]
   }
  ],
@@ -2433,6 +2443,47 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "75ad72a941d7ec35",
+   "titre": "NullAITech/zoth-studio-v2",
+   "url": "https://github.com/NullAITech/zoth-studio-v2",
+   "source": "GitHub",
+   "resume": "Sovereign air-gapped AI development studio & operator cockpit. Zero cloud egress, 26 micro-tools, 24 workstations, 21 autonomous agents, biomorphic STDP memory, WebMCP + WebGPU client execution, and KVM isolation.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-02T00:05:58Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "61ef2fdd538540cc",
+   "titre": "Rmalavally/Agentic-Documentation-Framework",
+   "url": "https://github.com/Rmalavally/Agentic-Documentation-Framework",
+   "source": "GitHub",
+   "resume": "An agentic AI documentation framework for autonomous content generation, multi-agent orchestration, technical evaluation, editorial review, and iterative refinement using Claude Code.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "evaluation",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "orchestration"
+   ],
+   "vu": "2026-12-02T00:05:58Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4240,42 +4291,6 @@
     "agent",
     "agents",
     "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0ffd5f5783f897bc",
-   "titre": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-   "url": "http://arxiv.org/abs/2611.33093v1",
-   "source": "arXiv",
-   "resume": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChi",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-11-25T14:17:41Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "2d86acad7d216da8",
-   "titre": "U-Statistics-Powered LLM Reasoning",
-   "url": "http://arxiv.org/abs/2611.33064v1",
-   "source": "arXiv",
-   "resume": "Since its introduction by DeepSeek, group relative policy optimization (GRPO) has been widely adopted for training large reasoning models and agents, spurring a proliferation of its variants. Yet the group size, a crucial hyperparameter in ",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "reasoning"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
