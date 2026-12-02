@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T00:05:58Z",
+ "maj": "2026-12-02T08:58:02Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -564,6 +564,16 @@
     "GitHub",
     "Hacker News"
    ]
+  },
+  {
+   "ts": "2026-12-02T08:58:02Z",
+   "examines": 35,
+   "retenus": 12,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News"
+   ]
   }
  ],
  "capacites": [
@@ -1089,6 +1099,49 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-01T10:51:42Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "83f148c37ff55227",
+   "titre": "sanatanpanda77/Jarvis-Mark-LIX-main-",
+   "url": "https://github.com/sanatanpanda77/Jarvis-Mark-LIX-main-",
+   "source": "GitHub",
+   "resume": "Modular, local-first Autonomous Desktop AI Assistant (Mark 59) with 347+ plugins, Smart Tool Router, Agent-S3 vision control, Python Code Interpreter, DAG workflows, and Safe Sandbox.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "workflow",
+    "sandbox",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "sandbox"
+   ],
+   "vu": "2026-12-02T08:58:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "9e1d786f56fa40d6",
+   "titre": "sumitkapoor2511/ai-automation-platform",
+   "url": "https://github.com/sumitkapoor2511/ai-automation-platform",
+   "source": "GitHub",
+   "resume": "Production-grade, multi-tier AI automation platform powered by FastAPI, PostgreSQL, n8n autonomous agents (Google Gemini), and Nginx Reverse Proxy. Features OAuth2 JWT security, stateful conversational memory, and dynamic tool-calling orche",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-02T08:58:02Z",
    "statut": "candidat"
   },
   {
@@ -4259,42 +4312,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "74ba64189ab44ac6",
-   "titre": "asjames18/tidebot",
-   "url": "https://github.com/asjames18/tidebot",
-   "source": "GitHub",
-   "resume": "Self-hosted open-source Autonomous Multi-Agent Studio — bring your own model (OpenRouter, Ollama, vLLM), 1,500+ app integrations, local sandbox + cloud Linux desktops, installable desktop app.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "sandbox"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "sandbox"
-   ],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c39c6a595988af5c",
-   "titre": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
-   "url": "http://arxiv.org/abs/2611.33098v1",
-   "source": "arXiv",
-   "resume": "Agents built on frontier language models are expensive. At every step, the frontier model re-reads its entire context and executes every subtask regardless of its difficulty. This paper explores the simple thesis that much of this cost can ",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T14:17:41Z",
    "statut": "candidat"
   }
  ],
