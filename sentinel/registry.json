@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T08:58:02Z",
+ "maj": "2026-12-02T21:47:48Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -574,6 +574,17 @@
     "GitHub",
     "Hacker News"
    ]
+  },
+  {
+   "ts": "2026-12-02T21:47:48Z",
+   "examines": 60,
+   "retenus": 26,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1142,6 +1153,49 @@
     "memory"
    ],
    "vu": "2026-12-02T08:58:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c1ed535139f07cdd",
+   "titre": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+   "url": "http://arxiv.org/abs/2612.02456v1",
+   "source": "arXiv",
+   "resume": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnos",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "evaluation",
+    "reasoning",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation"
+   ],
+   "vu": "2026-12-02T21:47:48Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "fa521c5c54eaf422",
+   "titre": "babyblueviper1/invinoveritas",
+   "url": "https://github.com/babyblueviper1/invinoveritas",
+   "source": "GitHub",
+   "resume": "The verification layer for autonomous agents — an independent, capital-aware verdict before an irreversible action (/review), a cryptographically signed proof after, and a public on-chain track record, losses included. Free EdgeProof backte",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory",
+    "sandbox"
+   ],
+   "vu": "2026-12-02T21:47:48Z",
    "statut": "candidat"
   },
   {
@@ -2534,6 +2588,24 @@
     "orchestration"
    ],
    "vu": "2026-12-02T00:05:58Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "9fb0fe93d2765b26",
+   "titre": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+   "url": "http://arxiv.org/abs/2612.02447v1",
+   "source": "arXiv",
+   "resume": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vi",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "reasoning",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-02T21:47:48Z",
    "statut": "candidat"
   },
   {
@@ -4258,59 +4330,6 @@
    "mots_adoptables": [
     "rag"
    ],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9600b837ea39f93c",
-   "titre": "ducky8x/session-kit",
-   "url": "https://github.com/ducky8x/session-kit",
-   "source": "GitHub",
-   "resume": "Sets up each Claude Code session: single-agent or multi-agent, autonomous mode, standing rules, per-project context files, and task specs you approve before building.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "20056d557aab1c93",
-   "titre": "pratik-saptarshi/autonomous-engineering-platform",
-   "url": "https://github.com/pratik-saptarshi/autonomous-engineering-platform",
-   "source": "GitHub",
-   "resume": "Reference architecture and runbook for an autonomous engineering environment: agent skill library, Ralph execution loop, NeuroStrata memory backend, and supporting tooling.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0445c3e68424befb",
-   "titre": "kahlanhamza/video-edit",
-   "url": "https://github.com/kahlanhamza/video-edit",
-   "source": "GitHub",
-   "resume": "DirectorOS — autonomous multimodal video editing & documentary platform (durable cloud state + agentic tools on an OpenTimelineIO backbone). PLAN.md is the source of truth.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "multimodal"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
    "vu": "2026-11-25T04:10:23Z",
    "statut": "candidat"
   }
