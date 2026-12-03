@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T21:47:48Z",
+ "maj": "2026-12-03T11:30:27Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -579,6 +579,17 @@
    "ts": "2026-12-02T21:47:48Z",
    "examines": 60,
    "retenus": 26,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-03T11:30:27Z",
+   "examines": 60,
+   "retenus": 21,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2609,6 +2620,47 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "b7cac2c6fcc6012f",
+   "titre": "lobirus/malac",
+   "url": "https://github.com/lobirus/malac",
+   "source": "GitHub",
+   "resume": "Multi-Agent Loop for Autonomous Coding: a terminal-first AI coding agent in Rust, with parallel subagents, memory, browser control, a web UI and VS Code.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-03T11:30:27Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "28b991f77ef0f484",
+   "titre": "yashuyouwaraj/ORYNX",
+   "url": "https://github.com/yashuyouwaraj/ORYNX",
+   "source": "GitHub",
+   "resume": "Orynx is a distributed autonomous multi-agent AI operating system built with Spring Boot, Kafka, Redis, Kubernetes, and Next.js. It orchestrates intelligent AI organizations with realtime collaboration, memory systems, execution pipelines, ",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability",
+    "memory"
+   ],
+   "vu": "2026-12-03T11:30:27Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4290,44 +4342,6 @@
    "adoptable_localement": true,
    "mots_adoptables": [
     "retrieval",
-    "rag"
-   ],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e8226c13fd91bfc4",
-   "titre": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-   "url": "http://arxiv.org/abs/2611.32884v1",
-   "source": "arXiv",
-   "resume": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outco",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "evaluation"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "evaluation"
-   ],
-   "vu": "2026-11-25T04:10:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "85e3b5b8244da8fa",
-   "titre": "LittleChenLiya/dsh-superagent",
-   "url": "https://github.com/LittleChenLiya/dsh-superagent",
-   "source": "GitHub",
-   "resume": "Long-running autonomous execution plugin for DeepSeek Harness: one goal, model-planned parallel subtasks, one merged report, durable across restarts.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "rag"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
     "rag"
    ],
    "vu": "2026-11-25T04:10:23Z",
