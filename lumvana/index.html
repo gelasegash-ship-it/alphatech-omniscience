@@ -488,9 +488,29 @@ function defaults(){
     ref:{code:(Math.random().toString(36).slice(2,6)+Math.floor(Math.random()*90+10)).toUpperCase(),count:0},
     ledger:[]};
 }
+var MIG_G={"Femme":"F","Homme":"M","Non binaire":"X","Tout le monde":"A"};
+var MIG_I={"Relation sérieuse":"serious","Mariage":"marriage","Sorties":"dating","Amitié":"friends"};
+var MIG_L={"Français":"fr","English":"en","Português":"pt","Español":"es","Lingala":"ln","Kikongo":"fr","Anglais":"en"};
+function migrate(s){
+  if(!s||!s.me) return null;
+  var d=defaults(), m=s.me;
+  d.ref=s.ref||d.ref; d.plan=s.plan||"free"; d.coins=s.coins||0;
+  d.liked=s.liked||[]; d.passed=s.passed||[]; d.superliked=s.superliked||[];
+  d.matches=s.matches||[]; d.chats=s.chats||{}; d.ledger=s.ledger||[];
+  d.me.name=m.name||""; d.me.age=m.age||""; d.me.bio=m.bio||"";
+  d.me.city=CITIES[m.city]?m.city:"Brazzaville";
+  d.me.gender=MIG_G[m.gender]||"M"; d.me.seek=MIG_G[m.seek]||"F";
+  d.me.intent=MIG_I[m.intent]||"serious";
+  d.me.langs=(m.langs||[]).map(function(x){ return MIG_L[x]||x; }).filter(function(x){ return LANGS.indexOf(x)>=0; });
+  if(!d.me.langs.length) d.me.langs=["fr"];
+  d.me.ints=m.ints||[]; d.me.photos=m.photos||[];
+  d.geo=s.geo||null;
+  return d;
+}
 function load(){
   try{ var raw=localStorage.getItem(KEY)||localStorage.getItem("lumvana_v1"); S=raw?JSON.parse(raw):defaults(); }catch(e){ S=defaults(); }
   if(!S||!S.me) S=defaults();
+  if(S.v!==2){ var mig=migrate(S); S=mig||defaults(); }
   if(!S.lang) S.lang="fr"; if(!S.cur) S.cur="XAF"; if(!S.unit) S.unit="km";
   if(S.day!==today()){ S.day=today(); S.likes=0; S.supers=0; }
   save();
