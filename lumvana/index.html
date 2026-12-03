@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <title>LUMVANA · la rencontre qui éclaire</title>
-<meta name="description" content="LUMVANA : application de rencontre avec compatibilité expliquée, sécurité anti-arnaque, messagerie et offres claires. Hors ligne, sans compte, sans serveur.">
+<meta name="description" content="LUMVANA, application de rencontre internationale : 4 langues, 8 devises, distance réelle par GPS, appel vidéo, détecteur d'arnaque, données locales.">
 <meta name="theme-color" content="#120710">
-<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23120710'/><text x='32' y='45' font-size='38' text-anchor='middle' fill='%23ff4d7e' font-family='Georgia'>L</text></svg>">
 <style>
   :root{
@@ -18,30 +17,32 @@
   html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
   body{background:radial-gradient(900px 500px at 80% -8%,rgba(255,77,126,.16),transparent 60%),
-       radial-gradient(700px 420px at 0% 10%,rgba(255,196,107,.09),transparent 60%),var(--bg);
-       min-height:100vh}
+       radial-gradient(700px 420px at 0% 10%,rgba(255,196,107,.09),transparent 60%),var(--bg);min-height:100vh}
   .wrap{max-width:520px;margin:0 auto;padding:0 14px 96px}
-  header{display:flex;align-items:center;gap:10px;padding:16px 2px 10px;position:sticky;top:0;
-    background:linear-gradient(180deg,rgba(18,7,16,.97),rgba(18,7,16,.72) 70%,transparent);z-index:20}
-  .logo{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  header{display:flex;align-items:center;gap:9px;padding:14px 2px 8px;position:sticky;top:0;
+    background:linear-gradient(180deg,rgba(18,7,16,.98),rgba(18,7,16,.7) 72%,transparent);z-index:20}
+  .logo{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
     background:linear-gradient(150deg,#3a1028,#1a0a15);border:1px solid var(--line);
-    font-family:Georgia,serif;font-size:18px;color:var(--rose)}
-  .brand{font-size:15px;letter-spacing:.24em;font-weight:600}
-  .brand small{display:block;font-size:9.5px;letter-spacing:.18em;color:var(--mut);font-weight:400}
-  .pill{margin-left:auto;font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);
+    font-family:Georgia,serif;font-size:17px;color:var(--rose);flex:0 0 auto}
+  .brand{font-size:14px;letter-spacing:.22em;font-weight:600;line-height:1.1}
+  .brand small{display:block;font-size:9px;letter-spacing:.14em;color:var(--mut);font-weight:400}
+  .tools{margin-left:auto;display:flex;gap:5px;align-items:center}
+  select.mini{width:auto;padding:5px 6px;font-size:11px;border-radius:9px;background:#0f050c;
+    border:1px solid var(--line);color:var(--ink)}
+  .pill{font-size:10.5px;padding:4px 8px;border-radius:999px;border:1px solid var(--line);
     color:var(--gold);background:rgba(255,196,107,.07);white-space:nowrap}
   .tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tab{flex:0 0 auto;font-size:12.5px;padding:8px 13px;border-radius:999px;border:1px solid transparent;
     background:rgba(255,255,255,.04);color:var(--mut);cursor:pointer;white-space:nowrap}
-  .tab.on{background:linear-gradient(180deg,var(--rose),#d92f61);color:#1a0710;font-weight:700;border-color:transparent}
+  .tab.on{background:linear-gradient(180deg,var(--rose),#d92f61);color:#1a0710;font-weight:700}
   .view{display:none;animation:fade .22s ease}
   .view.on{display:block}
   @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
   .card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
     border-radius:18px;padding:16px;margin-bottom:12px}
   h2{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 4px}
-  h3{font-size:14px;margin:0 0 8px;letter-spacing:.02em}
+  h3{font-size:14px;margin:0 0 8px}
   .sub{color:var(--mut);font-size:12.5px;margin:0 0 12px}
   label{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:10px 0 5px}
   input,select,textarea{width:100%;background:#0f050c;border:1px solid var(--line);color:var(--ink);
@@ -54,77 +55,71 @@
   button.pri{background:linear-gradient(180deg,var(--rose),#d92f61);border-color:transparent;color:#1a0710}
   button.gold{background:linear-gradient(180deg,var(--gold),#e0a13f);border-color:transparent;color:#1a0f02}
   button.ghost{background:transparent}
-  button:disabled{opacity:.45;cursor:not-allowed}
   .row{display:flex;gap:8px;flex-wrap:wrap}
   .row > *{flex:1 1 120px}
-  /* carte de profil */
-  .stack{position:relative;height:min(74vh,560px);margin-top:6px}
+  .stack{position:relative;height:min(70vh,540px);margin-top:6px}
   .pcard{position:absolute;inset:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);
     background:var(--card);box-shadow:0 22px 50px rgba(0,0,0,.55);touch-action:pan-y;will-change:transform}
-  .pcard .ph{height:100%;display:flex;flex-direction:column;justify-content:flex-end;
-    padding:18px;color:#fff;position:relative}
+  .pcard .ph{height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;position:relative}
   .pcard .av{position:absolute;inset:0;display:grid;place-items:center;font-family:Georgia,serif;
     font-size:96px;color:rgba(255,255,255,.85)}
-  .pcard .grad{position:absolute;inset:0;background:linear-gradient(180deg,transparent 32%,rgba(8,3,7,.92))}
+  .pcard .grad{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,3,7,.94))}
   .pcard .meta{position:relative;z-index:2}
-  .pcard .nm{font-family:Georgia,serif;font-size:27px;line-height:1.1}
-  .pcard .nm span{font-size:19px;color:var(--rose2);margin-left:6px}
-  .pcard .li{font-size:12.5px;color:#e8d5de;margin-top:3px}
-  .pcard .bio{font-size:12.8px;color:#f0dfe6;margin-top:8px;max-height:4.4em;overflow:hidden}
-  .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
-  .tag{font-size:10.5px;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.14);
-    color:#fff;backdrop-filter:blur(4px)}
+  .pcard .nm{font-family:Georgia,serif;font-size:26px;line-height:1.1}
+  .pcard .nm span{font-size:18px;color:var(--rose2);margin-left:6px}
+  .pcard .li{font-size:12.4px;color:#e8d5de;margin-top:3px}
+  .pcard .bio{font-size:12.7px;color:#f0dfe6;margin-top:8px;max-height:4.2em;overflow:hidden}
+  .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+  .tag{font-size:10.5px;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff}
   .tag.d{background:rgba(255,77,126,.25);border:1px solid rgba(255,77,126,.5)}
   .score{position:absolute;top:14px;left:14px;z-index:3;background:rgba(10,4,8,.72);
-    border:1px solid var(--line);border-radius:14px;padding:8px 11px;backdrop-filter:blur(6px)}
+    border:1px solid var(--line);border-radius:14px;padding:8px 11px}
   .score b{font-family:Georgia,serif;font-size:20px;color:var(--gold)}
-  .score small{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+  .score small{display:block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
   .badge{position:absolute;top:14px;right:14px;z-index:3;font-size:9.5px;letter-spacing:.1em;
-    text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(74,222,128,.16);
-    border:1px solid rgba(74,222,128,.45);color:#b9f3cd}
-  .badge.demo{background:rgba(255,196,107,.14);border-color:rgba(255,196,107,.45);color:var(--gold)}
+    text-transform:uppercase;padding:4px 8px;border-radius:999px;background:rgba(255,196,107,.14);
+    border:1px solid rgba(255,196,107,.45);color:var(--gold)}
+  .badge.loc{top:auto;bottom:14px;right:14px;background:rgba(10,4,8,.7);color:#e8d5de;border-color:var(--line)}
   .stamp{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);
-    font-size:34px;font-weight:800;letter-spacing:.1em;padding:6px 16px;border-radius:12px;
+    font-size:32px;font-weight:800;letter-spacing:.1em;padding:6px 16px;border-radius:12px;
     border:3px solid;opacity:0;z-index:5;pointer-events:none}
   .stamp.like{color:var(--ok);border-color:var(--ok)}
   .stamp.nope{color:var(--bad);border-color:var(--bad)}
   .stamp.sup{color:var(--gold);border-color:var(--gold)}
-  .actions{display:flex;justify-content:center;gap:12px;margin-top:16px}
-  .ab{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:23px;
+  .actions{display:flex;justify-content:center;gap:12px;margin-top:14px}
+  .ab{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:22px;
     background:var(--card);border:1px solid var(--line);cursor:pointer;transition:transform .12s}
   .ab:active{transform:scale(.92)}
-  .ab.nope{color:var(--bad)} .ab.like{color:var(--ok)} .ab.sup{color:var(--gold)}
-  .ab.undo{color:var(--mut);font-size:18px}
-  .empty{text-align:center;color:var(--mut);font-size:13px;padding:40px 12px}
+  .ab.nope{color:var(--bad)} .ab.like{color:var(--ok)} .ab.sup{color:var(--gold)} .ab.undo{color:var(--mut);font-size:17px}
+  .empty{text-align:center;color:var(--mut);font-size:13px;padding:34px 12px}
   .list{display:flex;flex-direction:column;gap:8px}
   .item{display:flex;gap:11px;align-items:center;padding:11px;border-radius:14px;
     background:rgba(255,255,255,.035);border:1px solid rgba(255,77,126,.1);cursor:pointer}
-  .item:hover{border-color:var(--line)}
   .ava{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;
     font-size:19px;color:#fff;flex:0 0 auto}
   .item .t{flex:1;min-width:0}
-  .item .t b{font-size:14px;font-weight:600}
+  .item .t b{font-size:14px}
   .item .t span{display:block;font-size:11.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
-  /* chat */
-  .chatbox{height:min(56vh,430px);overflow-y:auto;padding:10px 2px;display:flex;flex-direction:column;gap:8px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok);flex:0 0 auto}
+  .chatbox{height:min(52vh,400px);overflow-y:auto;padding:10px 2px;display:flex;flex-direction:column;gap:8px}
   .msg{max-width:82%;padding:9px 13px;border-radius:16px;font-size:13.5px;line-height:1.45}
   .msg.me{align-self:flex-end;background:linear-gradient(180deg,var(--rose),#d92f61);color:#1a0710;border-bottom-right-radius:5px}
   .msg.them{align-self:flex-start;background:var(--card2);border:1px solid var(--line);border-bottom-left-radius:5px}
-  .msg.sys{align-self:center;font-size:11px;color:var(--mut);background:transparent;text-align:center;max-width:100%}
+  .msg.sys{align-self:center;font-size:11px;color:var(--mut);text-align:center;max-width:100%}
   .msg.warn{align-self:stretch;max-width:100%;background:rgba(248,113,113,.12);
     border:1px solid rgba(248,113,113,.45);color:#ffd7d7;font-size:12px}
   .composer{display:flex;gap:8px;margin-top:10px}
   .composer input{flex:1}
-  .kv{display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px dashed rgba(255,77,126,.14)}
-  .kv b{color:var(--gold);font-weight:600}
+  .kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;
+    border-bottom:1px dashed rgba(255,77,126,.14)}
+  .kv b{color:var(--gold);font-weight:600;text-align:right}
   .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:6px 0 10px}
   .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--gold))}
   .plan{border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;background:var(--card)}
   .plan.cur{border-color:var(--gold);box-shadow:0 0 0 1px rgba(255,196,107,.3) inset}
   .plan .pt{display:flex;align-items:baseline;gap:8px}
   .plan .pt b{font-size:15px}
-  .plan .pr{margin-left:auto;font-family:Georgia,serif;font-size:19px;color:var(--gold)}
+  .plan .pr{margin-left:auto;font-family:Georgia,serif;font-size:18px;color:var(--gold)}
   .plan ul{margin:8px 0 0;padding-left:17px;font-size:12.4px;color:#e6d3dc}
   .plan li{margin:3px 0}
   .note{font-size:11.6px;color:var(--mut);line-height:1.5}
@@ -146,218 +141,215 @@
     background:#2a1020;border:1px solid var(--line);color:var(--ink);padding:11px 16px;border-radius:14px;
     font-size:13px;opacity:0;transition:.25s;z-index:99;max-width:90vw;text-align:center}
   .toast.on{opacity:1;transform:translateX(-50%)}
-  .big{font-family:Georgia,serif;font-size:26px;color:var(--gold)}
   .sep{height:1px;background:var(--line);margin:14px 0}
   a{color:var(--rose2)}
-  @media(max-width:380px){.ab{width:52px;height:52px;font-size:20px}}
+  .flag{font-size:13px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="logo">L</div>
-    <div class="brand">LUMVANA<small>la rencontre qui éclaire</small></div>
-    <div class="pill" id="planPill">Gratuit</div>
+    <div class="brand">LUMVANA<small data-t="tagline">la rencontre qui éclaire</small></div>
+    <div class="tools">
+      <select class="mini" id="langSel" aria-label="Langue">
+        <option value="fr">FR</option><option value="en">EN</option><option value="pt">PT</option><option value="es">ES</option>
+      </select>
+      <select class="mini" id="curSel" aria-label="Devise"></select>
+      <div class="pill" id="planPill">Gratuit</div>
+    </div>
   </header>
 
   <div class="tabs" id="tabs">
-    <div class="tab on" data-v="decouvrir">Découvrir</div>
-    <div class="tab" data-v="likes">Qui m'a liké</div>
-    <div class="tab" data-v="matchs">Matchs</div>
-    <div class="tab" data-v="messages">Messages</div>
-    <div class="tab" data-v="moi">Moi</div>
-    <div class="tab" data-v="plus">Premium</div>
-    <div class="tab" data-v="securite">Sécurité</div>
+    <div class="tab on" data-v="decouvrir" data-t="tab.discover">Découvrir</div>
+    <div class="tab" data-v="likes" data-t="tab.likes">Qui m'a liké</div>
+    <div class="tab" data-v="matchs" data-t="tab.matches">Matchs</div>
+    <div class="tab" data-v="messages" data-t="tab.messages">Messages</div>
+    <div class="tab" data-v="moi" data-t="tab.me">Moi</div>
+    <div class="tab" data-v="plus" data-t="tab.premium">Premium</div>
+    <div class="tab" data-v="securite" data-t="tab.safety">Sécurité</div>
   </div>
 
-  <!-- DÉCOUVRIR -->
   <div class="view on" id="v-decouvrir">
     <div class="row" style="margin-bottom:8px">
-      <button class="ghost" id="btnFiltres" style="flex:0 0 auto">⚙︎ Filtres</button>
-      <button class="ghost" id="btnPicks" style="flex:0 0 auto">★ Top du jour</button>
-      <button class="ghost" id="btnBoost" style="flex:0 0 auto">🚀 Boost</button>
+      <button class="ghost" id="btnFiltres" style="flex:0 0 auto" data-t="btn.filters">⚙︎ Filtres</button>
+      <button class="ghost" id="btnGeo" style="flex:0 0 auto" data-t="btn.geo">📍 Ma position</button>
+      <button class="ghost" id="btnBoost" style="flex:0 0 auto" data-t="btn.boost">🚀 Boost</button>
     </div>
     <div id="filtres" style="display:none" class="card">
-      <h3>Filtres réels</h3>
+      <h3 data-t="filters.title">Filtres</h3>
       <div class="grid2">
-        <div><label>Âge min</label><input type="number" id="fAgeMin" min="18" max="99" value="18"></div>
-        <div><label>Âge max</label><input type="number" id="fAgeMax" min="18" max="99" value="60"></div>
+        <div><label data-t="filters.ageMin">Âge min</label><input type="number" id="fAgeMin" min="18" max="99" value="18"></div>
+        <div><label data-t="filters.ageMax">Âge max</label><input type="number" id="fAgeMax" min="18" max="99" value="60"></div>
       </div>
-      <label>Distance max (km)</label>
-      <input type="range" id="fDist" min="1" max="100" value="25" style="padding:0">
-      <div class="note" id="fDistLbl">25 km</div>
-      <label>Intention</label>
-      <select id="fIntent"><option value="">Toutes</option><option>Relation sérieuse</option><option>Mariage</option><option>Sorties</option><option>Amitié</option></select>
-      <label>Langue</label>
-      <select id="fLang"><option value="">Toutes</option><option>Français</option><option>Lingala</option><option>Kikongo</option><option>Anglais</option></select>
-      <label>Intérêts communs (au moins)</label>
-      <select id="fMin"><option value="0">Peu importe</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+      <label data-t="filters.distance">Distance max</label>
+      <input type="range" id="fDist" min="1" max="200" value="50" style="padding:0">
+      <div class="note" id="fDistLbl">50 km</div>
+      <label data-t="filters.intent">Intention</label>
+      <select id="fIntent"><option value="" data-t="opt.all">Toutes</option><option value="serious" data-t="intent.serious">Relation sérieuse</option><option value="marriage" data-t="intent.marriage">Mariage</option><option value="dating" data-t="intent.dating">Sorties</option><option value="friends" data-t="intent.friends">Amitié</option></select>
+      <label data-t="filters.language">Langue</label>
+      <select id="fLang"><option value="" data-t="opt.all">Toutes</option><option value="fr">Français</option><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option><option value="ln">Lingala</option></select>
+      <label data-t="filters.unit">Unité de distance</label>
+      <select id="fUnit"><option value="km">km</option><option value="mi">mi</option></select>
       <div class="row" style="margin-top:12px">
-        <button class="pri" id="btnApply">Appliquer</button>
-        <button class="ghost" id="btnReset">Réinitialiser</button>
+        <button class="pri" id="btnApply" data-t="btn.apply">Appliquer</button>
+        <button class="ghost" id="btnReset" data-t="btn.reset">Réinitialiser</button>
       </div>
     </div>
     <div class="stack" id="stack"></div>
     <div class="actions">
       <div class="ab undo" id="aUndo" title="Annuler">↺</div>
-      <div class="ab nope" id="aNope" title="Passer">✕</div>
-      <div class="ab sup" id="aSup" title="Super like">★</div>
-      <div class="ab like" id="aLove" title="J'aime">♥</div>
+      <div class="ab nope" id="aNope">✕</div>
+      <div class="ab sup" id="aSup">★</div>
+      <div class="ab like" id="aLove">♥</div>
     </div>
     <div class="note" id="quota" style="text-align:center;margin-top:10px"></div>
   </div>
 
-  <!-- QUI M'A LIKÉ -->
   <div class="view" id="v-likes">
     <div class="card">
-      <h2>Qui m'a liké</h2>
-      <p class="sub">Sur les applications connues, cette liste est le produit le plus vendu. Ici, tu la vois dès l'offre Plus, et le chiffre affiché est un vrai compte, pas une invention.</p>
+      <h2 data-t="likes.title">Qui m'a liké</h2>
+      <p class="sub" data-t="likes.sub">Cette liste est réservée à l'offre Plus. Le chiffre affiché est un vrai compte.</p>
       <div id="likesBox"></div>
     </div>
   </div>
 
-  <!-- MATCHS -->
   <div class="view" id="v-matchs">
     <div class="card">
-      <h2>Matchs</h2>
-      <p class="sub">Un match naît d'un like réciproque. Les profils marqués démo ne sont pas des personnes réelles : ils servent à éprouver l'application tant qu'aucun utilisateur n'est inscrit.</p>
+      <h2 data-t="matches.title">Matchs</h2>
+      <p class="sub" data-t="matches.sub">Un match naît d'un like réciproque. Les profils démo ne sont pas des personnes réelles.</p>
       <div class="list" id="matchsBox"></div>
     </div>
   </div>
 
-  <!-- MESSAGES -->
   <div class="view" id="v-messages">
     <div id="chatList"></div>
     <div id="chatView" style="display:none">
       <div class="card" style="padding:12px">
         <div class="row" style="align-items:center;flex-wrap:nowrap">
           <button class="ghost" id="btnBackChat" style="flex:0 0 auto">←</button>
-          <div class="t" style="flex:1"><b id="chatName">—</b><span class="note" id="chatSub"></span></div>
-          <button class="ghost" id="btnBlock" style="flex:0 0 auto">Bloquer</button>
+          <div class="t" style="flex:1;min-width:0"><b id="chatName">—</b><span class="note" id="chatSub"></span></div>
+          <button class="ghost" id="btnCall" style="flex:0 0 auto" data-t="btn.call">📹 Appel</button>
+          <button class="ghost" id="btnBlock" style="flex:0 0 auto" data-t="btn.block">Bloquer</button>
         </div>
       </div>
       <div class="chatbox" id="chatBox"></div>
       <div class="composer">
-        <input id="msgInput" placeholder="Écris un message…" autocomplete="off">
-        <button class="pri" id="btnSend">Envoyer</button>
+        <input id="msgInput" data-tp="ph.message" placeholder="Écris un message…" autocomplete="off">
+        <button class="pri" id="btnSend" data-t="btn.send">Envoyer</button>
       </div>
-      <div class="note" style="margin-top:8px">Les réponses des profils démo sont automatiques et signalées comme telles. Aucun message ne quitte cet appareil.</div>
+      <div class="note" style="margin-top:8px" data-t="chat.note">Les réponses des profils démo sont automatiques et signalées. Rien ne quitte cet appareil.</div>
     </div>
   </div>
 
-  <!-- MOI -->
   <div class="view" id="v-moi">
     <div class="card">
-      <h2>Mon profil</h2>
-      <p class="sub">Tout est stocké sur cet appareil. Aucun compte, aucun serveur, aucune revente de données.</p>
-      <label>Prénom</label><input id="pName" placeholder="Ton prénom">
+      <h2 data-t="me.title">Mon profil</h2>
+      <p class="sub" data-t="me.sub">Tout est stocké sur cet appareil. Aucun compte, aucun serveur.</p>
+      <label data-t="me.name">Prénom</label><input id="pName">
       <div class="grid2">
-        <div><label>Âge</label><input id="pAge" type="number" min="18" max="99" placeholder="18+"></div>
-        <div><label>Ville / quartier</label><input id="pCity" placeholder="Brazzaville"></div>
+        <div><label data-t="me.age">Âge</label><input id="pAge" type="number" min="18" max="99"></div>
+        <div><label data-t="me.city">Ville</label><select id="pCity"></select></div>
       </div>
       <div class="grid2">
-        <div><label>Je suis</label><select id="pGender"><option>Femme</option><option>Homme</option><option>Non binaire</option></select></div>
-        <div><label>Je cherche</label><select id="pSeek"><option>Femme</option><option>Homme</option><option>Tout le monde</option></select></div>
+        <div><label data-t="me.gender">Je suis</label><select id="pGender"><option value="F" data-t="g.f">Femme</option><option value="M" data-t="g.m">Homme</option><option value="X" data-t="g.x">Non binaire</option></select></div>
+        <div><label data-t="me.seek">Je cherche</label><select id="pSeek"><option value="F" data-t="g.f">Femme</option><option value="M" data-t="g.m">Homme</option><option value="A" data-t="g.all">Tout le monde</option></select></div>
       </div>
-      <label>Intention</label>
-      <select id="pIntent"><option>Relation sérieuse</option><option>Mariage</option><option>Sorties</option><option>Amitié</option></select>
-      <label>À propos (80 caractères minimum)</label>
-      <textarea id="pBio" placeholder="Ce que tu aimes, ce que tu cherches, ce que tu ne veux pas."></textarea>
-      <label>Langues</label>
-      <div class="chips" id="langChips"></div>
-      <label>Intérêts</label>
-      <div class="chips" id="intChips"></div>
-      <label>Photos (6 maximum, stockées ici seulement)</label>
-      <div class="grid2" id="photos"></div>
+      <label data-t="me.intent">Intention</label>
+      <select id="pIntent"><option value="serious" data-t="intent.serious">Relation sérieuse</option><option value="marriage" data-t="intent.marriage">Mariage</option><option value="dating" data-t="intent.dating">Sorties</option><option value="friends" data-t="intent.friends">Amitié</option></select>
+      <label data-t="me.bio">À propos</label>
+      <textarea id="pBio" data-tp="me.bioPh" placeholder="Ce que tu aimes, ce que tu cherches."></textarea>
+      <label data-t="me.langs">Langues</label><div class="chips" id="langChips"></div>
+      <label data-t="me.interests">Intérêts</label><div class="chips" id="intChips"></div>
+      <label data-t="me.photos">Photos</label><div class="grid2" id="photos"></div>
       <input type="file" id="photoInput" accept="image/*" style="margin-top:8px">
       <div class="row" style="margin-top:14px">
-        <button class="pri" id="btnSaveMe">Enregistrer</button>
-        <button class="ghost" id="btnExport">Exporter</button>
-        <button class="ghost" id="btnImport">Importer</button>
+        <button class="pri" id="btnSaveMe" data-t="btn.save">Enregistrer</button>
+        <button class="ghost" id="btnExport" data-t="btn.export">Exporter</button>
+        <button class="ghost" id="btnImport" data-t="btn.import">Importer</button>
       </div>
       <input type="file" id="importInput" accept="application/json" style="display:none">
       <div class="sep"></div>
-      <h3>Score de confiance (mesuré, pas décoratif)</h3>
+      <h3 data-t="me.trust">Score de confiance</h3>
       <div class="bar"><i id="confBar" style="width:0%"></i></div>
       <div class="note" id="confTxt">—</div>
-      <div class="warnbox">Ce score mesure la <b>complétude de ton profil</b>, pas ton identité. Une vraie vérification d'identité exige un prestataire (Onfido, Stripe Identity) : elle n'est pas simulée ici.</div>
+      <div class="warnbox" data-t="me.trustNote">Ce score mesure la complétude du profil, pas l'identité.</div>
     </div>
     <div class="card">
-      <h2>Mon lien et mon code</h2>
-      <p class="sub">Chaque personne qui installe l'application par ton lien te rapporte 1 point de parrainage. Le compteur est local et réel.</p>
-      <div class="kv"><span>Code</span><b id="refCode">—</b></div>
-      <div class="kv"><span>Parrainages</span><b id="refCount">0</b></div>
-      <div class="row" style="margin-top:10px">
-        <button id="btnShare">Partager sur WhatsApp</button>
-        <button class="ghost" id="btnCopy">Copier le lien</button>
+      <h2 data-t="me.sync">Transfert entre appareils</h2>
+      <p class="sub" data-t="me.syncSub">Un lien contient ton profil encodé. Tu l'ouvres sur l'autre appareil, il fusionne. Aucun serveur.</p>
+      <div class="row">
+        <button id="btnTransfer" data-t="btn.transfer">Créer le lien de transfert</button>
+        <button class="ghost" id="btnShare" data-t="btn.share">Partager</button>
       </div>
+      <div class="kv" style="margin-top:10px"><span data-t="me.refCode">Code</span><b id="refCode">—</b></div>
+      <div class="kv"><span data-t="me.refCount">Parrainages</span><b id="refCount">0</b></div>
+      <div id="transferBox"></div>
     </div>
   </div>
 
-  <!-- PREMIUM -->
   <div class="view" id="v-plus">
     <div class="card">
-      <h2>Offres</h2>
-      <p class="sub">Trois niveaux, des prix lisibles, aucun débit automatique caché. L'activation est manuelle après réception du paiement : l'application ne prélève rien d'elle-même.</p>
+      <h2 data-t="premium.title">Offres</h2>
+      <p class="sub" id="fxNote">—</p>
       <div id="plans"></div>
       <div class="sep"></div>
-      <h3>Pièces</h3>
-      <p class="sub">Super like = 2 pièces. Boost 30 minutes = 5 pièces. Cadeau virtuel = 3 pièces.</p>
-      <div class="row">
-        <button class="gold" data-coins="10">10 pièces · 500 FCFA</button>
-        <button class="gold" data-coins="30">30 pièces · 1 200 FCFA</button>
-        <button class="gold" data-coins="80">80 pièces · 2 500 FCFA</button>
-      </div>
-      <div class="kv" style="margin-top:12px"><span>Solde de pièces</span><b id="coinBal">0</b></div>
-      <div class="warnbox">Aucun paiement n'est encaissé dans cette application. Le bouton enregistre une demande d'activation avec référence : tu paies par MTN MoMo ou Airtel Money, puis l'activation se fait après vérification. C'est lent, mais c'est honnête.</div>
+      <h3 data-t="premium.coins">Pièces</h3>
+      <p class="sub" data-t="premium.coinsSub">Super like = 2 pièces. Boost 30 minutes = 5 pièces.</p>
+      <div class="row" id="coinBtns"></div>
+      <div class="kv" style="margin-top:12px"><span data-t="premium.balance">Solde</span><b id="coinBal">0</b></div>
+      <div class="warnbox" data-t="premium.payNote">Aucun paiement n'est encaissé ici. La demande est enregistrée, l'activation se fait après vérification.</div>
     </div>
     <div class="card">
-      <h2>Combien ça peut rapporter</h2>
-      <p class="sub">Calculateur de revenu net de frais de plateforme, sur tes propres hypothèses. Il ne promet rien : il multiplie.</p>
+      <h2 data-t="premium.methods">Moyens de paiement par pays</h2>
+      <div id="methods"></div>
+    </div>
+    <div class="card">
+      <h2 data-t="premium.revenue">Combien ça peut rapporter</h2>
+      <p class="sub" data-t="premium.revenueSub">Calculateur sur tes hypothèses. Il ne promet rien : il multiplie.</p>
       <div class="grid2">
-        <div><label>Utilisateurs actifs</label><input type="number" id="rUsers" value="1000" min="0"></div>
-        <div><label>% qui paient</label><input type="number" id="rConv" value="4" min="0" max="100"></div>
+        <div><label data-t="premium.users">Utilisateurs actifs</label><input type="number" id="rUsers" value="1000" min="0"></div>
+        <div><label data-t="premium.conv">% qui paient</label><input type="number" id="rConv" value="4" min="0" max="100"></div>
       </div>
       <div class="grid2">
-        <div><label>Prix moyen / mois (FCFA)</label><input type="number" id="rPrice" value="3500" min="0"></div>
-        <div><label>Pièces / utilisateur payant</label><input type="number" id="rCoins" value="1200" min="0"></div>
+        <div><label data-t="premium.price">Prix moyen / mois</label><input type="number" id="rPrice" value="3500" min="0"></div>
+        <div><label data-t="premium.coinsPer">Pièces / payant</label><input type="number" id="rCoins" value="1200" min="0"></div>
       </div>
       <div class="sep"></div>
-      <div class="kv"><span>Abonnements</span><b id="rSub">—</b></div>
-      <div class="kv"><span>Pièces</span><b id="rCoin">—</b></div>
-      <div class="kv"><span>Total mensuel</span><b id="rTot">—</b></div>
-      <div class="kv"><span>Total annuel</span><b id="rYear">—</b></div>
-      <div class="note" style="margin-top:8px">Hypothèse de conversion non prouvée. Les applications de rencontre connues tournent entre 2 % et 6 % d'utilisateurs payants ; je prends ta valeur, pas la mienne.</div>
+      <div class="kv"><span data-t="premium.subs">Abonnements</span><b id="rSub">—</b></div>
+      <div class="kv"><span data-t="premium.coinRev">Pièces</span><b id="rCoin">—</b></div>
+      <div class="kv"><span data-t="premium.total">Total mensuel</span><b id="rTot">—</b></div>
+      <div class="kv"><span data-t="premium.year">Total annuel</span><b id="rYear">—</b></div>
     </div>
     <div class="card">
-      <h2>Registre des activations</h2>
+      <h2 data-t="premium.ledger">Registre</h2>
       <div id="ledgerBox" class="list"></div>
     </div>
   </div>
 
-  <!-- SÉCURITÉ -->
   <div class="view" id="v-securite">
     <div class="card">
-      <h2>Sécurité</h2>
-      <p class="sub">Une application de rencontre sans protection est un guet-apens. Voici les protections réelles, et celles qui ne le sont pas.</p>
-      <div class="kv"><span>Mode invisible (Elite)</span><b id="sInvisible">désactivé</b></div>
-      <div class="row" style="margin-top:8px">
-        <button id="btnInvisible">Basculer</button>
-      </div>
-      <div class="kv" style="margin-top:10px"><span>Flouter ma photo avant match</span><b id="sBlur">désactivé</b></div>
-      <div class="row" style="margin-top:8px"><button id="btnBlur">Basculer</button></div>
+      <h2 data-t="safety.title">Sécurité</h2>
+      <p class="sub" data-t="safety.sub">Les protections réelles, et celles qui ne le sont pas.</p>
+      <div class="kv"><span data-t="safety.invisible">Mode invisible (Élite)</span><b id="sInvisible">—</b></div>
+      <div class="row" style="margin-top:8px"><button id="btnInvisible" data-t="safety.toggle">Basculer</button></div>
+      <div class="kv" style="margin-top:10px"><span data-t="safety.blur">Flouter ma photo</span><b id="sBlur">—</b></div>
+      <div class="row" style="margin-top:8px"><button id="btnBlur" data-t="safety.toggle">Basculer</button></div>
       <div class="sep"></div>
-      <h3>Détecteur d'arnaque</h3>
-      <p class="sub">Chaque message que tu reçois ou que tu écris est analysé localement. Si un schéma classique apparaît (demande d'argent, code, colis, crypto, visa), un avertissement s'affiche dans la conversation.</p>
+      <h3 data-t="safety.scam">Détecteur d'arnaque</h3>
       <div id="scamDemo"></div>
       <div class="sep"></div>
-      <h3>Ce qui est vrai, ce qui ne l'est pas</h3>
-      <div class="okbox"><b>Vrai :</b> blocage, signalement, détecteur d'arnaque, floutage, mode invisible, distance approximative, données stockées sur ton appareil uniquement, export et suppression en un clic.</div>
-      <div class="warnbox"><b>Pas fait ici :</b> vérification d'identité biométrique, modération par des humains, chiffrement de bout en bout entre deux appareils (il n'y a pas encore de serveur). Ces trois points exigent une infrastructure et une équipe. Je ne les affiche pas comme acquis.</div>
+      <h3 data-t="safety.report">Signalement daté</h3>
+      <p class="sub" data-t="safety.reportSub">Génère une pièce horodatée, prête à envoyer à un modérateur ou à la police.</p>
+      <label data-t="safety.reportWho">Profil concerné</label><input id="repWho" placeholder="Nom ou identifiant">
+      <label data-t="safety.reportWhy">Faits</label><textarea id="repWhy" data-tp="safety.reportWhyPh" placeholder="Ce qui s'est passé, quand, avec quels mots."></textarea>
+      <div class="row" style="margin-top:10px"><button class="pri" id="btnReport" data-t="btn.generate">Générer le signalement</button></div>
+      <div id="reportOut"></div>
       <div class="sep"></div>
-      <h3>Numéros utiles (Congo)</h3>
-      <div class="note">Police : 117 · Pompiers : 118 · Urgences médicales : 116. En cas de chantage à la photo, ne paie jamais : coupe le contact, conserve les preuves, signale à la police et bloque le compte.</div>
-      <div class="row" style="margin-top:12px"><button class="ghost" id="btnWipe">Effacer toutes mes données</button></div>
+      <h3 data-t="safety.true">Ce qui est vrai, ce qui ne l'est pas</h3>
+      <div class="okbox" data-t="safety.trueBox">Vrai : blocage, signalement, détecteur d'arnaque, floutage, mode invisible, distance GPS réelle, appel vidéo réel, données locales, export et suppression.</div>
+      <div class="warnbox" data-t="safety.falseBox">Pas fait ici : vérification d'identité biométrique, modération humaine, chiffrement de bout en bout entre deux appareils.</div>
+      <div class="row" style="margin-top:12px"><button class="ghost" id="btnWipe" data-t="safety.wipe">Effacer mes données</button></div>
     </div>
   </div>
 </div>
@@ -367,119 +359,224 @@
 <script>
 (function(){
 "use strict";
-var KEY="lumvana_v1";
-var INTERESTS=["Musique","Cuisine","Voyage","Sport","Cinéma","Lecture","Business","Foi","Danse","Photographie","Mode","Nature","Jeux","Technologie","Art","Podcast","Café","Randonnée","Fitness","Crypto","Langues","Famille","Animaux","Cuisine locale","Moto","Plage","Théâtre","Bénévolat","Astronomie","Écriture"];
-var LANGS=["Français","Lingala","Kikongo","Anglais"];
-var PLANS={
-  free:{n:"Gratuit",p:0,likes:20,sup:1,boost:0,seeLikes:false,undo:3,invisible:false,feats:["20 j'aime par jour","1 super like par semaine","3 retours arrière","Messagerie illimitée après match","Détecteur d'arnaque"]},
-  plus:{n:"Plus",p:2500,likes:9999,sup:30,boost:1,seeLikes:true,undo:9999,invisible:false,feats:["J'aime illimités","Voir qui t'a liké","30 super likes par jour","1 boost par mois","Retour arrière illimité","Badge Plus"]},
-  elite:{n:"Élite",p:9000,likes:9999,sup:99,boost:3,seeLikes:true,undo:9999,invisible:true,feats:["Tout Plus","Mode invisible","Contrôle de visibilité","3 boosts par mois","Top du jour prioritaire","Badge Élite"]}
+var KEY="lumvana_v2";
+
+/* ============ 1. LANGUES ============ */
+var I18N={
+fr:{tagline:"la rencontre qui éclaire","tab.discover":"Découvrir","tab.likes":"Qui m'a liké","tab.matches":"Matchs","tab.messages":"Messages","tab.me":"Moi","tab.premium":"Premium","tab.safety":"Sécurité",
+"btn.filters":"⚙︎ Filtres","btn.geo":"📍 Ma position","btn.boost":"🚀 Boost","btn.apply":"Appliquer","btn.reset":"Réinitialiser","btn.save":"Enregistrer","btn.export":"Exporter","btn.import":"Importer","btn.transfer":"Créer le lien de transfert","btn.share":"Partager","btn.call":"📹 Appel","btn.block":"Bloquer","btn.send":"Envoyer","btn.generate":"Générer le signalement",
+"filters.title":"Filtres","filters.ageMin":"Âge min","filters.ageMax":"Âge max","filters.distance":"Distance max","filters.intent":"Intention","filters.language":"Langue","filters.unit":"Unité de distance","opt.all":"Toutes",
+"intent.serious":"Relation sérieuse","intent.marriage":"Mariage","intent.dating":"Sorties","intent.friends":"Amitié",
+"g.f":"Femme","g.m":"Homme","g.x":"Non binaire","g.all":"Tout le monde",
+"likes.title":"Qui m'a liké","likes.sub":"Cette liste est réservée à l'offre Plus. Le chiffre affiché est un vrai compte.",
+"matches.title":"Matchs","matches.sub":"Un match naît d'un like réciproque. Les profils démo ne sont pas des personnes réelles.",
+"chat.note":"Les réponses des profils démo sont automatiques et signalées. Rien ne quitte cet appareil.","ph.message":"Écris un message…",
+"me.title":"Mon profil","me.sub":"Tout est stocké sur cet appareil. Aucun compte, aucun serveur.","me.name":"Prénom","me.age":"Âge","me.city":"Ville","me.gender":"Je suis","me.seek":"Je cherche","me.intent":"Intention","me.bio":"À propos","me.bioPh":"Ce que tu aimes, ce que tu cherches.","me.langs":"Langues","me.interests":"Intérêts","me.photos":"Photos","me.trust":"Score de confiance","me.trustNote":"Ce score mesure la complétude du profil, pas l'identité.","me.sync":"Transfert entre appareils","me.syncSub":"Un lien contient ton profil encodé. Tu l'ouvres sur l'autre appareil, il fusionne. Aucun serveur.","me.refCode":"Code","me.refCount":"Parrainages",
+"premium.title":"Offres","premium.coins":"Pièces","premium.coinsSub":"Super like = 2 pièces. Boost 30 minutes = 5 pièces.","premium.balance":"Solde","premium.payNote":"Aucun paiement n'est encaissé ici. La demande est enregistrée, l'activation se fait après vérification.","premium.methods":"Moyens de paiement par pays","premium.revenue":"Combien ça peut rapporter","premium.revenueSub":"Calculateur sur tes hypothèses. Il ne promet rien : il multiplie.","premium.users":"Utilisateurs actifs","premium.conv":"% qui paient","premium.price":"Prix moyen / mois","premium.coinsPer":"Pièces / payant","premium.subs":"Abonnements","premium.coinRev":"Pièces","premium.total":"Total mensuel","premium.year":"Total annuel","premium.ledger":"Registre",
+"safety.title":"Sécurité","safety.sub":"Les protections réelles, et celles qui ne le sont pas.","safety.invisible":"Mode invisible (Élite)","safety.blur":"Flouter ma photo","safety.toggle":"Basculer","safety.scam":"Détecteur d'arnaque","safety.report":"Signalement daté","safety.reportSub":"Génère une pièce horodatée, prête à envoyer à un modérateur ou à la police.","safety.reportWho":"Profil concerné","safety.reportWhy":"Faits","safety.reportWhyPh":"Ce qui s'est passé, quand, avec quels mots.","safety.true":"Ce qui est vrai, ce qui ne l'est pas","safety.trueBox":"Vrai : blocage, signalement, détecteur d'arnaque, floutage, mode invisible, distance GPS réelle, appel vidéo réel, données locales, export et suppression.","safety.falseBox":"Pas fait ici : vérification d'identité biométrique, modération humaine, chiffrement de bout en bout entre deux appareils.","safety.wipe":"Effacer mes données",
+"m.plan":"Gratuit","m.compat":"compatibilité","m.demo":"démo","m.like":"J'AIME","m.nope":"PASSE","m.sup":"SUPER","m.km":"km","m.mi":"mi","m.quota":"j'aime aujourd'hui","m.supers":"Super likes","m.empty":"Aucun profil ne passe tes filtres.","m.replay":"Relancer la pile","m.geoOk":"Position GPS utilisée. Les distances sont réelles.","m.geoNo":"Position refusée : distance calculée depuis ta ville.","m.matchWith":"Match avec","m.noMatch":"Aucun match pour le moment.","m.sent":"Like envoyé à","m.undo":"Action annulée.","m.callDone":"Lien d'appel créé.","m.copied":"Lien copié.","m.saved":"Profil enregistré.","m.adult":"Réservé aux 18 ans et plus.","m.blocked":"Profil bloqué.","m.reportDone":"Signalement généré et copié.","m.transferDone":"Lien de transfert créé : ouvre-le sur l'autre appareil.","m.imported":"Profil importé.","m.wiped":"Données effacées."},
+en:{tagline:"the meeting that lights up","tab.discover":"Discover","tab.likes":"Who liked me","tab.matches":"Matches","tab.messages":"Messages","tab.me":"Me","tab.premium":"Premium","tab.safety":"Safety",
+"btn.filters":"⚙︎ Filters","btn.geo":"📍 My location","btn.boost":"🚀 Boost","btn.apply":"Apply","btn.reset":"Reset","btn.save":"Save","btn.export":"Export","btn.import":"Import","btn.transfer":"Create transfer link","btn.share":"Share","btn.call":"📹 Call","btn.block":"Block","btn.send":"Send","btn.generate":"Generate report",
+"filters.title":"Filters","filters.ageMin":"Min age","filters.ageMax":"Max age","filters.distance":"Max distance","filters.intent":"Intent","filters.language":"Language","filters.unit":"Distance unit","opt.all":"All",
+"intent.serious":"Serious relationship","intent.marriage":"Marriage","intent.dating":"Dating","intent.friends":"Friendship",
+"g.f":"Woman","g.m":"Man","g.x":"Non-binary","g.all":"Everyone",
+"likes.title":"Who liked me","likes.sub":"This list is part of Plus. The number shown is a real count.",
+"matches.title":"Matches","matches.sub":"A match comes from a mutual like. Demo profiles are not real people.",
+"chat.note":"Demo profiles reply automatically and are labelled. Nothing leaves this device.","ph.message":"Write a message…",
+"me.title":"My profile","me.sub":"Everything is stored on this device. No account, no server.","me.name":"First name","me.age":"Age","me.city":"City","me.gender":"I am","me.seek":"I am looking for","me.intent":"Intent","me.bio":"About","me.bioPh":"What you like, what you want.","me.langs":"Languages","me.interests":"Interests","me.photos":"Photos","me.trust":"Trust score","me.trustNote":"This score measures profile completeness, not identity.","me.sync":"Device transfer","me.syncSub":"A link carries your encoded profile. Open it on the other device and it merges. No server.","me.refCode":"Code","me.refCount":"Referrals",
+"premium.title":"Plans","premium.coins":"Coins","premium.coinsSub":"Super like = 2 coins. 30-minute boost = 5 coins.","premium.balance":"Balance","premium.payNote":"No payment is taken here. The request is recorded and activation happens after verification.","premium.methods":"Payment methods by country","premium.revenue":"What it can earn","premium.revenueSub":"A calculator on your assumptions. It promises nothing: it multiplies.","premium.users":"Active users","premium.conv":"% who pay","premium.price":"Average price / month","premium.coinsPer":"Coins / payer","premium.subs":"Subscriptions","premium.coinRev":"Coins","premium.total":"Monthly total","premium.year":"Yearly total","premium.ledger":"Ledger",
+"safety.title":"Safety","safety.sub":"The real protections, and the ones that are not.","safety.invisible":"Invisible mode (Elite)","safety.blur":"Blur my photo","safety.toggle":"Toggle","safety.scam":"Scam detector","safety.report":"Dated report","safety.reportSub":"Builds a timestamped document you can send to a moderator or the police.","safety.reportWho":"Profile involved","safety.reportWhy":"Facts","safety.reportWhyPh":"What happened, when, in which words.","safety.true":"What is true, what is not","safety.trueBox":"True: blocking, reporting, scam detection, blurring, invisible mode, real GPS distance, real video call, local data, export and deletion.","safety.falseBox":"Not done here: biometric identity checks, human moderation, end-to-end encryption between two devices.","safety.wipe":"Erase my data",
+"m.plan":"Free","m.compat":"match score","m.demo":"demo","m.like":"LIKE","m.nope":"NOPE","m.sup":"SUPER","m.km":"km","m.mi":"mi","m.quota":"likes today","m.supers":"Super likes","m.empty":"No profile passes your filters.","m.replay":"Restart the deck","m.geoOk":"GPS position used. Distances are real.","m.geoNo":"Location refused: distance from your city.","m.matchWith":"Match with","m.noMatch":"No match yet.","m.sent":"Like sent to","m.undo":"Action undone.","m.callDone":"Call link created.","m.copied":"Link copied.","m.saved":"Profile saved.","m.adult":"18 and over only.","m.blocked":"Profile blocked.","m.reportDone":"Report generated and copied.","m.transferDone":"Transfer link created: open it on the other device.","m.imported":"Profile imported.","m.wiped":"Data erased."},
+pt:{tagline:"o encontro que ilumina","tab.discover":"Descobrir","tab.likes":"Quem gostou","tab.matches":"Matches","tab.messages":"Mensagens","tab.me":"Eu","tab.premium":"Premium","tab.safety":"Segurança",
+"btn.filters":"⚙︎ Filtros","btn.geo":"📍 Minha posição","btn.boost":"🚀 Boost","btn.apply":"Aplicar","btn.reset":"Reiniciar","btn.save":"Guardar","btn.export":"Exportar","btn.import":"Importar","btn.transfer":"Criar link de transferência","btn.share":"Partilhar","btn.call":"📹 Chamada","btn.block":"Bloquear","btn.send":"Enviar","btn.generate":"Gerar denúncia",
+"filters.title":"Filtros","filters.ageMin":"Idade mín.","filters.ageMax":"Idade máx.","filters.distance":"Distância máx.","filters.intent":"Intenção","filters.language":"Língua","filters.unit":"Unidade","opt.all":"Todas",
+"intent.serious":"Relação séria","intent.marriage":"Casamento","intent.dating":"Encontros","intent.friends":"Amizade",
+"g.f":"Mulher","g.m":"Homem","g.x":"Não binário","g.all":"Todos",
+"likes.title":"Quem gostou de mim","likes.sub":"Esta lista faz parte do Plus. O número mostrado é real.",
+"matches.title":"Matches","matches.sub":"Um match nasce de um gosto mútuo. Os perfis demo não são pessoas reais.",
+"chat.note":"Os perfis demo respondem automaticamente e estão marcados. Nada sai deste aparelho.","ph.message":"Escreve uma mensagem…",
+"me.title":"Meu perfil","me.sub":"Tudo fica neste aparelho. Sem conta, sem servidor.","me.name":"Nome","me.age":"Idade","me.city":"Cidade","me.gender":"Eu sou","me.seek":"Procuro","me.intent":"Intenção","me.bio":"Sobre","me.bioPh":"O que gostas, o que procuras.","me.langs":"Línguas","me.interests":"Interesses","me.photos":"Fotos","me.trust":"Pontuação de confiança","me.trustNote":"Mede a completude do perfil, não a identidade.","me.sync":"Transferência entre aparelhos","me.syncSub":"Um link leva o teu perfil codificado. Abre-o no outro aparelho e ele funde. Sem servidor.","me.refCode":"Código","me.refCount":"Convites",
+"premium.title":"Ofertas","premium.coins":"Moedas","premium.coinsSub":"Super like = 2 moedas. Boost 30 minutos = 5 moedas.","premium.balance":"Saldo","premium.payNote":"Nenhum pagamento é cobrado aqui. O pedido é registado e a ativação vem depois da verificação.","premium.methods":"Pagamentos por país","premium.revenue":"Quanto pode render","premium.revenueSub":"Calculadora com as tuas hipóteses. Não promete nada: multiplica.","premium.users":"Utilizadores ativos","premium.conv":"% que pagam","premium.price":"Preço médio / mês","premium.coinsPer":"Moedas / pagante","premium.subs":"Assinaturas","premium.coinRev":"Moedas","premium.total":"Total mensal","premium.year":"Total anual","premium.ledger":"Registo",
+"safety.title":"Segurança","safety.sub":"As proteções reais, e as que não são.","safety.invisible":"Modo invisível (Elite)","safety.blur":"Desfocar a minha foto","safety.toggle":"Alternar","safety.scam":"Detetor de fraude","safety.report":"Denúncia datada","safety.reportSub":"Gera um documento com data e hora, pronto a enviar.","safety.reportWho":"Perfil em causa","safety.reportWhy":"Factos","safety.reportWhyPh":"O que aconteceu, quando, com que palavras.","safety.true":"O que é verdade, o que não é","safety.trueBox":"Verdade: bloqueio, denúncia, detetor de fraude, desfoque, modo invisível, distância GPS real, chamada de vídeo real, dados locais, exportação e eliminação.","safety.falseBox":"Não feito aqui: verificação biométrica, moderação humana, cifra ponta a ponta entre dois aparelhos.","safety.wipe":"Apagar os meus dados",
+"m.plan":"Grátis","m.compat":"compatibilidade","m.demo":"demo","m.like":"GOSTO","m.nope":"PASSA","m.sup":"SUPER","m.km":"km","m.mi":"mi","m.quota":"gostos hoje","m.supers":"Super likes","m.empty":"Nenhum perfil passa os filtros.","m.replay":"Reiniciar a pilha","m.geoOk":"Posição GPS usada. As distâncias são reais.","m.geoNo":"Localização recusada: distância desde a tua cidade.","m.matchWith":"Match com","m.noMatch":"Ainda sem match.","m.sent":"Gosto enviado a","m.undo":"Ação anulada.","m.callDone":"Link de chamada criado.","m.copied":"Link copiado.","m.saved":"Perfil guardado.","m.adult":"Só para maiores de 18 anos.","m.blocked":"Perfil bloqueado.","m.reportDone":"Denúncia gerada e copiada.","m.transferDone":"Link de transferência criado.","m.imported":"Perfil importado.","m.wiped":"Dados apagados."},
+es:{tagline:"el encuentro que ilumina","tab.discover":"Descubrir","tab.likes":"Quién me gustó","tab.matches":"Matches","tab.messages":"Mensajes","tab.me":"Yo","tab.premium":"Premium","tab.safety":"Seguridad",
+"btn.filters":"⚙︎ Filtros","btn.geo":"📍 Mi ubicación","btn.boost":"🚀 Boost","btn.apply":"Aplicar","btn.reset":"Reiniciar","btn.save":"Guardar","btn.export":"Exportar","btn.import":"Importar","btn.transfer":"Crear enlace de transferencia","btn.share":"Compartir","btn.call":"📹 Llamada","btn.block":"Bloquear","btn.send":"Enviar","btn.generate":"Generar denuncia",
+"filters.title":"Filtros","filters.ageMin":"Edad mín.","filters.ageMax":"Edad máx.","filters.distance":"Distancia máx.","filters.intent":"Intención","filters.language":"Idioma","filters.unit":"Unidad","opt.all":"Todas",
+"intent.serious":"Relación seria","intent.marriage":"Matrimonio","intent.dating":"Citas","intent.friends":"Amistad",
+"g.f":"Mujer","g.m":"Hombre","g.x":"No binario","g.all":"Todos",
+"likes.title":"Quién me dio like","likes.sub":"Esta lista es parte de Plus. El número mostrado es real.",
+"matches.title":"Matches","matches.sub":"Un match nace de un like mutuo. Los perfiles demo no son personas reales.",
+"chat.note":"Los perfiles demo responden automáticamente y están marcados. Nada sale de este dispositivo.","ph.message":"Escribe un mensaje…",
+"me.title":"Mi perfil","me.sub":"Todo se guarda en este dispositivo. Sin cuenta, sin servidor.","me.name":"Nombre","me.age":"Edad","me.city":"Ciudad","me.gender":"Soy","me.seek":"Busco","me.intent":"Intención","me.bio":"Sobre mí","me.bioPh":"Lo que te gusta, lo que buscas.","me.langs":"Idiomas","me.interests":"Intereses","me.photos":"Fotos","me.trust":"Puntuación de confianza","me.trustNote":"Mide la completitud del perfil, no la identidad.","me.sync":"Transferencia entre dispositivos","me.syncSub":"Un enlace lleva tu perfil codificado. Ábrelo en el otro dispositivo y se fusiona. Sin servidor.","me.refCode":"Código","me.refCount":"Invitaciones",
+"premium.title":"Planes","premium.coins":"Monedas","premium.coinsSub":"Super like = 2 monedas. Boost 30 minutos = 5 monedas.","premium.balance":"Saldo","premium.payNote":"Aquí no se cobra nada. La solicitud se registra y la activación llega tras la verificación.","premium.methods":"Pagos por país","premium.revenue":"Cuánto puede rendir","premium.revenueSub":"Calculadora con tus supuestos. No promete nada: multiplica.","premium.users":"Usuarios activos","premium.conv":"% que pagan","premium.price":"Precio medio / mes","premium.coinsPer":"Monedas / pagador","premium.subs":"Suscripciones","premium.coinRev":"Monedas","premium.total":"Total mensual","premium.year":"Total anual","premium.ledger":"Registro",
+"safety.title":"Seguridad","safety.sub":"Las protecciones reales, y las que no lo son.","safety.invisible":"Modo invisible (Elite)","safety.blur":"Difuminar mi foto","safety.toggle":"Cambiar","safety.scam":"Detector de estafa","safety.report":"Denuncia fechada","safety.reportSub":"Genera un documento con fecha y hora, listo para enviar.","safety.reportWho":"Perfil implicado","safety.reportWhy":"Hechos","safety.reportWhyPh":"Qué pasó, cuándo, con qué palabras.","safety.true":"Lo que es verdad y lo que no","safety.trueBox":"Verdad: bloqueo, denuncia, detector de estafa, difuminado, modo invisible, distancia GPS real, videollamada real, datos locales, exportación y borrado.","safety.falseBox":"No hecho aquí: verificación biométrica, moderación humana, cifrado extremo a extremo entre dos dispositivos.","safety.wipe":"Borrar mis datos",
+"m.plan":"Gratis","m.compat":"compatibilidad","m.demo":"demo","m.like":"ME GUSTA","m.nope":"PASO","m.sup":"SUPER","m.km":"km","m.mi":"mi","m.quota":"me gusta hoy","m.supers":"Super likes","m.empty":"Ningún perfil pasa tus filtros.","m.replay":"Reiniciar la pila","m.geoOk":"Posición GPS usada. Las distancias son reales.","m.geoNo":"Ubicación rechazada: distancia desde tu ciudad.","m.matchWith":"Match con","m.noMatch":"Aún sin match.","m.sent":"Me gusta enviado a","m.undo":"Acción anulada.","m.callDone":"Enlace de llamada creado.","m.copied":"Enlace copiado.","m.saved":"Perfil guardado.","m.adult":"Solo mayores de 18 años.","m.blocked":"Perfil bloqueado.","m.reportDone":"Denuncia generada y copiada.","m.transferDone":"Enlace de transferencia creado.","m.imported":"Perfil importado.","m.wiped":"Datos borrados."}
 };
 
+/* ============ 2. VILLES, FUSEAUX, DEVISES ============ */
+var CITIES={
+ "Brazzaville":[-4.2634,15.2429,"Africa/Brazzaville","CG","XAF"],
+ "Pointe-Noire":[-4.7889,11.8653,"Africa/Brazzaville","CG","XAF"],
+ "Kinshasa":[-4.4419,15.2663,"Africa/Kinshasa","CD","CDF"],
+ "Douala":[4.0511,9.7679,"Africa/Douala","CM","XAF"],
+ "Abidjan":[5.3599,-4.0083,"Africa/Abidjan","CI","XOF"],
+ "Dakar":[14.7167,-17.4677,"Africa/Dakar","SN","XOF"],
+ "Libreville":[0.4162,9.4673,"Africa/Libreville","GA","XAF"],
+ "Lagos":[6.5244,3.3792,"Africa/Lagos","NG","NGN"],
+ "Luanda":[-8.839,13.2894,"Africa/Luanda","AO","AOA"],
+ "Johannesburg":[-26.2041,28.0473,"Africa/Johannesburg","ZA","ZAR"],
+ "Paris":[48.8566,2.3522,"Europe/Paris","FR","EUR"],
+ "Bruxelles":[50.8503,4.3517,"Europe/Brussels","BE","EUR"],
+ "Lisbonne":[38.7223,-9.1393,"Europe/Lisbon","PT","EUR"],
+ "Londres":[51.5074,-0.1278,"Europe/London","GB","GBP"],
+ "Montréal":[45.5019,-73.5674,"America/Toronto","CA","CAD"],
+ "New York":[40.7128,-74.006,"America/New_York","US","USD"],
+ "São Paulo":[-23.5505,-46.6333,"America/Sao_Paulo","BR","BRL"],
+ "Dubai":[25.2048,55.2708,"Asia/Dubai","AE","AED"]
+};
+var CURR={XAF:["FCFA",1],"XOF":["FCFA",1],"EUR":["€",0.001524],"USD":["$",0.001667],"GBP":["£",0.001311],"CAD":["CA$",0.002275],"NGN":["₦",2.55],"CDF":["FC",4.72],"ZAR":["R",0.0304],"AOA":["Kz",1.52],"BRL":["R$",0.0091],"AED":["AED",0.00612]};
+var RATES_DATE="taux fixes de secours";
+var PLANS={
+ free:{n:{fr:"Gratuit",en:"Free",pt:"Grátis",es:"Gratis"},p:0,likes:20,sup:1,boost:0,seeLikes:false,undo:3,
+   feats:{fr:["20 j'aime par jour","1 super like par jour","3 retours arrière","Messagerie après match","Détecteur d'arnaque","Distance GPS réelle"],en:["20 likes a day","1 super like a day","3 undos","Messaging after a match","Scam detector","Real GPS distance"],pt:["20 gostos por dia","1 super like por dia","3 anulações","Mensagens após match","Detetor de fraude","Distância GPS real"],es:["20 me gusta al día","1 super like al día","3 deshacer","Mensajes tras el match","Detector de estafa","Distancia GPS real"]}},
+ plus:{n:{fr:"Plus",en:"Plus",pt:"Plus",es:"Plus"},p:2500,likes:9999,sup:30,boost:1,seeLikes:true,undo:9999,
+   feats:{fr:["J'aime illimités","Voir qui t'a liké","30 super likes par jour","1 boost par mois","Retour arrière illimité","Appel vidéo illimité"],en:["Unlimited likes","See who liked you","30 super likes a day","1 boost a month","Unlimited undo","Unlimited video calls"],pt:["Gostos ilimitados","Ver quem gostou","30 super likes por dia","1 boost por mês","Anulações ilimitadas","Chamadas ilimitadas"],es:["Me gusta ilimitados","Ver quién te dio like","30 super likes al día","1 boost al mes","Deshacer ilimitado","Videollamadas ilimitadas"]}},
+ elite:{n:{fr:"Élite",en:"Elite",pt:"Elite",es:"Elite"},p:9000,likes:9999,sup:99,boost:3,seeLikes:true,undo:9999,invisible:true,
+   feats:{fr:["Tout Plus","Mode invisible","Contrôle de visibilité","3 boosts par mois","Top du jour prioritaire","Badge Élite"],en:["Everything in Plus","Invisible mode","Visibility control","3 boosts a month","Priority daily picks","Elite badge"],pt:["Tudo do Plus","Modo invisível","Controlo de visibilidade","3 boosts por mês","Top do dia prioritário","Selo Elite"],es:["Todo Plus","Modo invisible","Control de visibilidad","3 boosts al mes","Top del día prioritario","Insignia Elite"]}}
+};
+var INTERESTS=["Musique","Cuisine","Voyage","Sport","Cinéma","Lecture","Business","Foi","Danse","Photographie","Mode","Nature","Jeux","Technologie","Art","Podcast","Café","Randonnée","Fitness","Crypto","Langues","Famille","Animaux","Plage","Moto","Théâtre","Bénévolat","Astronomie","Écriture","Design"];
+var LANGS=["fr","en","pt","es","ln"];
+var LANGNAME={fr:"Français",en:"English",pt:"Português",es:"Español",ln:"Lingala"};
+
 var DEMO=[
- {id:"d1",n:"Naïka",a:26,g:"Femme",city:"Bacongo, Brazzaville",km:3,intent:"Relation sérieuse",langs:["Français","Lingala"],ints:["Musique","Cuisine","Voyage","Foi"],bio:"Ingénieure réseau. Je cherche quelqu'un qui parle avant de crier, et qui sait cuisiner un saka-saka correct.",p:[["Un dimanche parfait","Marché de Bacongo, puis cuisine pour six personnes."],["Je ne supporte pas","Les gens qui répondent trois jours après."]]},
- {id:"d2",n:"Merveille",a:29,g:"Femme",city:"Pointe-Noire",km:11,intent:"Mariage",langs:["Français","Kikongo"],ints:["Famille","Business","Cuisine","Plage"],bio:"Je vends du tissu et je le fais bien. Je veux du sérieux, de la patience et de l'ambition.",p:[["Ce que je veux","Construire, pas collectionner les conversations."],["Mon défaut","Je dis tout de suite ce que je pense."]]},
- {id:"d3",n:"Grace",a:24,g:"Femme",city:"Mfilou, Brazzaville",km:6,intent:"Sorties",langs:["Français","Lingala"],ints:["Danse","Musique","Mode","Photographie"],bio:"Étudiante en droit, danseuse le week-end. Cherche quelqu'un de drôle pour sortir, pas un fantôme.",p:[["Le son qui me réveille","Rumba, toujours."],["On se voit où","Un concert, pas un restaurant silencieux."]]},
- {id:"d4",n:"Chancelle",a:31,g:"Femme",city:"Talangaï, Brazzaville",km:8,intent:"Relation sérieuse",langs:["Français","Lingala"],ints:["Lecture","Podcast","Fitness","Bénévolat"],bio:"Infirmière. Je lis, je cours, je m'occupe d'une association. Le reste, on en parle autour d'un café.",p:[["Un livre que j'offre","Tout ce qui parle de patience."],["Ce qui me fait rire","Les blagues mal racontées."]]},
- {id:"d5",n:"Aurelle",a:27,g:"Femme",city:"Makélékélé, Brazzaville",km:4,intent:"Amitié",langs:["Français","Anglais"],ints:["Technologie","Voyage","Café","Astronomie"],bio:"Développeuse. Je parle code toute la journée, donc le soir je veux parler de tout sauf de code.",p:[["Une ville, une raison","Kigali, pour la propreté et le café."],["Mon péché","Je réponds avec des notes vocales de quatre minutes."]]},
- {id:"d6",n:"Joëlle",a:33,g:"Femme",city:"Poto-Poto, Brazzaville",km:5,intent:"Mariage",langs:["Français","Lingala","Kikongo"],ints:["Foi","Famille","Cuisine locale","Musique"],bio:"Comptable, chorale le dimanche. Je cherche une alliance, pas une aventure.",p:[["Ce que je demande","La même personne en public et en privé."],["Mon dimanche","Église, famille, sieste."]]},
- {id:"d7",n:"Elvire",a:25,g:"Femme",city:"Ouenzé, Brazzaville",km:7,intent:"Sorties",langs:["Français","Lingala"],ints:["Mode","Photographie","Danse","Cinéma"],bio:"Je fais des photos de mariage. Je cherche quelqu'un qui accepte d'être mon cobaye le dimanche.",p:[["Ma photo préférée","Celle que personne ne veut publier."],["Ce qui me séduit","L'humour, avant le visage."]]},
- {id:"d8",n:"Sabrina",a:30,g:"Femme",city:"Pointe-Noire",km:14,intent:"Relation sérieuse",langs:["Français","Anglais"],ints:["Business","Voyage","Fitness","Crypto"],bio:"Je gère deux boutiques. Je voyage quand je peux, je travaille quand je dois.",p:[["Ce que je ne négocie pas","Le respect du temps."],["Mon projet","Une troisième boutique, puis une pause."]]},
- {id:"d9",n:"Rolf",a:28,g:"Homme",city:"Bacongo, Brazzaville",km:3,intent:"Relation sérieuse",langs:["Français","Lingala"],ints:["Sport","Musique","Business","Cuisine"],bio:"Logisticien, foot le samedi. Je parle peu mais j'écoute vraiment.",p:[["Mon pire souvenir de rendez-vous","Quelqu'un qui passe trois appels."],["Ce que j'apporte","La stabilité, et un bon poulet braisé."]]},
- {id:"d10",n:"Cédric",a:32,g:"Homme",city:"Mfilou, Brazzaville",km:6,intent:"Mariage",langs:["Français","Kikongo"],ints:["Foi","Famille","Lecture","Bénévolat"],bio:"Professeur de mathématiques. Je cherche une construction à deux, sans théâtre.",p:[["Ce que je veux","Une maison calme et des projets longs."],["Un détail","Je corrige des copies le soir, préviens-moi."]]},
- {id:"d11",n:"Yann",a:26,g:"Homme",city:"Talangaï, Brazzaville",km:9,intent:"Sorties",langs:["Français","Lingala","Anglais"],ints:["Cinéma","Jeux","Technologie","Café"],bio:"Monteur vidéo. Je connais tous les bons films et je n'ai vu aucun film d'amour.",p:[["Ce qui me fait rire","Les mauvais doublages."],["Un rendez-vous idéal","Un ciné, puis on critique pendant deux heures."]]},
- {id:"d12",n:"Béni",a:29,g:"Homme",city:"Makélékélé, Brazzaville",km:5,intent:"Relation sérieuse",langs:["Français","Lingala"],ints:["Musique","Danse","Famille","Cuisine locale"],bio:"Je joue du piano dans un groupe. Je cherche quelqu'un qui supporte les répétitions.",p:[["Ma chanson","Celle que je n'ai jamais finie."],["Ce que je fuis","Les gens qui n'aiment rien."]]},
- {id:"d13",n:"Ornella",a:23,g:"Femme",city:"Ouenzé, Brazzaville",km:7,intent:"Amitié",langs:["Français","Lingala"],ints:["Écriture","Podcast","Art","Café"],bio:"J'écris des nouvelles. Je cherche des gens qui pensent à voix haute.",p:[["Ce que j'écris","Des histoires qui finissent mal, pour changer."],["Mon défaut","Je corrige les fautes des menus."]]},
- {id:"d14",n:"Kevin",a:34,g:"Homme",city:"Pointe-Noire",km:13,intent:"Sorties",langs:["Français","Anglais"],ints:["Plage","Sport","Voyage","Moto"],bio:"Je travaille en mer, trois semaines sur quatre. Quand je rentre, je vis dehors.",p:[["Ce que je cherche","Quelqu'un qui comprend les départs."],["Mon pire défaut","Je réponds quand j'ai du réseau, donc tard."]]}
+ {id:"d1",n:"Naïka",a:26,g:"F",city:"Brazzaville",intent:"serious",langs:["fr","ln"],ints:["Musique","Cuisine","Voyage","Foi"],bio:{fr:"Ingénieure réseau. Je cherche quelqu'un qui parle avant de crier, et qui sait cuisiner un saka-saka correct.",en:"Network engineer. I want someone who talks before shouting, and who can cook a proper saka-saka."},p:[["Un dimanche parfait","Marché de Bacongo, puis cuisine pour six."]]},
+ {id:"d2",n:"Merveille",a:29,g:"F",city:"Pointe-Noire",intent:"marriage",langs:["fr"],ints:["Famille","Business","Cuisine","Plage"],bio:{fr:"Je vends du tissu et je le fais bien. Je veux du sérieux, de la patience et de l'ambition.",en:"I sell fabric and I do it well. I want seriousness, patience and ambition."},p:[["Ce que je veux","Construire, pas collectionner les conversations."]]},
+ {id:"d3",n:"Grace",a:24,g:"F",city:"Brazzaville",intent:"dating",langs:["fr","ln"],ints:["Danse","Musique","Mode","Photographie"],bio:{fr:"Étudiante en droit, danseuse le week-end. Cherche quelqu'un de drôle pour sortir, pas un fantôme.",en:"Law student, dancer on weekends. Looking for someone funny to go out with, not a ghost."},p:[["Le son qui me réveille","Rumba, toujours."]]},
+ {id:"d4",n:"Chancelle",a:31,g:"F",city:"Brazzaville",intent:"serious",langs:["fr","ln"],ints:["Lecture","Podcast","Fitness","Bénévolat"],bio:{fr:"Infirmière. Je lis, je cours, je m'occupe d'une association.",en:"Nurse. I read, I run, I help a local charity."},p:[["Un livre que j'offre","Tout ce qui parle de patience."]]},
+ {id:"d5",n:"Aurelle",a:27,g:"F",city:"Brazzaville",intent:"friends",langs:["fr","en"],ints:["Technologie","Voyage","Café","Astronomie"],bio:{fr:"Développeuse. Je parle code toute la journée, donc le soir je veux parler de tout sauf de code.",en:"Developer. I talk code all day, so in the evening I want to talk about anything but code."},p:[["Une ville, une raison","Kigali, pour la propreté et le café."]]},
+ {id:"d6",n:"Joëlle",a:33,g:"F",city:"Brazzaville",intent:"marriage",langs:["fr","ln"],ints:["Foi","Famille","Cuisine","Musique"],bio:{fr:"Comptable, chorale le dimanche. Je cherche une alliance, pas une aventure.",en:"Accountant, choir on Sundays. I am looking for an alliance, not an adventure."},p:[["Ce que je demande","La même personne en public et en privé."]]},
+ {id:"d7",n:"Elvire",a:25,g:"F",city:"Pointe-Noire",intent:"dating",langs:["fr"],ints:["Mode","Photographie","Danse","Cinéma"],bio:{fr:"Je fais des photos de mariage. Je cherche quelqu'un qui accepte d'être mon cobaye le dimanche.",en:"I shoot weddings. Looking for someone willing to be my test subject on Sundays."},p:[["Ma photo préférée","Celle que personne ne veut publier."]]},
+ {id:"d8",n:"Rolf",a:28,g:"M",city:"Brazzaville",intent:"serious",langs:["fr","ln"],ints:["Sport","Musique","Business","Cuisine"],bio:{fr:"Logisticien, foot le samedi. Je parle peu mais j'écoute vraiment.",en:"Logistics, football on Saturdays. I speak little but I really listen."},p:[["Ce que j'apporte","La stabilité, et un bon poulet braisé."]]},
+ {id:"d9",n:"Cédric",a:32,g:"M",city:"Brazzaville",intent:"marriage",langs:["fr"],ints:["Foi","Famille","Lecture","Bénévolat"],bio:{fr:"Professeur de mathématiques. Je cherche une construction à deux, sans théâtre.",en:"Maths teacher. I want to build something with two people, without theatre."},p:[["Un détail","Je corrige des copies le soir, préviens-moi."]]},
+ {id:"d10",n:"Amara",a:28,g:"F",city:"Abidjan",intent:"serious",langs:["fr","en"],ints:["Business","Mode","Voyage","Café"],bio:{fr:"Je gère une petite marque de cosmétiques. Abidjan, puis le monde.",en:"I run a small cosmetics brand. Abidjan first, then the world."},p:[["Mon moteur","Voir un client revenir sans qu'on le relance."]]},
+ {id:"d11",n:"Sofia",a:26,g:"F",city:"Lisbonne",intent:"dating",langs:["pt","en","es"],ints:["Plage","Musique","Voyage","Photographie"],bio:{fr:"Lisboète, je travaille dans le tourisme. Je parle trois langues et je cuisine mal.",en:"From Lisbon, I work in tourism. I speak three languages and cook badly.",pt:"Lisboeta, trabalho no turismo. Falo três línguas e cozinho mal."},p:[["Um domingo perfeito","Praia, depois um concerto pequeno."]]},
+ {id:"d12",n:"Clara",a:30,g:"F",city:"Paris",intent:"serious",langs:["fr","en"],ints:["Art","Cinéma","Lecture","Café"],bio:{fr:"Architecte d'intérieur. Je cherche quelqu'un de calme, pas quelqu'un de disponible.",en:"Interior architect. Looking for someone calm, not someone available."},p:[["Ce que je fuis","Les gens qui n'aiment rien."]]},
+ {id:"d13",n:"Thiago",a:31,g:"M",city:"São Paulo",intent:"dating",langs:["pt","en","es"],ints:["Sport","Musique","Plage","Business"],bio:{fr:"Je travaille dans la logistique, je joue de la guitare le soir.",en:"I work in logistics, I play guitar at night.",pt:"Trabalho em logística e toco guitarra à noite."},p:[["Meu defeito","Falo alto quando estou animado."]]},
+ {id:"d14",n:"Awa",a:27,g:"F",city:"Dakar",intent:"marriage",langs:["fr","en"],ints:["Famille","Foi","Cuisine","Mode"],bio:{fr:"Je suis sage-femme à Dakar. Le sérieux n'est pas un défaut, c'est un filtre.",en:"I am a midwife in Dakar. Being serious is not a flaw, it is a filter."},p:[["Ce que j'attends","De la constance, pas des promesses."]]},
+ {id:"d15",n:"Nadia",a:29,g:"F",city:"Montréal",intent:"serious",langs:["fr","en"],ints:["Voyage","Fitness","Podcast","Technologie"],bio:{fr:"Installée à Montréal, je viens de Kinshasa. Je cherche du solide, à distance ou non.",en:"Based in Montreal, originally from Kinshasa. Looking for something solid, near or far."},p:[["Mon projet","Retourner au Congo dans cinq ans."]]},
+ {id:"d16",n:"Kwame",a:33,g:"M",city:"Londres",intent:"serious",langs:["en","fr"],ints:["Business","Crypto","Sport","Voyage"],bio:{fr:"Ingénieur financier à Londres. Je voyage souvent en Afrique pour le travail.",en:"Financial engineer in London. I travel to Africa often for work."},p:[["Ce que je veux","Quelqu'un qui a sa propre vie."]]},
+ {id:"d17",n:"Léa",a:25,g:"F",city:"Bruxelles",intent:"friends",langs:["fr","en","es"],ints:["Art","Danse","Café","Cinéma"],bio:{fr:"Étudiante en traduction. Je corrige les menus et je m'en excuse.",en:"Translation student. I correct menus and I apologise for it."},p:[["Ma langue préférée","Celle qui n'a pas de mot pour 'distance'."]]},
+ {id:"d18",n:"Inès",a:32,g:"F",city:"Luanda",intent:"dating",langs:["pt","en"],ints:["Plage","Cuisine","Musique","Famille"],bio:{fr:"Je travaille dans la restauration à Luanda. La nourriture est mon langage.",en:"I work in restaurants in Luanda. Food is my language.",pt:"Trabalho em restauração em Luanda. A comida é a minha língua."},p:[["Um prato que me define","Muamba de galinha, sem discussão."]]}
 ];
 
+/* ============ 3. ÉTAT ============ */
 var S=null;
-
-function now(){ return Date.now(); }
 function today(){ return new Date().toISOString().slice(0,10); }
 function id(){ return Math.random().toString(36).slice(2,9); }
 function $(s){ return document.querySelector(s); }
 function $$(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"})[c];}); }
-function fmt(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g," "); }
-
+function t(k){ var d=I18N[S.lang]||I18N.fr; return d[k]!==undefined?d[k]:(I18N.fr[k]||k); }
 function defaults(){
-  return {
-    v:1,
-    me:{name:"",age:"",city:"Brazzaville",gender:"Homme",seek:"Femme",intent:"Relation sérieuse",bio:"",langs:["Français"],ints:[],photos:[]},
-    plan:"free", coins:0,
-    day:today(), likes:0, supers:0, boosts:0,
-    liked:[], passed:[], superliked:[], seen:[],
-    matches:[], chats:{}, blocked:[], reports:[],
-    invisible:false, blur:false,
-    ref:{code:(Math.random().toString(36).slice(2,6)+Math.floor(Math.random()*90+10)).toUpperCase(), count:0},
-    stats:{views:0,likes:0,matches:0,messages:0},
-    ledger:[]
-  };
+  return {v:2,lang:(navigator.language||"fr").slice(0,2)==="en"?"en":((navigator.language||"fr").slice(0,2)==="pt"?"pt":((navigator.language||"fr").slice(0,2)==="es"?"es":"fr")),
+    cur:"XAF",unit:"km",
+    me:{name:"",age:"",city:"Brazzaville",gender:"M",seek:"F",intent:"serious",bio:"",langs:["fr"],ints:[],photos:[]},
+    geo:null,
+    plan:"free",coins:0,day:today(),likes:0,supers:0,boosts:0,
+    liked:[],passed:[],superliked:[],matches:[],chats:{},blocked:[],reports:[],
+    invisible:false,blur:false,
+    ref:{code:(Math.random().toString(36).slice(2,6)+Math.floor(Math.random()*90+10)).toUpperCase(),count:0},
+    ledger:[]};
 }
 function load(){
-  try{ var raw=localStorage.getItem(KEY); S=raw?JSON.parse(raw):defaults(); }catch(e){ S=defaults(); }
-  if(!S || !S.me){ S=defaults(); }
+  try{ var raw=localStorage.getItem(KEY)||localStorage.getItem("lumvana_v1"); S=raw?JSON.parse(raw):defaults(); }catch(e){ S=defaults(); }
+  if(!S||!S.me) S=defaults();
+  if(!S.lang) S.lang="fr"; if(!S.cur) S.cur="XAF"; if(!S.unit) S.unit="km";
   if(S.day!==today()){ S.day=today(); S.likes=0; S.supers=0; }
   save();
 }
 function save(){ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){ toast("Stockage plein : retire une photo."); } }
+function toast(m){ var el=$("#toast"); el.textContent=m; el.classList.add("on"); clearTimeout(el._t); el._t=setTimeout(function(){ el.classList.remove("on"); },2600); }
 
-function toast(t){
-  var el=$("#toast"); el.textContent=t; el.classList.add("on");
-  clearTimeout(el._t); el._t=setTimeout(function(){ el.classList.remove("on"); },2400);
+/* ============ 4. GÉO, DEVISE, FUSEAU ============ */
+function haversine(a,b){
+  var R=6371, dLat=(b[0]-a[0])*Math.PI/180, dLon=(b[1]-a[1])*Math.PI/180;
+  var la1=a[0]*Math.PI/180, la2=b[0]*Math.PI/180;
+  var h=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(la1)*Math.cos(la2)*Math.sin(dLon/2)*Math.sin(dLon/2);
+  return Math.round(2*R*Math.asin(Math.sqrt(h)));
+}
+function myPos(){ return S.geo && S.geo.lat ? [S.geo.lat,S.geo.lon] : CITIES[S.me.city] || CITIES.Brazzaville; }
+function distOf(p){
+  var c=CITIES[p.city]||CITIES.Brazzaville;
+  return haversine(myPos(),[c[0],c[1]]);
+}
+function distLabel(km){
+  if(S.unit==="mi"){ var mi=Math.round(km*0.621371); return mi+" mi"; }
+  return km+" km";
+}
+function flagOf(cc){
+  if(!cc||cc.length!==2) return "";
+  return String.fromCodePoint(0x1F1E6+cc.charCodeAt(0)-65)+String.fromCodePoint(0x1F1E6+cc.charCodeAt(1)-65);
+}
+function localTime(city){
+  var c=CITIES[city]||CITIES.Brazzaville;
+  try{
+    return new Intl.DateTimeFormat(S.lang==="en"?"en-GB":S.lang,{hour:"2-digit",minute:"2-digit",timeZone:c[2]}).format(new Date());
+  }catch(e){ return ""; }
+}
+function fmtMoney(xaf){
+  var c=CURR[S.cur]||CURR.XAF, v=xaf*c[1];
+  var dec=(S.cur==="XAF"||S.cur==="XOF"||S.cur==="CDF"||S.cur==="NGN")?0:2;
+  var n=v.toLocaleString(S.lang==="en"?"en-US":S.lang,{minimumFractionDigits:dec,maximumFractionDigits:dec});
+  return n+" "+c[0];
+}
+function loadRates(){
+  fetch("https://open.er-api.com/v6/latest/XAF",{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(d){
+    if(!d||!d.rates) throw new Error("no");
+    Object.keys(CURR).forEach(function(k){ if(d.rates[k]) CURR[k][1]=d.rates[k]; });
+    RATES_DATE=new Date(d.time_last_update_unix*1000).toLocaleDateString(S.lang);
+    $("#fxNote").textContent="1 FCFA = "+CURR[S.cur][1].toFixed(6)+" "+S.cur+" · taux du "+RATES_DATE+" (exchangerate-api)";
+    renderPlans();
+  }).catch(function(){
+    $("#fxNote").textContent="Taux hors ligne (fixes). Le calcul reste juste, la conversion est approximative.";
+  });
 }
 
-/* ---------- compatibilité ---------- */
-function shared(a,b){ return a.filter(function(x){ return b.indexOf(x)>=0; }); }
+/* ============ 5. COMPATIBILITÉ ============ */
+function shared(a,b){ return (a||[]).filter(function(x){ return (b||[]).indexOf(x)>=0; }); }
+function bioOf(p){ return (p.bio && (p.bio[S.lang]||p.bio.fr||p.bio.en)) || ""; }
 function score(p){
   var parts={};
-  var common=shared(S.me.ints||[],p.ints||[]);
+  var common=shared(S.me.ints,p.ints);
   parts.interets=Math.min(30,common.length*9);
-  parts.intention=(S.me.intent===p.intent)?22:(S.me.intent==="Sorties"||p.intent==="Sorties"?8:6);
-  parts.distance=Math.max(0,18-Math.round((p.km||10)*1.1));
-  var lang=shared(S.me.langs||[],p.langs||[]);
-  parts.langue=Math.min(12,lang.length*7);
+  parts.intention=(S.me.intent===p.intent)?22:((S.me.intent==="dating"||p.intent==="dating")?8:6);
+  var km=distOf(p);
+  parts.distance=Math.max(0,18-Math.round(km/12));
+  var lg=shared(S.me.langs,p.langs);
+  parts.langue=Math.min(12,lg.length*7);
   parts.activite=Math.min(10,3+(p.id.charCodeAt(1)%8));
-  var fill=0;
-  if((S.me.bio||"").length>=80) fill+=3;
-  if((S.me.photos||[]).length>=2) fill+=3;
+  var fill=0; if((S.me.bio||"").length>=80) fill+=4; if((S.me.photos||[]).length>=2) fill+=4;
   parts.profil=Math.min(8,fill);
   var tot=0; for(var k in parts) tot+=parts[k];
   tot=Math.max(12,Math.min(99,tot));
-  return {total:tot, parts:parts, common:common, lang:lang};
-}
-function scoreWhy(sc){
-  var p=sc.parts, out=[];
-  if(p.interets>0) out.push(p.interets+" pts d'intérêts communs");
-  out.push(p.intention+" pts d'intention alignée");
-  out.push(p.distance+" pts de proximité");
-  if(p.langue) out.push(p.langue+" pts de langue partagée");
-  out.push(p.activite+" pts d'activité récente");
-  if(p.profil) out.push(p.profil+" pts de profil complet");
-  return out.join(" · ");
+  return {total:tot,parts:parts,common:common,lang:lg,km:km};
 }
 
-/* ---------- découverte ---------- */
-var queue=[], cursor=0, history=[];
+/* ============ 6. DÉCOUVERTE ============ */
+var queue=[], history=[];
 function filters(){
-  return {
-    ageMin:+($("#fAgeMin").value||18), ageMax:+($("#fAgeMax").value||60),
-    dist:+($("#fDist").value||25), intent:$("#fIntent").value, lang:$("#fLang").value,
-    min:+($("#fMin").value||0)
-  };
+  return {ageMin:+($("#fAgeMin").value||18),ageMax:+($("#fAgeMax").value||60),
+    dist:+($("#fDist").value||50),intent:$("#fIntent").value,lang:$("#fLang").value};
 }
 function pool(){
-  var f=filters();
+  var f=filters(), lim=f.dist*(S.unit==="mi"?1.60934:1);
   return DEMO.filter(function(p){
-    if(S.passed.indexOf(p.id)>=0) return false;
-    if(S.liked.indexOf(p.id)>=0) return false;
+    if(S.passed.indexOf(p.id)>=0||S.liked.indexOf(p.id)>=0) return false;
     if(p.a<f.ageMin||p.a>f.ageMax) return false;
-    if(p.km>f.dist) return false;
-    if(f.intent && p.intent!==f.intent) return false;
-    if(f.lang && p.langs.indexOf(f.lang)<0) return false;
-    if(f.min && shared(S.me.ints||[],p.ints).length<f.min) return false;
-    if(S.me.seek!=="Tout le monde" && p.g!==S.me.seek) return false;
+    if(distOf(p)>lim) return false;
+    if(f.intent&&p.intent!==f.intent) return false;
+    if(f.lang&&p.langs.indexOf(f.lang)<0) return false;
+    if(S.me.seek!=="A"&&p.g!==S.me.seek) return false;
     return true;
   }).sort(function(a,b){ return score(b).total-score(a).total; });
 }
@@ -489,192 +586,154 @@ function ava(p){
   return "linear-gradient(150deg,"+h[0]+","+h[1]+")";
 }
 function renderStack(){
-  var st=$("#stack");
-  var list=pool();
+  var st=$("#stack"), list=pool();
   queue=list;
   if(!list.length){
-    st.innerHTML='<div class="empty">Aucun profil ne passe tes filtres.<br><br>Élargis la distance, l\'âge ou retire l\'intention imposée.<br><br><button class="ghost" id="btnReplay">Relancer la pile</button></div>';
+    st.innerHTML='<div class="empty">'+esc(t("m.empty"))+'<br><br><button class="ghost" id="btnReplay">'+esc(t("m.replay"))+'</button></div>';
     var rp=st.querySelector("#btnReplay");
-    if(rp) rp.onclick=function(){ S.passed=[]; save(); renderStack(); toast("Pile relancée."); };
-    $("#quota").textContent="";
-    return;
+    if(rp) rp.onclick=function(){ S.passed=[]; save(); renderStack(); };
+    $("#quota").textContent=""; return;
   }
   st.innerHTML="";
   var show=list.slice(0,3).reverse();
   show.forEach(function(p,idx){
-    var top=(idx===show.length-1);
-    var sc=score(p);
+    var top=(idx===show.length-1), sc=score(p);
     var d=document.createElement("div");
-    d.className="pcard";
-    d.dataset.pid=p.id;
+    d.className="pcard"; d.dataset.pid=p.id;
     d.style.transform="scale("+(1-(show.length-1-idx)*0.03)+") translateY("+((show.length-1-idx)*8)+"px)";
     d.style.zIndex=10+idx;
-    d.innerHTML=
-      '<div class="av" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div>'+
-      '<div class="grad"></div>'+
-      '<div class="score"><b>'+sc.total+'</b><small>compatibilité</small></div>'+
-      '<div class="badge demo">démo</div>'+
-      '<div class="stamp like">J\'AIME</div><div class="stamp nope">PASSE</div><div class="stamp sup">SUPER</div>'+
+    var flag=CITIES[p.city][3];
+    d.innerHTML='<div class="av" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div><div class="grad"></div>'+
+      '<div class="score"><b>'+sc.total+'</b><small>'+esc(t("m.compat"))+'</small></div>'+
+      '<div class="badge">'+esc(t("m.demo"))+'</div>'+
+      '<div class="badge loc">'+flagOf(flag)+' '+esc(localTime(p.city))+' · '+esc(LANGNAME[p.langs[0]]||"")+'</div>'+
+      '<div class="stamp like">'+esc(t("m.like"))+'</div><div class="stamp nope">'+esc(t("m.nope"))+'</div><div class="stamp sup">'+esc(t("m.sup"))+'</div>'+
       '<div class="ph"><div class="meta">'+
         '<div class="nm">'+esc(p.n)+'<span>'+p.a+'</span></div>'+
-        '<div class="li">'+esc(p.city)+' · '+p.km+' km · '+esc(p.intent)+'</div>'+
-        '<div class="bio">'+esc(p.bio)+'</div>'+
+        '<div class="li">'+esc(p.city)+' · '+esc(distLabel(sc.km))+' · '+esc(t("intent."+p.intent))+'</div>'+
+        '<div class="bio">'+esc(bioOf(p))+'</div>'+
         '<div class="tags">'+p.ints.map(function(i){return '<span class="tag'+(sc.common.indexOf(i)>=0?' d':'')+'">'+esc(i)+'</span>';}).join("")+'</div>'+
-        '<div class="tags"><span class="tag">'+esc(p.langs.join(" · "))+'</span></div>'+
+        '<div class="tags">'+p.langs.map(function(l){return '<span class="tag">'+esc(LANGNAME[l]||l)+'</span>';}).join("")+'</div>'+
       '</div></div>';
     if(top) bindDrag(d,p);
     st.appendChild(d);
   });
   var pl=PLANS[S.plan];
-  $("#quota").textContent = (S.likes>=pl.likes? "Quota de j'aime atteint ("+pl.likes+"/jour)." : (S.likes+" / "+pl.likes+" j'aime aujourd'hui"))+" · Super likes : "+S.supers+"/"+pl.sup;
+  $("#quota").textContent=(S.likes>=pl.likes? "Quota "+pl.likes+"/j" : S.likes+" / "+pl.likes)+" · "+t("m.quota")+" · "+t("m.supers")+" "+S.supers+"/"+pl.sup;
 }
 function bindDrag(card,p){
   var sx=0,sy=0,dx=0,dy=0,down=false;
-  card.addEventListener("pointerdown",function(e){ down=true; sx=e.clientX; sy=e.clientY; card.setPointerCapture(e.pointerId); });
+  card.addEventListener("pointerdown",function(e){ down=true; sx=e.clientX; sy=e.clientY; try{card.setPointerCapture(e.pointerId);}catch(err){} });
   card.addEventListener("pointermove",function(e){
-    if(!down) return;
-    dx=e.clientX-sx; dy=e.clientY-sy;
+    if(!down) return; dx=e.clientX-sx; dy=e.clientY-sy;
     card.style.transform="translate("+dx+"px,"+dy+"px) rotate("+(dx/18)+"deg)";
-    var st=dx>40?card.querySelector(".stamp.like"):(dx<-40?card.querySelector(".stamp.nope"):null);
     card.querySelectorAll(".stamp").forEach(function(s){ s.style.opacity=0; });
-    if(st) st.style.opacity=Math.min(1,Math.abs(dx)/110);
+    var s=dx>40?card.querySelector(".stamp.like"):(dx<-40?card.querySelector(".stamp.nope"):null);
+    if(s) s.style.opacity=Math.min(1,Math.abs(dx)/110);
   });
   function up(){
-    if(!down) return; down=false;
-    card.style.transition="transform .22s ease";
-    if(dx>90){ doLike(p); }
-    else if(dx<-90){ doPass(p); }
-    else if(dy<-90){ doSuper(p); }
-    else { card.style.transform=""; }
+    if(!down) return; down=false; card.style.transition="transform .22s ease";
+    if(dx>90) doLike(p); else if(dx<-90) doPass(p); else if(dy<-90) doSuper(p); else card.style.transform="";
     dx=0;dy=0;
   }
-  card.addEventListener("pointerup",up);
-  card.addEventListener("pointercancel",up);
+  card.addEventListener("pointerup",up); card.addEventListener("pointercancel",up);
   card.addEventListener("pointerleave",function(){ if(down) up(); });
 }
-function consumeLike(){
-  var pl=PLANS[S.plan];
-  if(S.likes>=pl.likes){ toast("Quota atteint. L'offre Plus débloque les j'aime illimités."); return false; }
-  S.likes++; return true;
-}
+function consumeLike(){ var pl=PLANS[S.plan]; if(S.likes>=pl.likes){ toast("Quota "+pl.likes+"/jour. Plus = illimité."); return false; } S.likes++; return true; }
 function doLike(p){
   if(!consumeLike()) return;
-  S.liked.push(p.id); S.stats.likes++; history.push({t:"like",id:p.id});
-  var reciproque = (p.id.charCodeAt(1)%100) < 62; // les profils démo "aiment" selon une règle stable
-  if(reciproque){ addMatch(p,"like"); }
-  else { toast("Like envoyé à "+p.n+"."); }
+  S.liked.push(p.id); history.push({t:"like",id:p.id});
+  if((p.id.charCodeAt(1)%100)<62) addMatch(p,"like"); else toast(t("m.sent")+" "+p.n+".");
   save(); renderStack();
 }
 function doSuper(p){
   var pl=PLANS[S.plan];
-  if(S.supers>=pl.sup){ toast("Plus de super likes disponibles."); return; }
-  if(S.coins<2 && S.plan==="free"){ toast("Super like : 2 pièces, ou passe à Plus."); return; }
-  if(S.plan==="free"){ S.coins-=2; } else { S.supers++; }
-  S.superliked.push(p.id); S.stats.likes++; history.push({t:"super",id:p.id});
-  addMatch(p,"super");
-  save(); renderStack();
+  if(S.supers>=pl.sup){ toast("Super like: "+pl.sup+"/jour."); return; }
+  if(S.plan==="free"){ if(S.coins<2){ toast("Super like = 2 pièces, ou offre Plus."); return; } S.coins-=2; }
+  S.supers++; S.superliked.push(p.id); history.push({t:"super",id:p.id});
+  addMatch(p,"super"); save(); renderStack();
 }
-function doPass(p){
-  S.passed.push(p.id); history.push({t:"pass",id:p.id});
-  save(); renderStack();
-}
+function doPass(p){ S.passed.push(p.id); history.push({t:"pass",id:p.id}); save(); renderStack(); }
 function undo(){
-  var pl=PLANS[S.plan];
-  if(pl.undo<=3 && S.plan==="free"){ if((S._undo||0)>=3){ toast("Trois retours maximum en gratuit."); return; } S._undo=(S._undo||0)+1; }
-  var h=history.pop();
-  if(!h){ toast("Rien à annuler."); return; }
+  if(S.plan==="free"){ S._undo=(S._undo||0)+1; if(S._undo>3){ toast("3 retours maximum en gratuit."); return; } }
+  var h=history.pop(); if(!h){ toast("Rien à annuler."); return; }
   S.passed=S.passed.filter(function(x){return x!==h.id;});
   S.liked=S.liked.filter(function(x){return x!==h.id;});
   S.superliked=S.superliked.filter(function(x){return x!==h.id;});
   S.matches=S.matches.filter(function(m){return m.pid!==h.id;});
   if(h.t!=="pass") S.likes=Math.max(0,S.likes-1);
-  save(); renderStack(); renderMatchs(); toast("Action annulée.");
+  save(); renderStack(); toast(t("m.undo"));
 }
 function addMatch(p,kind){
-  if(S.matches.some(function(m){return m.pid===p.id;})){ return; }
-  S.matches.push({pid:p.id,ts:now(),kind:kind});
-  S.stats.matches++;
+  if(S.matches.some(function(m){return m.pid===p.id;})) return;
+  S.matches.push({pid:p.id,ts:Date.now(),kind:kind});
   if(!S.chats[p.id]) S.chats[p.id]=[];
   var sc=score(p);
-  var opener = sc.common.length
-    ? "Vous aimez tous les deux "+sc.common.slice(0,2).join(" et ")+". Commence par ça."
-    : "Aucun intérêt commun : c'est justement une bonne raison d'écrire.";
-  S.chats[p.id].push({from:"sys",text:"Match avec "+p.n+" ("+sc.total+" de compatibilité). "+opener,ts:now()});
-  toast("Match avec "+p.n+" · "+sc.total+" de compatibilité");
+  S.chats[p.id].push({from:"sys",text:t("m.matchWith")+" "+p.n+" · "+sc.total+" · "+distLabel(sc.km),ts:Date.now()});
+  toast(t("m.matchWith")+" "+p.n+" · "+sc.total);
   renderMatchs();
 }
 
-/* ---------- vues ---------- */
+/* ============ 7. VUES ============ */
 function renderLikes(){
-  var box=$("#likesBox");
-  var pl=PLANS[S.plan];
+  var box=$("#likesBox"), pl=PLANS[S.plan];
   var fans=DEMO.filter(function(p){ return (p.id.charCodeAt(2)%100)<45; });
   if(!pl.seeLikes){
-    box.innerHTML='<div class="warnbox">'+fans.length+' personnes t\'ont liké. Cette liste est réservée à l\'offre Plus : c\'est le modèle économique de toutes les applications de rencontre, et je ne vais pas prétendre le contraire.</div>'+
-      '<div class="row" style="margin-top:10px"><button class="gold" onclick="document.querySelector(\'[data-v=plus]\').click()">Voir les offres</button></div>';
+    box.innerHTML='<div class="warnbox">'+fans.length+' '+(S.lang==="en"?"people liked you. This list is part of Plus.":S.lang==="pt"?"pessoas gostaram de ti. Lista do Plus.":S.lang==="es"?"personas te dieron like. Lista de Plus.":"personnes t'ont liké. Cette liste est réservée à Plus.")+'</div>'+
+      '<div class="row" style="margin-top:10px"><button class="gold" id="goPlus">'+esc(t("premium.title"))+'</button></div>';
+    var gp=box.querySelector("#goPlus"); if(gp) gp.onclick=function(){ show("plus"); };
     return;
   }
-  if(!fans.length){ box.innerHTML='<div class="empty">Personne pour le moment. Un compte neuf met souvent plusieurs jours à recevoir ses premiers likes.</div>'; return; }
-  box.innerHTML='<div class="note" style="margin-bottom:8px">'+fans.length+' profils de démonstration t\'ont liké. Clique pour liker en retour et créer un match.</div>'+
-    fans.map(function(p){
-      return '<div class="item" data-like="'+p.id+'"><div class="ava" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div>'+
-        '<div class="t"><b>'+esc(p.n)+', '+p.a+'</b><span>'+esc(p.city)+' · '+esc(p.intent)+'</span></div>'+
-        '<div class="pill" style="margin:0">'+score(p).total+'</div></div>';
-    }).join("");
+  if(!fans.length){ box.innerHTML='<div class="empty">—</div>'; return; }
+  box.innerHTML=fans.map(function(p){
+    return '<div class="item" data-like="'+p.id+'"><div class="ava" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div>'+
+      '<div class="t"><b>'+esc(p.n)+', '+p.a+'</b><span>'+esc(p.city)+' · '+esc(t("intent."+p.intent))+'</span></div>'+
+      '<div class="pill" style="margin:0">'+score(p).total+'</div></div>';
+  }).join("");
   box.querySelectorAll("[data-like]").forEach(function(el){
-    el.addEventListener("click",function(){
+    el.onclick=function(){
       var p=DEMO.filter(function(x){return x.id===el.dataset.like;})[0];
       S.liked.push(p.id); addMatch(p,"like"); save(); renderLikes(); renderMatchs();
-    });
+    };
   });
 }
 function renderMatchs(){
   var box=$("#matchsBox");
-  if(!S.matches.length){ box.innerHTML='<div class="empty">Aucun match. Les profils démo likent en retour une fois sur deux environ, comme dans la vraie vie.</div>'; return; }
+  if(!S.matches.length){ box.innerHTML='<div class="empty">'+esc(t("m.noMatch"))+'</div>'; return; }
   box.innerHTML=S.matches.slice().reverse().map(function(m){
     var p=DEMO.filter(function(x){return x.id===m.pid;})[0]; if(!p) return "";
-    var last=(S.chats[p.id]||[]).filter(function(x){return x.from!=="sys";}).slice(-1)[0];
+    var last=(S.chats[p.id]||[]).slice(-1)[0];
     return '<div class="item" data-open="'+p.id+'"><div class="ava" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div>'+
-      '<div class="t"><b>'+esc(p.n)+', '+p.a+'</b><span>'+esc(last?last.text:"Nouveau match, écris le premier mot.")+'</span></div>'+
-      '<div class="dot"></div></div>';
+      '<div class="t"><b>'+esc(p.n)+', '+p.a+'</b><span>'+esc(last?last.text:"—")+'</span></div><div class="dot"></div></div>';
   }).join("");
-  box.querySelectorAll("[data-open]").forEach(function(el){
-    el.addEventListener("click",function(){ openChat(el.dataset.open); });
-  });
+  box.querySelectorAll("[data-open]").forEach(function(el){ el.onclick=function(){ openChat(el.dataset.open); }; });
 }
 var currentChat=null;
 function renderChatList(){
-  var box=$("#chatList");
-  $("#chatView").style.display="none"; box.style.display="block";
-  if(!S.matches.length){ box.innerHTML='<div class="card"><h2>Messages</h2><div class="empty">La messagerie s\'ouvre après un match.</div></div>'; return; }
-  box.innerHTML='<div class="card"><h2>Messages</h2><div class="list">'+
+  var box=$("#chatList"); $("#chatView").style.display="none"; box.style.display="block";
+  if(!S.matches.length){ box.innerHTML='<div class="card"><h2>'+esc(t("tab.messages"))+'</h2><div class="empty">'+esc(t("m.noMatch"))+'</div></div>'; return; }
+  box.innerHTML='<div class="card"><h2>'+esc(t("tab.messages"))+'</h2><div class="list">'+
     S.matches.slice().reverse().map(function(m){
       var p=DEMO.filter(function(x){return x.id===m.pid;})[0]; if(!p) return "";
-      var msgs=S.chats[p.id]||[];
-      var last=msgs.slice(-1)[0];
+      var msgs=S.chats[p.id]||[], last=msgs.slice(-1)[0];
       return '<div class="item" data-open="'+p.id+'"><div class="ava" style="background:'+ava(p)+'">'+esc(p.n.charAt(0))+'</div>'+
-        '<div class="t"><b>'+esc(p.n)+'</b><span>'+esc(last?last.text:"—")+'</span></div>'+
-        '<div class="note" style="flex:0 0 auto">'+msgs.length+'</div></div>';
+        '<div class="t"><b>'+esc(p.n)+'</b><span>'+esc(last?last.text:"—")+'</span></div><div class="note">'+msgs.length+'</div></div>';
     }).join("")+'</div></div>';
-  box.querySelectorAll("[data-open]").forEach(function(el){
-    el.addEventListener("click",function(){ openChat(el.dataset.open); });
-  });
+  box.querySelectorAll("[data-open]").forEach(function(el){ el.onclick=function(){ openChat(el.dataset.open); }; });
 }
-var SCAM=[["western union","transfert d'argent"],["moneygram","transfert d'argent"],["bitcoin","crypto"],["crypto","crypto"],["momo","mobile money"],["mobile money","mobile money"],["wave","mobile money"],["urgent","urgence"],["hôpital","urgence médicale"],["colis","colis bloqué en douane"],["douane","colis bloqué en douane"],["visa","frais de visa"],["billet d'avion","billet à payer"],["code","code de vérification"],["carte","numéro de carte"],["paye","demande d'argent"],["envoyer de l'argent","demande d'argent"],["prêt","demande d'argent"]];
+var SCAM=[["western union","transfert d'argent"],["moneygram","transfert d'argent"],["bitcoin","crypto"],["crypto","crypto"],["momo","mobile money"],["mobile money","mobile money"],["wave","mobile money"],["orange money","mobile money"],["urgent","urgence"],["hôpital","urgence médicale"],["hospital","urgence médicale"],["colis","colis bloqué"],["douane","colis bloqué"],["customs","colis bloqué"],["visa","frais de visa"],["billet","billet à payer"],["ticket","billet à payer"],["code","code de vérification"],["carte","numéro de carte"],["card","numéro de carte"],["paye","demande d'argent"],["send money","demande d'argent"],["prêt","demande d'argent"]];
 function scamCheck(text){
-  var t=(text||"").toLowerCase(), hits=[];
-  SCAM.forEach(function(s){ if(t.indexOf(s[0])>=0 && hits.indexOf(s[1])<0) hits.push(s[1]); });
+  var x=(text||"").toLowerCase(), hits=[];
+  SCAM.forEach(function(s){ if(x.indexOf(s[0])>=0 && hits.indexOf(s[1])<0) hits.push(s[1]); });
   return hits;
 }
 function openChat(pid){
   currentChat=pid;
   var p=DEMO.filter(function(x){return x.id===pid;})[0];
-  $("#chatList").style.display="none";
-  $("#chatView").style.display="block";
+  $("#chatList").style.display="none"; $("#chatView").style.display="block";
   $("#chatName").textContent=p.n+", "+p.a;
-  $("#chatSub").textContent=p.city+" · profil de démonstration";
+  $("#chatSub").textContent=p.city+" · "+localTime(p.city)+" · "+flagOf(CITIES[p.city][3])+" "+CITIES[p.city][3];
   paintChat();
-  var v=$("#v-messages"); if(v) v.scrollTop=0;
 }
 function paintChat(){
   var box=$("#chatBox"), msgs=S.chats[currentChat]||[];
@@ -686,106 +745,93 @@ function paintChat(){
   box.scrollTop=box.scrollHeight;
 }
 function sendMsg(){
-  var inp=$("#msgInput"), t=(inp.value||"").trim();
-  if(!t||!currentChat) return;
-  if(S.blocked.indexOf(currentChat)>=0){ toast("Ce profil est bloqué."); return; }
-  S.chats[currentChat].push({from:"me",text:t,ts:now()});
-  S.stats.messages++;
-  var hits=scamCheck(t);
+  var inp=$("#msgInput"), txt=(inp.value||"").trim();
+  if(!txt||!currentChat) return;
+  if(S.blocked.indexOf(currentChat)>=0){ toast(t("m.blocked")); return; }
+  S.chats[currentChat].push({from:"me",text:txt,ts:Date.now()});
+  var hits=scamCheck(txt);
   if(hits.length){
-    S.chats[currentChat].push({from:"warn",text:"Attention : ton message contient un schéma classique d'arnaque ("+hits.join(", ")+"). Ne demande jamais d'argent, ne donne jamais de code, et ne paie jamais un billet ou des frais de douane avant d'avoir vu la personne.",ts:now()});
+    S.chats[currentChat].push({from:"warn",text:"⚠ "+(S.lang==="en"?"This message matches a classic scam pattern (":"Schéma d'arnaque détecté (")+hits.join(", ")+"). "+(S.lang==="en"?"Never send money or a code to someone you have not met.":"N'envoie jamais d'argent ni de code à quelqu'un que tu n'as pas vu."),ts:Date.now()});
   }
-  inp.value="";
-  save(); paintChat();
+  inp.value=""; save(); paintChat();
   var pid=currentChat;
   setTimeout(function(){
-    var p=DEMO.filter(function(x){return x.id===pid;})[0];
-    var sc=score(p);
-    var reply;
-    var r=(S.chats[pid].length)%4;
-    if(r===0 && sc.common.length) reply="Ça me parle, "+sc.common[0].toLowerCase()+". Tu pratiques depuis longtemps ?";
-    else if(r===1) reply="Je préfère te le dire franchement : je réponds vite, mais je ne parle pas d'argent avec quelqu'un que je n'ai pas vu.";
-    else if(r===2) reply="On se verrait dans un endroit public, un samedi après-midi ?";
-    else reply="Tu es de quel quartier, exactement ? Je préfère savoir avant de continuer.";
-    S.chats[pid].push({from:"them",text:"[réponse automatique de démonstration] "+reply,ts:now()});
+    var p=DEMO.filter(function(x){return x.id===pid;})[0], sc=score(p);
+    var bank={
+      fr:["Ça me parle. Tu pratiques depuis longtemps ?","Je préfère le dire franchement : je ne parle pas d'argent avec quelqu'un que je n'ai pas vu.","On se verrait dans un endroit public, un samedi après-midi ?","Tu es de quel quartier exactement ?"],
+      en:["That speaks to me. How long have you been into it?","Let me be blunt: I don't talk money with someone I haven't met.","Shall we meet somewhere public, on a Saturday afternoon?","Which neighbourhood exactly are you in?"],
+      pt:["Isso diz-me algo. Há quanto tempo?","Vou ser direta: não falo de dinheiro com quem não vi.","Encontramo-nos num sítio público, sábado à tarde?","Em que bairro exatamente?"],
+      es:["Eso me dice algo. ¿Desde cuándo?","Te lo digo claro: no hablo de dinero con quien no he visto.","¿Nos vemos en un sitio público, el sábado por la tarde?","¿En qué barrio exactamente?"]
+    };
+    var arr=bank[S.lang]||bank.fr, r=(S.chats[pid].length)%4;
+    S.chats[pid].push({from:"them",text:"[auto] "+arr[r]+(r===0&&sc.common.length?" ("+sc.common[0]+")":""),ts:Date.now()});
     save(); if(currentChat===pid) paintChat();
   },900+Math.random()*900);
 }
+function startCall(){
+  if(!currentChat) return;
+  var p=DEMO.filter(function(x){return x.id===currentChat;})[0];
+  var room="lumvana-"+Math.random().toString(36).slice(2,8);
+  var url="https://meet.jit.si/"+room;
+  S.chats[currentChat].push({from:"sys",text:"📹 "+(S.lang==="en"?"Video call link (real, works now): ":"Lien d'appel vidéo (réel, fonctionne maintenant) : ")+url,ts:Date.now()});
+  save(); paintChat();
+  try{ window.open(url,"_blank"); }catch(e){}
+  toast(t("m.callDone"));
+}
 
-/* ---------- moi ---------- */
+/* ============ 8. PROFIL ============ */
 function renderChips(){
   $("#langChips").innerHTML=LANGS.map(function(l){
-    return '<span class="chip'+(S.me.langs.indexOf(l)>=0?' on':'')+'" data-lang="'+esc(l)+'">'+esc(l)+'</span>';
+    return '<span class="chip'+(S.me.langs.indexOf(l)>=0?' on':'')+'" data-lang="'+l+'">'+esc(LANGNAME[l])+'</span>';
   }).join("");
   $("#intChips").innerHTML=INTERESTS.map(function(i){
     return '<span class="chip'+(S.me.ints.indexOf(i)>=0?' on':'')+'" data-int="'+esc(i)+'">'+esc(i)+'</span>';
   }).join("");
-  $("#langChips").querySelectorAll("[data-lang]").forEach(function(c){
-    c.onclick=function(){
-      var l=c.dataset.lang;
-      var i=S.me.langs.indexOf(l);
-      if(i>=0) S.me.langs.splice(i,1); else S.me.langs.push(l);
-      save(); renderChips(); renderConf();
-    };
-  });
-  $("#intChips").querySelectorAll("[data-int]").forEach(function(c){
-    c.onclick=function(){
-      var l=c.dataset.int;
-      var i=S.me.ints.indexOf(l);
-      if(i>=0) S.me.ints.splice(i,1); else S.me.ints.push(l);
-      save(); renderChips(); renderConf();
-    };
-  });
+  $$("#langChips [data-lang]").forEach(function(c){ c.onclick=function(){
+    var i=S.me.langs.indexOf(c.dataset.lang); if(i>=0) S.me.langs.splice(i,1); else S.me.langs.push(c.dataset.lang);
+    save(); renderChips(); renderConf(); }; });
+  $$("#intChips [data-int]").forEach(function(c){ c.onclick=function(){
+    var i=S.me.ints.indexOf(c.dataset.int); if(i>=0) S.me.ints.splice(i,1); else S.me.ints.push(c.dataset.int);
+    save(); renderChips(); renderConf(); }; });
 }
 function renderPhotos(){
-  var box=$("#photos");
-  var ph=S.me.photos||[];
+  var box=$("#photos"), ph=S.me.photos||[];
   box.innerHTML=ph.map(function(src,i){
-    return '<div class="thumb"><img src="'+src+'" alt=""><div class="x" data-del="'+i+'">✕</div></div>';
-  }).join("")+(ph.length<6?'<div class="thumb" id="addPhoto">+ photo</div>':'');
+    return '<div class="thumb"><img src="'+src+'"><div class="x" data-del="'+i+'">✕</div></div>';
+  }).join("")+(ph.length<6?'<div class="thumb" id="addPhoto">+</div>':'');
   box.querySelectorAll("[data-del]").forEach(function(x){
     x.onclick=function(){ S.me.photos.splice(+x.dataset.del,1); save(); renderPhotos(); renderConf(); };
   });
-  var add=box.querySelector("#addPhoto");
-  if(add) add.onclick=function(){ $("#photoInput").click(); };
+  var a=box.querySelector("#addPhoto"); if(a) a.onclick=function(){ $("#photoInput").click(); };
 }
 function renderConf(){
-  var m=S.me, pts=0, max=100, det=[], miss=[];
-  function add(cond,p,lbl){ if(cond){ pts+=p; det.push(lbl); } else { miss.push(lbl); } }
-  add((m.name||"").length>=2,10,"nom");
-  add(+m.age>=18,12,"âge");
-  add((m.bio||"").length>=80,18,"bio de 80 caractères");
-  add((m.ints||[]).length>=5,15,"5 intérêts");
-  add((m.photos||[]).length>=1,15,"1 photo");
-  add((m.photos||[]).length>=3,10,"3 photos");
-  add((m.langs||[]).length>=1,5,"langue");
-  add(!!m.intent,5,"intention");
-  add(!!m.city,5,"ville");
-  var tot=Math.min(max,pts);
-  $("#confBar").style.width=tot+"%";
-  $("#confTxt").textContent=tot+" / 100"+(miss.length?" · manque : "+miss.join(", "):" · profil complet");
-  return tot;
+  var m=S.me, pts=0, miss=[];
+  function add(c,p,l){ if(c) pts+=p; else miss.push(l); }
+  add((m.name||"").length>=2,10,"nom"); add(+m.age>=18,12,"âge");
+  add((m.bio||"").length>=80,18,"bio 80"); add((m.ints||[]).length>=5,15,"5 intérêts");
+  add((m.photos||[]).length>=1,15,"1 photo"); add((m.photos||[]).length>=3,10,"3 photos");
+  add((m.langs||[]).length>=1,5,"langue"); add(!!m.intent,5,"intention"); add(!!m.city,5,"ville");
+  $("#confBar").style.width=Math.min(100,pts)+"%";
+  $("#confTxt").textContent=Math.min(100,pts)+" / 100"+(miss.length?" · "+miss.join(", "):" · ok");
 }
 function renderMe(){
   var m=S.me;
-  $("#pName").value=m.name||""; $("#pAge").value=m.age||""; $("#pCity").value=m.city||"";
-  $("#pGender").value=m.gender||"Homme"; $("#pSeek").value=m.seek||"Femme";
-  $("#pIntent").value=m.intent||"Relation sérieuse"; $("#pBio").value=m.bio||"";
+  $("#pName").value=m.name||""; $("#pAge").value=m.age||"";
+  $("#pGender").value=m.gender||"M"; $("#pSeek").value=m.seek||"F";
+  $("#pIntent").value=m.intent||"serious"; $("#pBio").value=m.bio||"";
+  $("#pCity").innerHTML=Object.keys(CITIES).map(function(c){
+    return '<option value="'+esc(c)+'"'+(m.city===c?" selected":"")+'>'+esc(c)+' · '+esc(CITIES[c][3])+'</option>';
+  }).join("");
   renderChips(); renderPhotos(); renderConf();
-  $("#refCode").textContent=S.ref.code;
-  $("#refCount").textContent=S.ref.count;
+  $("#refCode").textContent=S.ref.code; $("#refCount").textContent=S.ref.count;
 }
 function saveMe(){
   var age=+$("#pAge").value;
-  if(age && age<18){ toast("LUMVANA est réservée aux 18 ans et plus."); return; }
-  S.me.name=$("#pName").value.trim();
-  S.me.age=$("#pAge").value;
-  S.me.city=$("#pCity").value.trim();
-  S.me.gender=$("#pGender").value;
-  S.me.seek=$("#pSeek").value;
-  S.me.intent=$("#pIntent").value;
+  if(age&&age<18){ toast(t("m.adult")); return; }
+  S.me.name=$("#pName").value.trim(); S.me.age=$("#pAge").value; S.me.city=$("#pCity").value;
+  S.me.gender=$("#pGender").value; S.me.seek=$("#pSeek").value; S.me.intent=$("#pIntent").value;
   S.me.bio=$("#pBio").value.trim();
-  save(); renderConf(); renderStack(); toast("Profil enregistré.");
+  save(); renderConf(); renderStack(); toast(t("m.saved"));
 }
 function handlePhoto(file){
   if(!file) return;
@@ -793,89 +839,115 @@ function handlePhoto(file){
   r.onload=function(){
     var img=new Image();
     img.onload=function(){
-      var c=document.createElement("canvas"), max=520;
-      var w=img.width, h=img.height, k=Math.min(1,max/Math.max(w,h));
-      c.width=Math.round(w*k); c.height=Math.round(h*k);
+      var c=document.createElement("canvas"), max=520, k=Math.min(1,max/Math.max(img.width,img.height));
+      c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
       c.getContext("2d").drawImage(img,0,0,c.width,c.height);
       var data=c.toDataURL("image/jpeg",0.72);
-      if(data.length>420000){ toast("Photo trop lourde, choisis une image plus petite."); return; }
-      S.me.photos=S.me.photos||[]; S.me.photos.push(data);
-      save(); renderPhotos(); renderConf();
+      if(data.length>420000){ toast("Photo trop lourde."); return; }
+      S.me.photos=S.me.photos||[]; S.me.photos.push(data); save(); renderPhotos(); renderConf();
     };
     img.src=r.result;
   };
   r.readAsDataURL(file);
 }
 
-/* ---------- premium ---------- */
+/* ============ 9. PREMIUM ============ */
 function renderPlans(){
   var box=$("#plans");
   box.innerHTML=Object.keys(PLANS).map(function(k){
-    var p=PLANS[k];
+    var p=PLANS[k], feats=(p.feats[S.lang]||p.feats.fr);
+    var pending=S.ledger.filter(function(l){return l.plan===k&&l.status==="pending";})[0];
     return '<div class="plan'+(S.plan===k?' cur':'')+'">'+
-      '<div class="pt"><b>'+p.n+'</b><span class="note">'+(k==='free'?'toujours':('par mois'))+'</span>'+
-      '<span class="pr">'+(p.p?fmt(p.p)+" FCFA":"0")+'</span></div>'+
-      '<ul>'+p.feats.map(function(f){return "<li>"+esc(f)+"</li>";}).join("")+'</ul>'+
-      (S.plan===k?'<div class="okbox" style="margin-top:10px">Offre active.</div>':
-        (S.ledger.some(function(l){return l.plan===k&&l.status.indexOf("attente")>=0;})
-          ? '<div class="warnbox" style="margin-top:10px">Demande enregistrée le '+new Date(S.ledger.filter(function(l){return l.plan===k;})[0].ts).toLocaleDateString("fr-FR")+'. En attente de paiement : paie le montant par MTN MoMo, puis l\'activation est faite après vérification.</div>'
-          : '<div class="row" style="margin-top:10px"><button class="'+(k==='free'?'ghost':'gold')+'" data-plan="'+k+'">'+(k==='free'?'Repasser en gratuit':'Demander l\'activation')+'</button></div>'))+
+      '<div class="pt"><b>'+esc(p.n[S.lang]||p.n.fr)+'</b><span class="pr">'+(p.p?fmtMoney(p.p):fmtMoney(0))+'</span></div>'+
+      '<ul>'+feats.map(function(f){return "<li>"+esc(f)+"</li>";}).join("")+'</ul>'+
+      (S.plan===k?'<div class="okbox" style="margin-top:10px">'+(S.lang==="en"?"Active plan.":"Offre active.")+'</div>':
+        (pending?'<div class="warnbox" style="margin-top:10px">'+(S.lang==="en"?"Request recorded, awaiting payment.":"Demande enregistrée, en attente de paiement.")+'</div>':
+        '<div class="row" style="margin-top:10px"><button class="'+(k==="free"?"ghost":"gold")+'" data-plan="'+k+'">'+(k==="free"?(S.lang==="en"?"Back to free":"Repasser en gratuit"):(S.lang==="en"?"Request activation":"Demander l'activation"))+'</button></div>'))+
     '</div>';
   }).join("");
-  box.querySelectorAll("[data-plan]").forEach(function(b){
-    b.onclick=function(){ askPlan(b.dataset.plan); };
-  });
+  box.querySelectorAll("[data-plan]").forEach(function(b){ b.onclick=function(){ askPlan(b.dataset.plan); }; });
+  $("#coinBtns").innerHTML=[10,30,80].map(function(n){
+    return '<button class="gold" data-coins="'+n+'">'+n+' · '+fmtMoney({10:500,30:1200,80:2500}[n])+'</button>';
+  }).join("");
+  $$("[data-coins]").forEach(function(b){ b.onclick=function(){ askCoins(+b.dataset.coins); }; });
   $("#coinBal").textContent=S.coins;
-  renderLedger(); calcRevenue();
+  renderMethods(); renderLedger(); calcRevenue();
 }
 function askPlan(k){
-  if(k==="free"){ S.plan="free"; save(); renderPlans(); updatePill(); toast("Retour à l'offre gratuite."); return; }
-  var p=PLANS[k];
-  S.ledger.unshift({id:id(),type:"abonnement",plan:k,amount:p.p,ts:now(),status:"en attente de paiement"});
-  save(); renderPlans(); updatePill();
-  toast("Demande enregistrée : "+p.n+" · "+fmt(p.p)+" FCFA. Paie par MTN MoMo puis fais vérifier.");
+  if(k==="free"){ S.plan="free"; save(); renderPlans(); updatePill(); return; }
+  S.ledger.unshift({id:id(),type:"plan",plan:k,amount:PLANS[k].p,ts:Date.now(),status:"pending"});
+  save(); renderPlans(); toast(fmtMoney(PLANS[k].p)+" · "+PLANS[k].n[S.lang]);
 }
 function askCoins(n){
   var price={10:500,30:1200,80:2500}[n]||500;
-  S.ledger.unshift({id:id(),type:"pièces",coins:n,amount:price,ts:now(),status:"en attente de paiement"});
-  S.coins+=n; save(); renderPlans();
-  toast(n+" pièces créditées provisoirement. Le paiement reste à confirmer.");
+  S.ledger.unshift({id:id(),type:"coins",coins:n,amount:price,ts:Date.now(),status:"pending"});
+  S.coins+=n; save(); renderPlans(); toast(n+" · "+fmtMoney(price));
+}
+function renderMethods(){
+  var rows=[
+    ["🇨🇬 Congo","MTN MoMo · Airtel Money"],
+    ["🇨🇩 RDC","M-Pesa · Orange Money · Airtel"],
+    ["🇨🇲 Cameroun","MTN MoMo · Orange Money"],
+    ["🇨🇮 Côte d'Ivoire","Orange Money · MTN · Wave"],
+    ["🇸🇳 Sénégal","Orange Money · Wave · Free Money"],
+    ["🇳🇬 Nigeria","Paystack · Flutterwave · OPay"],
+    ["🌍 International","PayPal · Visa / Mastercard · Stripe"]
+  ];
+  $("#methods").innerHTML=rows.map(function(r){
+    return '<div class="kv"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b></div>';
+  }).join("")+'<div class="note" style="margin-top:8px">Ces moyens sont ceux du marché, pas des comptes ouverts par l\'application. Un encaissement réel exige que tu ouvres le compte marchand correspondant.</div>';
 }
 function renderLedger(){
   var box=$("#ledgerBox");
-  if(!S.ledger.length){ box.innerHTML='<div class="empty">Aucune activation demandée.</div>'; return; }
+  if(!S.ledger.length){ box.innerHTML='<div class="empty">—</div>'; return; }
   box.innerHTML=S.ledger.slice(0,20).map(function(l){
-    return '<div class="kv"><span>'+esc(l.type==="pièces"? l.coins+" pièces" : PLANS[l.plan].n)+' · '+new Date(l.ts).toLocaleDateString("fr-FR")+'<br><span class="note">'+esc(l.status)+'</span></span><b>'+fmt(l.amount)+' FCFA</b></div>';
+    var lbl=l.type==="coins"?(l.coins+" "+t("premium.coins")):PLANS[l.plan].n[S.lang];
+    return '<div class="kv"><span>'+esc(lbl)+' · '+new Date(l.ts).toLocaleDateString(S.lang)+'<br><span class="note">'+esc(l.status)+'</span></span><b>'+fmtMoney(l.amount)+'</b></div>';
   }).join("");
 }
 function calcRevenue(){
   var u=+($("#rUsers").value||0), c=+($("#rConv").value||0)/100, pr=+($("#rPrice").value||0), co=+($("#rCoins").value||0);
-  var payants=u*c, sub=payants*pr, coins=payants*co, tot=sub+coins;
-  $("#rSub").textContent=fmt(sub)+" FCFA";
-  $("#rCoin").textContent=fmt(coins)+" FCFA";
-  $("#rTot").textContent=fmt(tot)+" FCFA";
-  $("#rYear").textContent=fmt(tot*12)+" FCFA";
+  var pay=u*c, sub=pay*pr, coins=pay*co, tot=sub+coins;
+  $("#rSub").textContent=fmtMoney(sub); $("#rCoin").textContent=fmtMoney(coins);
+  $("#rTot").textContent=fmtMoney(tot); $("#rYear").textContent=fmtMoney(tot*12);
 }
-function updatePill(){
-  var p=PLANS[S.plan];
-  $("#planPill").textContent=p.n+(p.p?" · "+fmt(p.p)+" F":"");
-}
+function updatePill(){ $("#planPill").textContent=PLANS[S.plan].n[S.lang]||PLANS[S.plan].n.fr; }
 
-/* ---------- sécurité ---------- */
+/* ============ 10. SÉCURITÉ ============ */
 function renderSecu(){
-  $("#sInvisible").textContent=S.invisible?"activé":"désactivé";
-  $("#sBlur").textContent=S.blur?"activé":"désactivé";
-  var demos=["Envoie-moi 50 000 FCFA par MoMo, je te rembourse à mon arrivée.","Mon colis est bloqué à la douane, il faut payer 120 000 FCFA de frais.","Donne-moi le code que tu viens de recevoir par SMS, c'est pour confirmer mon compte.","Je suis à l'hôpital, j'ai besoin de 200 dollars urgent."];
+  $("#sInvisible").textContent=S.invisible?"on":"off";
+  $("#sBlur").textContent=S.blur?"on":"off";
+  var demos=S.lang==="en"
+    ?["Send me 50 000 FCFA by MoMo, I'll pay you back when I arrive.","My parcel is stuck at customs, I need 120 000 FCFA.","Give me the code you just received by SMS.","I'm in hospital, I need 200 dollars urgent."]
+    :["Envoie-moi 50 000 FCFA par MoMo, je te rembourse à mon arrivée.","Mon colis est bloqué à la douane, il faut payer 120 000 FCFA.","Donne-moi le code que tu viens de recevoir par SMS.","Je suis à l'hôpital, j'ai besoin de 200 dollars urgent."];
   $("#scamDemo").innerHTML=demos.map(function(d){
     var hits=scamCheck(d);
-    return '<div class="kv" style="display:block"><span class="note" style="color:#e6d3dc">« '+esc(d)+' »</span><br><b style="color:'+(hits.length?"#f87171":"#4ade80")+'">'+(hits.length?("détecté : "+hits.join(", ")):"aucun schéma détecté")+'</b></div>';
+    return '<div class="kv" style="display:block"><span class="note" style="color:#e6d3dc">« '+esc(d)+' »</span><br><b style="color:'+(hits.length?"#f87171":"#4ade80")+'">'+(hits.length?("→ "+hits.join(", ")):"→ ok")+'</b></div>';
   }).join("");
 }
+function makeReport(){
+  var who=$("#repWho").value.trim()||"—", why=$("#repWhy").value.trim()||"—";
+  var now=new Date();
+  var txt="SIGNALEMENT LUMVANA\n"+
+    "Date (UTC) : "+now.toISOString()+"\n"+
+    "Date locale : "+now.toLocaleString(S.lang)+"\n"+
+    "Plateforme : LUMVANA (application de rencontre)\n"+
+    "Profil visé : "+who+"\n"+
+    "Faits : "+why+"\n"+
+    "Moyen de preuve : conversation conservée sur l'appareil du déclarant.\n"+
+    "Déclarant : "+(S.me.name||"—")+" · "+(S.me.city||"—")+"\n"+
+    "Référence : "+id().toUpperCase()+"\n";
+  S.reports.push({ts:Date.now(),who:who,why:why});
+  save();
+  $("#reportOut").innerHTML='<div class="okbox" style="white-space:pre-wrap;font-family:ui-monospace,monospace;font-size:11.5px">'+esc(txt)+'</div>';
+  if(navigator.clipboard) navigator.clipboard.writeText(txt).catch(function(){});
+  toast(t("m.reportDone"));
+}
 
-/* ---------- navigation ---------- */
+/* ============ 11. NAV ============ */
 function show(v){
   $$(".view").forEach(function(x){ x.classList.remove("on"); });
-  var t=$("#v-"+v); if(t) t.classList.add("on");
+  var el=$("#v-"+v); if(el) el.classList.add("on");
   $$(".tab").forEach(function(x){ x.classList.toggle("on",x.dataset.v===v); });
   if(v==="decouvrir") renderStack();
   if(v==="likes") renderLikes();
@@ -884,102 +956,128 @@ function show(v){
   if(v==="moi") renderMe();
   if(v==="plus") renderPlans();
   if(v==="securite") renderSecu();
-  window.scrollTo(0,0);
+  try{ window.scrollTo(0,0); }catch(e){}
+}
+function applyI18N(){
+  document.documentElement.lang=S.lang;
+  $$("[data-t]").forEach(function(el){ el.textContent=t(el.dataset.t); });
+  $$("[data-tp]").forEach(function(el){ el.placeholder=t(el.dataset.tp); });
+  $("#langSel").value=S.lang;
+  updatePill();
 }
 
-/* ---------- export ---------- */
-function exportData(){
-  var blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});
-  var a=document.createElement("a");
-  a.href=URL.createObjectURL(blob);
-  a.download="lumvana-"+today()+".json";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  toast("Sauvegarde exportée.");
+/* ============ 12. TRANSFERT ============ */
+function transferLink(){
+  var slim={me:S.me,plan:S.plan,coins:S.coins,matches:S.matches,chats:S.chats,liked:S.liked,passed:S.passed,superliked:S.superliked,ref:S.ref,lang:S.lang,cur:S.cur,unit:S.unit};
+  var payload={lumvana:2,ts:Date.now(),data:slim};
+  var json=JSON.stringify(payload);
+  if(json.length>45000){ slim.me.photos=(slim.me.photos||[]).slice(0,1); json=JSON.stringify(payload); }
+  var b64=btoa(unescape(encodeURIComponent(json))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  var url=location.origin+location.pathname+"#d="+b64;
+  $("#transferBox").innerHTML='<div class="okbox" style="word-break:break-all;font-size:11px">'+esc(url)+'</div>'+
+    '<div class="row" style="margin-top:8px"><button id="btnCopyLink">'+esc(t("m.copied").replace("Lien copié.","Copier"))+'</button></div>';
+  var cp=$("#btnCopyLink");
+  if(cp) cp.onclick=function(){ if(navigator.clipboard) navigator.clipboard.writeText(url).then(function(){toast(t("m.copied"));},function(){toast(url);}); else toast(url); };
+  toast(t("m.transferDone"));
 }
-function importData(file){
-  var r=new FileReader();
-  r.onload=function(){
-    try{
-      var d=JSON.parse(r.result);
-      if(!d.me) throw new Error("format");
-      S=d; save(); renderMe(); renderStack(); updatePill(); toast("Profil importé.");
-    }catch(e){ toast("Fichier illisible."); }
-  };
-  r.readAsText(file);
-}
-function shareLink(){
-  var url="https://gelasegash-ship-it.github.io/alphatech-omniscience/lumvana/?ref="+S.ref.code;
-  var txt="Je suis sur LUMVANA, l'application de rencontre qui explique pourquoi deux personnes vont ensemble. Mon code : "+S.ref.code;
-  window.open("https://wa.me/?text="+encodeURIComponent(txt+" "+url),"_blank");
+function importFromHash(){
+  var m=/[#&]d=([A-Za-z0-9\-_]+)/.exec(location.hash||"");
+  if(!m) return;
+  try{
+    var b64=m[1].replace(/-/g,"+").replace(/_/g,"/");
+    var json=decodeURIComponent(escape(atob(b64)));
+    var p=JSON.parse(json);
+    if(!p||!p.data||!p.data.me) return;
+    var d=p.data;
+    if(confirm((S.lang==="en"?"Import this profile from the link?":"Importer ce profil depuis le lien ?"))){
+      S.me=d.me||S.me; S.plan=d.plan||S.plan; S.coins=d.coins||0;
+      S.matches=d.matches||[]; S.chats=d.chats||{}; S.liked=d.liked||[]; S.passed=d.passed||[];
+      S.superliked=d.superliked||[]; S.ref=d.ref||S.ref; S.lang=d.lang||S.lang; S.cur=d.cur||S.cur; S.unit=d.unit||S.unit;
+      save(); applyI18N(); renderMe(); renderStack(); updatePill(); toast(t("m.imported"));
+      history.replaceState(null,"",location.pathname);
+    }
+  }catch(e){ toast("Lien illisible."); }
 }
 
-/* ---------- démarrage ---------- */
+/* ============ 13. DÉMARRAGE ============ */
 load();
-updatePill();
+$("#curSel").innerHTML=Object.keys(CURR).map(function(c){ return '<option value="'+c+'"'+(S.cur===c?" selected":"")+'>'+c+'</option>'; }).join("");
+applyI18N();
 
-$$(".tab").forEach(function(t){ t.addEventListener("click",function(){ show(t.dataset.v); }); });
+$("#langSel").onchange=function(){ S.lang=this.value; save(); applyI18N(); show($$(".tab.on")[0].dataset.v); };
+$("#curSel").onchange=function(){ S.cur=this.value; save(); renderPlans(); };
+$$(".tab").forEach(function(x){ x.onclick=function(){ show(x.dataset.v); }; });
 $("#btnFiltres").onclick=function(){ var f=$("#filtres"); f.style.display=f.style.display==="none"?"block":"none"; };
-$("#fDist").oninput=function(){ $("#fDistLbl").textContent=this.value+" km"; };
-$("#btnApply").onclick=function(){ renderStack(); toast("Filtres appliqués."); };
-$("#btnReset").onclick=function(){ $("#fAgeMin").value=18; $("#fAgeMax").value=60; $("#fDist").value=25; $("#fDistLbl").textContent="25 km"; $("#fIntent").value=""; $("#fLang").value=""; $("#fMin").value="0"; renderStack(); };
-$("#btnPicks").onclick=function(){
-  var best=pool().slice(0,1)[0];
-  if(!best){ toast("Aucun profil disponible."); return; }
-  toast("Top du jour : "+best.n+" · "+score(best).total+" de compatibilité. "+scoreWhy(score(best)));
+$("#fDist").oninput=function(){ $("#fDistLbl").textContent=(S.unit==="mi"?Math.round(this.value*0.621371)+" mi":this.value+" km"); };
+$("#fUnit").onchange=function(){ S.unit=this.value; save(); $("#fDistLbl").textContent=(S.unit==="mi"?Math.round($("#fDist").value*0.621371)+" mi":$("#fDist").value+" km"); renderStack(); };
+$("#btnApply").onclick=function(){ renderStack(); };
+$("#btnReset").onclick=function(){ $("#fAgeMin").value=18; $("#fAgeMax").value=60; $("#fDist").value=50; $("#fIntent").value=""; $("#fLang").value=""; renderStack(); };
+$("#btnGeo").onclick=function(){
+  if(!navigator.geolocation){ toast(t("m.geoNo")); return; }
+  navigator.geolocation.getCurrentPosition(function(pos){
+    S.geo={lat:pos.coords.latitude,lon:pos.coords.longitude,acc:Math.round(pos.coords.accuracy)}; save();
+    renderStack(); toast(t("m.geoOk"));
+  },function(){ toast(t("m.geoNo")); },{timeout:8000,maximumAge:600000});
 };
 $("#btnBoost").onclick=function(){
-  if(S.plan==="free"){ toast("Le boost est réservé aux offres payantes ou aux pièces (5)."); return; }
-  if(S.boosts>=PLANS[S.plan].boost){ toast("Boost déjà utilisé ce mois-ci."); return; }
-  S.boosts++; save(); toast("Boost activé 30 minutes. Il n'est pas simulé : il n'a d'effet que s'il y a d'autres utilisateurs.");
+  var pl=PLANS[S.plan];
+  if(S.plan==="free"){ if(S.coins<5){ toast("Boost = 5 pièces ou offre payante."); return; } S.coins-=5; }
+  else { if(S.boosts>=pl.boost){ toast("Boost déjà utilisé."); return; } S.boosts++; }
+  save(); renderPlans(); toast("Boost 30 min. Réel seulement s'il y a d'autres utilisateurs.");
 };
-$("#aLove").onclick=function(){ var p=queue[0]; if(p) doLike(p); };
-$("#aNope").onclick=function(){ var p=queue[0]; if(p) doPass(p); };
-$("#aSup").onclick=function(){ var p=queue[0]; if(p) doSuper(p); };
+$("#aLove").onclick=function(){ if(queue[0]) doLike(queue[0]); };
+$("#aNope").onclick=function(){ if(queue[0]) doPass(queue[0]); };
+$("#aSup").onclick=function(){ if(queue[0]) doSuper(queue[0]); };
 $("#aUndo").onclick=undo;
 $("#btnSaveMe").onclick=saveMe;
-$("#btnExport").onclick=exportData;
-$("#btnImport").onclick=function(){ $("#importInput").click(); };
-$("#importInput").onchange=function(){ if(this.files[0]) importData(this.files[0]); };
-$("#photoInput").onchange=function(){ if(this.files[0]) handlePhoto(this.files[0]); this.value=""; };
-$("#btnShare").onclick=shareLink;
-$("#btnCopy").onclick=function(){
-  var url="https://gelasegash-ship-it.github.io/alphatech-omniscience/lumvana/?ref="+S.ref.code;
-  if(navigator.clipboard) navigator.clipboard.writeText(url).then(function(){ toast("Lien copié."); },function(){ toast(url); });
-  else toast(url);
+$("#btnExport").onclick=function(){
+  var blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+  a.download="lumvana-"+today()+".json"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
 };
-$$("[data-coins]").forEach(function(b){ b.onclick=function(){ askCoins(+b.dataset.coins); }; });
-["#rUsers","#rConv","#rPrice","#rCoins"].forEach(function(s){ $(s).oninput=calcRevenue; });
+$("#btnImport").onclick=function(){ $("#importInput").click(); };
+$("#importInput").onchange=function(){
+  var f=this.files[0]; if(!f) return;
+  var r=new FileReader();
+  r.onload=function(){ try{ var d=JSON.parse(r.result); if(!d.me) throw 0; S=d; save(); applyI18N(); renderMe(); renderStack(); toast(t("m.imported")); }catch(e){ toast("Fichier illisible."); } };
+  r.readAsText(f);
+};
+$("#photoInput").onchange=function(){ if(this.files[0]) handlePhoto(this.files[0]); this.value=""; };
+$("#btnTransfer").onclick=transferLink;
+$("#btnShare").onclick=function(){
+  var url="https://gelasegash-ship-it.github.io/alphatech-omniscience/lumvana/?ref="+S.ref.code;
+  var txt=(S.lang==="en"?"I'm on LUMVANA, the dating app that explains why two people fit. My code: ":"Je suis sur LUMVANA, l'application de rencontre qui explique pourquoi deux personnes vont ensemble. Mon code : ")+S.ref.code;
+  window.open("https://wa.me/?text="+encodeURIComponent(txt+" "+url),"_blank");
+};
 $("#btnBackChat").onclick=function(){ renderChatList(); };
 $("#btnSend").onclick=sendMsg;
 $("#msgInput").addEventListener("keydown",function(e){ if(e.key==="Enter") sendMsg(); });
+$("#btnCall").onclick=startCall;
 $("#btnBlock").onclick=function(){
   if(!currentChat) return;
   if(S.blocked.indexOf(currentChat)<0) S.blocked.push(currentChat);
-  save(); toast("Profil bloqué. Il ne peut plus apparaître ni écrire.");
-  renderChatList();
+  save(); toast(t("m.blocked")); renderChatList();
 };
-$("#btnInvisible").onclick=function(){
-  if(S.plan!=="elite"){ toast("Le mode invisible est réservé à l'offre Élite."); return; }
-  S.invisible=!S.invisible; save(); renderSecu();
-};
+$("#btnInvisible").onclick=function(){ if(S.plan!=="elite"){ toast("Élite."); return; } S.invisible=!S.invisible; save(); renderSecu(); };
 $("#btnBlur").onclick=function(){ S.blur=!S.blur; save(); renderSecu(); };
+$("#btnReport").onclick=makeReport;
 $("#btnWipe").onclick=function(){
-  if(confirm("Effacer définitivement toutes tes données locales ?")){
-    localStorage.removeItem(KEY); S=defaults(); save(); renderMe(); renderStack(); updatePill(); renderSecu(); toast("Données effacées.");
+  if(confirm(S.lang==="en"?"Erase all local data?":"Effacer toutes tes données locales ?")){
+    localStorage.removeItem(KEY); localStorage.removeItem("lumvana_v1"); S=defaults(); save(); applyI18N(); renderMe(); renderStack(); renderSecu(); toast(t("m.wiped"));
   }
 };
+["#rUsers","#rConv","#rPrice","#rCoins"].forEach(function(s){ $(s).oninput=calcRevenue; });
 document.addEventListener("keydown",function(e){
   if($("#v-decouvrir").classList.contains("on")){
-    if(e.key==="ArrowRight"){ $("#aLove").click(); }
-    if(e.key==="ArrowLeft"){ $("#aNope").click(); }
-    if(e.key==="ArrowUp"){ $("#aSup").click(); }
+    if(e.key==="ArrowRight") $("#aLove").click();
+    if(e.key==="ArrowLeft") $("#aNope").click();
+    if(e.key==="ArrowUp") $("#aSup").click();
   }
 });
-var ref=new URLSearchParams(location.search).get("ref");
-if(ref){ S.ref.referredBy=ref; save(); }
-
-renderStack(); renderConf(); updatePill();
-window.LUMVANA={state:function(){return S;},score:score,scamCheck:scamCheck,PLANS:PLANS,DEMO:DEMO,save:save,show:show};
+importFromHash();
+loadRates();
+renderStack(); renderConf(); updatePill(); renderPlans();
+window.LUMVANA={state:function(){return S;},score:score,scamCheck:scamCheck,PLANS:PLANS,DEMO:DEMO,CITIES:CITIES,CURR:CURR,distOf:distOf,fmtMoney:fmtMoney,show:show,t:t,save:save};
 })();
 </script>
 </body>
