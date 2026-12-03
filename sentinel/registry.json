@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T11:30:27Z",
+ "maj": "2026-12-03T21:15:42Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -595,6 +595,16 @@
     "GitHub",
     "Hacker News",
     "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-03T21:15:42Z",
+   "examines": 35,
+   "retenus": 15,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News"
    ]
   }
  ],
@@ -2661,6 +2671,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "34d57d4d71b1e8cc",
+   "titre": "VishAlgoDev/praman-desk",
+   "url": "https://github.com/VishAlgoDev/praman-desk",
+   "source": "GitHub",
+   "resume": "Pre-signature clearinghouse & deterministic spend firewall for autonomous agents: 651B WASM comparator, 29-tool keyless MCP, 20,022-record OFAC SDN + Non-SDN screening, and Ethereum/Solana escrow guardrails.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail"
+   ],
+   "vu": "2026-12-03T21:15:42Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4325,26 +4355,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-24T21:10:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "781cf75396f7fbfc",
-   "titre": "Efficient Video Retrieval Augmented Generation via Token Allocation",
-   "url": "http://arxiv.org/abs/2611.32938v1",
-   "source": "arXiv",
-   "resume": "Efficient long-video understanding requires identifying relevant evidence while minimizing the tokens processed by vision-language models (VLMs). Existing video retrieval-augmented generation (RAG) methods rely on frame selection and token ",
-   "score": 3,
-   "mots": [
-    "retrieval",
-    "rag",
-    "vision"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "retrieval",
-    "rag"
-   ],
-   "vu": "2026-11-25T04:10:23Z",
    "statut": "candidat"
   }
  ],
