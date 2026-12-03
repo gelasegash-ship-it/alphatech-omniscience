@@ -445,6 +445,24 @@ var PLANS={
    feats:{fr:["Tout Plus","Mode invisible","Contrôle de visibilité","3 boosts par mois","Top du jour prioritaire","Badge Élite"],en:["Everything in Plus","Invisible mode","Visibility control","3 boosts a month","Priority daily picks","Elite badge"],pt:["Tudo do Plus","Modo invisível","Controlo de visibilidade","3 boosts por mês","Top do dia prioritário","Selo Elite"],es:["Todo Plus","Modo invisible","Control de visibilidad","3 boosts al mes","Top del día prioritario","Insignia Elite"]}}
 };
 var INTERESTS=["Musique","Cuisine","Voyage","Sport","Cinéma","Lecture","Business","Foi","Danse","Photographie","Mode","Nature","Jeux","Technologie","Art","Podcast","Café","Randonnée","Fitness","Crypto","Langues","Famille","Animaux","Plage","Moto","Théâtre","Bénévolat","Astronomie","Écriture","Design"];
+var INT_T={
+"Musique":{en:"Music",pt:"Música",es:"Música"},"Cuisine":{en:"Cooking",pt:"Cozinha",es:"Cocina"},
+"Voyage":{en:"Travel",pt:"Viagens",es:"Viajes"},"Sport":{en:"Sport",pt:"Desporto",es:"Deporte"},
+"Cinéma":{en:"Cinema",pt:"Cinema",es:"Cine"},"Lecture":{en:"Reading",pt:"Leitura",es:"Lectura"},
+"Business":{en:"Business",pt:"Negócios",es:"Negocios"},"Foi":{en:"Faith",pt:"Fé",es:"Fe"},
+"Danse":{en:"Dance",pt:"Dança",es:"Baile"},"Photographie":{en:"Photography",pt:"Fotografia",es:"Fotografía"},
+"Mode":{en:"Fashion",pt:"Moda",es:"Moda"},"Nature":{en:"Nature",pt:"Natureza",es:"Naturaleza"},
+"Jeux":{en:"Games",pt:"Jogos",es:"Juegos"},"Technologie":{en:"Technology",pt:"Tecnologia",es:"Tecnología"},
+"Art":{en:"Art",pt:"Arte",es:"Arte"},"Podcast":{en:"Podcasts",pt:"Podcasts",es:"Pódcasts"},
+"Café":{en:"Coffee",pt:"Café",es:"Café"},"Randonnée":{en:"Hiking",pt:"Caminhadas",es:"Senderismo"},
+"Fitness":{en:"Fitness",pt:"Ginásio",es:"Gimnasio"},"Crypto":{en:"Crypto",pt:"Cripto",es:"Cripto"},
+"Langues":{en:"Languages",pt:"Línguas",es:"Idiomas"},"Famille":{en:"Family",pt:"Família",es:"Familia"},
+"Animaux":{en:"Animals",pt:"Animais",es:"Animales"},"Plage":{en:"Beach",pt:"Praia",es:"Playa"},
+"Moto":{en:"Motorbikes",pt:"Motos",es:"Motos"},"Théâtre":{en:"Theatre",pt:"Teatro",es:"Teatro"},
+"Bénévolat":{en:"Volunteering",pt:"Voluntariado",es:"Voluntariado"},"Astronomie":{en:"Astronomy",pt:"Astronomia",es:"Astronomía"},
+"Écriture":{en:"Writing",pt:"Escrita",es:"Escritura"},"Design":{en:"Design",pt:"Design",es:"Diseño"}
+};
+function intName(i){ var m=INT_T[i]; return (m&&m[S.lang])?m[S.lang]:i; }
 var LANGS=["fr","en","pt","es","ln"];
 var LANGNAME={fr:"Français",en:"English",pt:"Português",es:"Español",ln:"Lingala"};
 
@@ -632,7 +650,7 @@ function renderStack(){
         '<div class="nm">'+esc(p.n)+'<span>'+p.a+'</span></div>'+
         '<div class="li">'+esc(p.city)+' · '+esc(distLabel(sc.km))+' · '+esc(t("intent."+p.intent))+'</div>'+
         '<div class="bio">'+esc(bioOf(p))+'</div>'+
-        '<div class="tags">'+p.ints.map(function(i){return '<span class="tag'+(sc.common.indexOf(i)>=0?' d':'')+'">'+esc(i)+'</span>';}).join("")+'</div>'+
+        '<div class="tags">'+p.ints.map(function(i){return '<span class="tag'+(sc.common.indexOf(i)>=0?' d':'')+'">'+esc(intName(i))+'</span>';}).join("")+'</div>'+
         '<div class="tags">'+p.langs.map(function(l){return '<span class="tag">'+esc(LANGNAME[l]||l)+'</span>';}).join("")+'</div>'+
       '</div></div>';
     if(top) bindDrag(d,p);
@@ -805,7 +823,7 @@ function renderChips(){
     return '<span class="chip'+(S.me.langs.indexOf(l)>=0?' on':'')+'" data-lang="'+l+'">'+esc(LANGNAME[l])+'</span>';
   }).join("");
   $("#intChips").innerHTML=INTERESTS.map(function(i){
-    return '<span class="chip'+(S.me.ints.indexOf(i)>=0?' on':'')+'" data-int="'+esc(i)+'">'+esc(i)+'</span>';
+    return '<span class="chip'+(S.me.ints.indexOf(i)>=0?' on':'')+'" data-int="'+esc(i)+'">'+esc(intName(i))+'</span>';
   }).join("");
   $$("#langChips [data-lang]").forEach(function(c){ c.onclick=function(){
     var i=S.me.langs.indexOf(c.dataset.lang); if(i>=0) S.me.langs.splice(i,1); else S.me.langs.push(c.dataset.lang);
