@@ -1337,5 +1337,125 @@ window.LUMVANA={state:function(){return S;},score:score,scamCheck:scamCheck,PLAN
 })();
 
 </script>
+<script>
+/* LUMVANA — mode cloud Supabase : comptes partagés entre appareils.
+   Aucune dépendance, aucun SDK : appels REST directs (Auth + PostgREST).
+   La clé anon est publique par conception ; ce sont les politiques RLS qui protègent les données. */
+(function () {
+  "use strict";
+  var KC = "lumvana_supabase";
+  var g = function (id) { return document.getElementById(id); };
+  function cfg() { try { return JSON.parse(localStorage.getItem(KC) || "null"); } catch (e) { return null; } }
+  function ok() { var c = cfg(); return !!(c && c.url && c.key); }
+  function base() { var c = cfg(); return (c.url || "").replace(/\/+$/, ""); }
+
+  function entetes(avecJeton) {
+    var c = cfg(), h = { "apikey": c.key, "Content-Type": "application/json" };
+    if (avecJeton && c.jeton) h["Authorization"] = "Bearer " + c.jeton;
+    else h["Authorization"] = "Bearer " + c.key;
+    return h;
+  }
+  function enregistrerCfg(url, key, jeton) {
+    localStorage.setItem(KC, JSON.stringify({ url: url, key: key, jeton: jeton || null, maj: Date.now() }));
+  }
+
+  /* --- 1. Auth --- */
+  function inscription(email, mdp, meta) {
+    return fetch(base() + "/auth/v1/signup", {
+      method: "POST", headers: entetes(false),
+      body: JSON.stringify({ email: email, password: mdp, data: meta || {} })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, statut: r.status, corps: j }; }); });
+  }
+  function connexion(email, mdp) {
+    return fetch(base() + "/auth/v1/token?grant_type=password", {
+      method: "POST", headers: entetes(false),
+      body: JSON.stringify({ email: email, password: mdp })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, statut: r.status, corps: j }; }); });
+  }
+
+  /* --- 2. Profils (PostgREST) --- */
+  function pousserProfil(profil) {
+    var c = cfg();
+    return fetch(base() + "/rest/v1/profiles", {
+      method: "POST",
+      headers: Object.assign(entetes(true), { "Prefer": "resolution=merge-duplicates,return=representation" }),
+      body: JSON.stringify(profil)
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, statut: r.status, corps: j }; }); });
+  }
+  function listerProfils() {
+    return fetch(base() + "/rest/v1/profiles?select=*&order=cree_le.desc&limit=100", { headers: entetes(true) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, statut: r.status, corps: j }; }); });
+  }
+
+  /* --- 3. Interface --- */
+  var BTN = "width:100%;padding:11px;border-radius:10px;border:0;background:#ffb347;color:#1a1205;font-weight:700;font-size:13px";
+  var BTN2 = "width:100%;padding:10px;border-radius:10px;border:1px solid #3a2c4f;background:#0d0714;color:#e8e0f5;font-size:13px;margin-top:8px";
+  var CH = "width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid #3a2c4f;background:#0d0714;color:#fff;margin-top:8px;font-size:13px";
+
+  function panneau() {
+    var c = cfg() || {};
+    var d = document.createElement("div");
+    d.id = "lvCloud";
+    d.style.cssText = "position:fixed;inset:0;z-index:100000;background:rgba(8,5,14,.94);display:flex;align-items:center;justify-content:center;padding:16px;font:14px/1.5 system-ui,sans-serif;color:#e8e0f5";
+    d.innerHTML = '<div style="width:min(94vw,420px);background:#120c1d;border:1px solid rgba(199,125,255,.35);border-radius:16px;padding:18px;max-height:86vh;overflow:auto">' +
+      '<div style="font-size:11px;letter-spacing:.16em;color:#c77dff">LUMVANA · CLOUD SUPABASE</div>' +
+      '<div style="font-size:19px;margin:6px 0 4px">Comptes partagés</div>' +
+      '<div style="font-size:12px;color:#9aa4b2;margin-bottom:12px">Colle l\'adresse de ton projet et la clé anon. Sans ces deux valeurs, l\'application reste en mode local.</div>' +
+      '<input id="lvUrl" placeholder="https://xxxx.supabase.co" style="' + CH + '" value="' + (c.url || "") + '">' +
+      '<input id="lvKey" placeholder="clé anon (eyJ…)" style="' + CH + '" value="' + (c.key || "") + '">' +
+      '<button id="lvTest" style="' + BTN + ';margin-top:12px">Tester la connexion</button>' +
+      '<button id="lvProfils" style="' + BTN2 + '">Voir les profils en ligne</button>' +
+      '<button id="lvFermerC" style="' + BTN2 + '">Fermer</button>' +
+      '<div id="lvMsgC" style="margin-top:10px;font-size:12px;color:#9aa4b2;min-height:18px"></div>' +
+      '<div style="margin-top:14px;font-size:11px;color:#6b7684">La clé anon est publique par conception. Ce sont les règles RLS de la base qui empêchent un utilisateur de lire ou modifier les données d\'un autre.</div>' +
+      '</div>';
+    document.body.appendChild(d);
+    g("lvFermerC").onclick = function () { d.remove(); };
+    g("lvTest").onclick = function () {
+      var u = g("lvUrl").value.trim(), k = g("lvKey").value.trim();
+      if (!/^https?:\/\//.test(u) || k.length < 20) { g("lvMsgC").textContent = "Adresse ou clé invalide."; return; }
+      enregistrerCfg(u, k, (cfg() || {}).jeton || null);
+      g("lvMsgC").textContent = "Test en cours…";
+      fetch(base() + "/rest/v1/profiles?select=id&limit=1", { headers: entetes(true) })
+        .then(function (r) {
+          if (r.ok) g("lvMsgC").textContent = "Connexion réussie. Le cloud est actif sur cet appareil.";
+          else if (r.status === 404) g("lvMsgC").textContent = "Connecté, mais la table profiles n'existe pas encore. Exécute le script SQL fourni.";
+          else if (r.status === 401 || r.status === 403) g("lvMsgC").textContent = "Clé refusée, ou RLS trop stricte. Vérifie la clé anon.";
+          else g("lvMsgC").textContent = "Réponse inattendue : " + r.status;
+        })
+        .catch(function () { g("lvMsgC").textContent = "Injoignable. Vérifie l'adresse du projet et ta connexion."; });
+    };
+    g("lvProfils").onclick = function () {
+      if (!ok()) { g("lvMsgC").textContent = "Configure d'abord l'adresse et la clé."; return; }
+      g("lvMsgC").textContent = "Lecture…";
+      listerProfils().then(function (r) {
+        if (!r.ok || !Array.isArray(r.corps)) { g("lvMsgC").textContent = "Lecture refusée (" + r.statut + "). Vérifie les politiques RLS."; return; }
+        if (!r.corps.length) { g("lvMsgC").textContent = "Aucun profil en ligne pour l'instant."; return; }
+        g("lvMsgC").innerHTML = r.corps.slice(0, 20).map(function (p) {
+          return "· " + (p.nom || "sans nom") + (p.ville ? " — " + p.ville : "") + (p.age ? ", " + p.age + " ans" : "");
+        }).join("<br>");
+      }).catch(function () { g("lvMsgC").textContent = "Injoignable."; });
+    };
+  }
+
+  function bouton() {
+    var b = document.createElement("button");
+    b.textContent = ok() ? "☁️" : "☁";
+    b.title = "Cloud Supabase";
+    b.style.cssText = "position:fixed;left:12px;bottom:12px;z-index:99998;width:42px;height:42px;border-radius:50%;border:1px solid rgba(199,125,255,.45);background:#120c1d;color:#c77dff;font-size:18px;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.4)";
+    b.onclick = panneau;
+    document.body.appendChild(b);
+  }
+
+  window.LumvanaCloud = {
+    configure: ok, inscription: inscription, connexion: connexion,
+    pousserProfil: pousserProfil, listerProfils: listerProfils, panneau: panneau
+  };
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", bouton);
+  else bouton();
+})();
+
+</script>
 </body>
 </html>
