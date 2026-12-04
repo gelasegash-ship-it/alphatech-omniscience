@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T21:15:42Z",
+ "maj": "2026-12-04T07:53:02Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -601,6 +601,16 @@
    "ts": "2026-12-03T21:15:42Z",
    "examines": 35,
    "retenus": 15,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News"
+   ]
+  },
+  {
+   "ts": "2026-12-04T07:53:02Z",
+   "examines": 35,
+   "retenus": 13,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -1217,6 +1227,28 @@
     "sandbox"
    ],
    "vu": "2026-12-02T21:47:48Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "6a303b54c6b07851",
+   "titre": "lucifer5051/AEGIS",
+   "url": "https://github.com/lucifer5051/AEGIS",
+   "source": "GitHub",
+   "resume": "Local-first personal autonomous agent for digital-life orchestration, modular skills, machine-first memory, adaptive configuration, and deterministic security boundaries.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-04T07:53:02Z",
    "statut": "candidat"
   },
   {
@@ -2688,6 +2720,26 @@
     "guardrail"
    ],
    "vu": "2026-12-03T21:15:42Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "2360de228b3e3cdb",
+   "titre": "Achieversaif-94/VERITY",
+   "url": "https://github.com/Achieversaif-94/VERITY",
+   "source": "GitHub",
+   "resume": "A verifiable execution runtime for autonomous AI agents. Tasks only pass if they produce deterministic, hash-verified artifacts. Features a 40-task benchmark, hash-chained traces, and a live React replay console.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-04T07:53:02Z",
    "statut": "candidat"
   },
   {
@@ -4312,40 +4364,6 @@
    "url": "https://github.com/aniastriani/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
    "source": "GitHub",
    "resume": "make.fun bounty entry: Fake Horoscopes for AI Agents — a one-line horoscope for an AI agent's own model family",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T21:10:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "18c4c2eb777cb2ac",
-   "titre": "baum777/-IV",
-   "url": "https://github.com/baum777/-IV",
-   "source": "GitHub",
-   "resume": "Building a token-funded autonomous trading desk. Four AI agents. On-chain intelligence. Memetic research. Risk-gated execution. $IV",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T21:10:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "71609d9a36f6b0ba",
-   "titre": "sisitsky/autonomous-agents-hack",
-   "url": "https://github.com/sisitsky/autonomous-agents-hack",
-   "source": "GitHub",
-   "resume": "RSIHouse European Startup Embassy Hackathon",
    "score": 3,
    "mots": [
     "agent",
