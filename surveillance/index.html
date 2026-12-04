@@ -136,4 +136,6 @@ async function verifier(){
   out.textContent=(ok?"Chaîne intacte : ":"Chaîne ROMPUE au bloc ")+ch.length+" bloc(s).";
 }
 document.getElementById("out").textContent=(lire().length?lire().length+" contrôle(s) au registre.":"Registre vide.");
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

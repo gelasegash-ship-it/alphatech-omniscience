@@ -187,4 +187,6 @@ Il n'appelle aucun modèle ici : sans clé d'API, aucune requête n'est envoyée
     .then(function(d){ if (d && d.rates && d.rates.XAF) taux = d.rates.XAF; })
     .catch(function(){});
 })();
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

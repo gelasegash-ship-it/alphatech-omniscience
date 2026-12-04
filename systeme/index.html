@@ -96,6 +96,7 @@ const MODS = [
  ["boucle/","BOUCLE","Cycle cybernétique : mesure, corrige, consigne"],
  ["holding/","HOLDING","Les entités, leurs secteurs, leur état réel"],
  ["matrice/","MATRICE","Tes trois apps projetées : 30, 60, 90 jours"],
+ ["lumvana/","LUMVANA","Rencontres — comptes réels, 4 langues"],
  ["studio/","STUDIO","Filmer, monter sur consigne, publier"],
  ["sentinel/","SENTINEL","Veille autonome horaire"],
  ["capture/","CAPTURE","Enregistrement, transcription, résumé et actions"],
@@ -126,4 +127,6 @@ MODS.forEach(([url, nom, role], i)=>{
 fetch('/alphatech-omniscience/flux/feed.json').then(r=>r.json()).then(f=>{
   document.getElementById('btc').textContent = Math.round(f.couverture.btc_sous_surveillance) + ' BTC';
 }).catch(()=>{});
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

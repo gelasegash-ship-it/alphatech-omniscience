@@ -75,4 +75,6 @@ a.b,button.b{display:inline-block;text-decoration:none;border:0;cursor:pointer;p
     else { var t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); ok(); }
   });
 })();
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

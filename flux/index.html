@@ -92,4 +92,6 @@ fetch(URL_FEED).then(r=>r.json()).then(f=>{
 }).catch(e=>{
   const s=document.getElementById('statut'); s.innerHTML='<span class="ok bad"></span>indisponible';
 });
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

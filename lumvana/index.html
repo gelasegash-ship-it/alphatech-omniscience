@@ -1118,5 +1118,224 @@ renderStack(); renderConf(); updatePill(); renderPlans();
 window.LUMVANA={state:function(){return S;},score:score,scamCheck:scamCheck,PLANS:PLANS,DEMO:DEMO,CITIES:CITIES,CURR:CURR,distOf:distOf,fmtMoney:fmtMoney,show:show,t:t,save:save};
 })();
 </script>
+<link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+<script>
+/* LUMVANA — comptes réels : inscription, connexion, session, profil, mot de passe.
+   Tout reste sur l'appareil. Aucun serveur, aucun envoi de données. */
+(function () {
+  "use strict";
+  var KC = "lumvana_comptes", KS = "lumvana_session";
+
+  function lire(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  function ecrire(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  function octets(t) { return new TextEncoder().encode(t); }
+  function hex(b) { return Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join(""); }
+  function sel() { var a = new Uint8Array(16); if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(a); else for (var i = 0; i < 16; i++) a[i] = Math.floor(Math.random() * 256); return hex(a); }
+
+  function hacher(mdp, s) {
+    if (window.crypto && crypto.subtle && crypto.subtle.digest) {
+      return crypto.subtle.digest("SHA-256", octets(s + "::" + mdp)).then(hex);
+    }
+    var h = 2166136261, t = s + "::" + mdp;
+    for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return Promise.resolve("fnv" + (h >>> 0).toString(16));
+  }
+
+  function compteAdmin() {
+    return { id: "adm1", nom: "Diamesso Zola", age: 30, ville: "Brazzaville", sexe: "H",
+      tel: "+242 05 33 43 719", email: "", role: "admin", sel: null, empreinte: null,
+      cree: new Date().toISOString(), motdepasse: "a_definir" };
+  }
+  function comptes() { var c = lire(KC, null); if (!c || !c.length) { c = [compteAdmin()]; ecrire(KC, c); } return c; }
+  function sauver(c) { ecrire(KC, c); }
+  function session() { return lire(KS, null); }
+  function parId(id) { return comptes().filter(function (c) { return c.id === id; })[0] || null; }
+
+  var racine = null;
+  var CADRE = "position:fixed;inset:0;z-index:99999;background:rgba(6,8,12,.94);display:flex;align-items:center;justify-content:center;padding:16px;font:14px/1.5 system-ui,sans-serif;color:#eef1f6";
+  var BTN = "width:100%;padding:12px;border-radius:12px;border:0;background:#7ee787;color:#08130c;font-weight:700";
+  var BTN2 = "width:100%;padding:10px;border-radius:12px;border:1px solid #2a3342;background:transparent;color:#eef1f6";
+  var IN = "width:100%;box-sizing:border-box;padding:11px;border-radius:10px;border:1px solid #2a3342;background:#0d1117;color:#fff";
+
+  function champ(id, lib, type, aide) {
+    return '<label style="display:block;margin:9px 0 3px;font-size:12px;color:#9aa4b2">' + lib + '</label>' +
+      '<input id="' + id + '" type="' + type + '"' + (aide ? ' placeholder="' + aide + '"' : '') + ' style="' + IN + '">';
+  }
+
+  function ouvrir(vue) {
+    if (racine) { racine.remove(); racine = null; }
+    var s = session();
+    racine = document.createElement("div");
+    racine.id = "lumvanaCompte";
+    racine.style.cssText = CADRE;
+    var h = '<div style="width:min(94vw,420px);max-height:90vh;overflow:auto;background:#0f141c;border:1px solid #24303f;border-radius:18px;padding:18px">' +
+      '<div style="font-size:11px;letter-spacing:.18em;color:#7ee787">LUMVANA · COMPTE</div>';
+
+    if (s && vue !== "compte") {
+      var c = parId(s.id);
+      h += '<div style="font-size:20px;margin:6px 0 2px">Bonjour ' + (c ? c.nom : "") + '</div>' +
+        '<div style="color:#9aa4b2;margin-bottom:12px">' + (c ? c.ville : "") + ' · ' + (c && c.role === "admin" ? "administrateur" : "membre") + '</div>' +
+        '<button id="lvEntrer" style="' + BTN + ';margin-bottom:8px">Entrer dans LUMVANA</button>' +
+        '<button id="lvProfil" style="' + BTN2 + ';margin-bottom:8px">Mon compte</button>' +
+        '<button id="lvSortir" style="' + BTN2 + ';color:#ff8b8b">Se déconnecter</button>';
+    } else if (s && vue === "compte") {
+      h += '<div style="font-size:20px;margin:6px 0 12px">Mon compte</div>' +
+        champ("lvNom", "Nom affiché", "text") + champ("lvVille", "Ville", "text") +
+        champ("lvTel", "Téléphone", "tel") + champ("lvEmail", "E-mail (facultatif)", "email") +
+        '<div style="display:flex;gap:8px;margin-top:14px">' +
+        '<button id="lvSauvProfil" style="flex:1;' + BTN + '">Enregistrer</button>' +
+        '<button id="lvFermer" style="flex:1;' + BTN2 + '">Fermer</button></div>' +
+        '<div style="margin-top:16px;padding-top:12px;border-top:1px solid #24303f">' +
+        '<div style="font-size:12px;color:#9aa4b2;margin-bottom:6px">Mot de passe</div>' +
+        champ("lvMdpActuel", "Mot de passe actuel", "password") + champ("lvMdpNeuf", "Nouveau mot de passe", "password") +
+        '<button id="lvSauvMdp" style="' + BTN2 + ';margin-top:8px">Changer le mot de passe</button></div>' +
+        '<button id="lvSortir2" style="' + BTN2 + ';margin-top:10px">Se déconnecter</button>' +
+        '<button id="lvSuppr" style="' + BTN2 + ';color:#ff8b8b;border-color:#5a2a2a;margin-top:8px">Supprimer mon compte</button>';
+    } else if (vue === "connexion") {
+      h += '<div style="font-size:20px;margin:6px 0 12px">Se connecter</div>' +
+        champ("lvIdent", "Téléphone ou e-mail", "text", "+242 …") +
+        champ("lvMdpC", "Mot de passe", "password") +
+        '<button id="lvConnecter" style="' + BTN + ';margin-top:14px">Entrer</button>' +
+        '<button id="lvVersInscription" style="' + BTN2 + ';margin-top:8px">Créer un compte</button>' +
+        '<div style="margin-top:10px;font-size:11px;color:#6b7684">Compte administrateur : +242 05 33 43 719 — au premier accès, le mot de passe que tu saisis devient le tien.</div>';
+    } else {
+      h += '<div style="font-size:20px;margin:6px 0 12px">Créer un compte</div>' +
+        champ("lvNom", "Nom affiché", "text", "ex. Mavoungou") +
+        champ("lvAge", "Âge (18 ans minimum)", "number") +
+        champ("lvVille", "Ville", "text", "Brazzaville") +
+        '<label style="display:block;margin:9px 0 3px;font-size:12px;color:#9aa4b2">Je suis</label>' +
+        '<select id="lvSexe" style="' + IN + '"><option value="H">Un homme</option><option value="F">Une femme</option><option value="A">Autre</option></select>' +
+        champ("lvTel", "Téléphone ou e-mail", "text", "+242 …") +
+        champ("lvMdp", "Mot de passe (6 caractères minimum)", "password") +
+        champ("lvMdp2", "Confirmer le mot de passe", "password") +
+        '<button id="lvCreer" style="' + BTN + ';margin-top:14px">Créer mon compte</button>' +
+        '<button id="lvVersConnexion" style="' + BTN2 + ';margin-top:8px">J\'ai déjà un compte</button>';
+    }
+    h += '<div id="lvMsg" style="margin-top:10px;font-size:13px;min-height:18px"></div>' +
+      '<div style="margin-top:10px;font-size:11px;color:#6b7684">Tes données restent sur cet appareil. Aucune information n\'est envoyée à un serveur.</div></div>';
+    racine.innerHTML = h;
+    document.body.appendChild(racine);
+    brancher(vue, s);
+  }
+
+  function msg(t, bon) { var e = document.getElementById("lvMsg"); if (e) { e.textContent = t; e.style.color = bon ? "#7ee787" : "#ff8b8b"; } }
+  function fermer() { if (racine) { racine.remove(); racine = null; } }
+
+  function brancher(vue, s) {
+    var g = function (i) { return document.getElementById(i); };
+    if (g("lvEntrer")) g("lvEntrer").onclick = fermer;
+    if (g("lvProfil")) g("lvProfil").onclick = function () { ouvrir("compte"); };
+    if (g("lvFermer")) g("lvFermer").onclick = fermer;
+    if (g("lvSortir2")) g("lvSortir2").onclick = function () { localStorage.removeItem(KS); badge(); ouvrir("connexion"); };
+    if (g("lvSortir")) g("lvSortir").onclick = function () { localStorage.removeItem(KS); badge(); ouvrir("connexion"); };
+    if (g("lvVersConnexion")) g("lvVersConnexion").onclick = function () { ouvrir("connexion"); };
+    if (g("lvVersInscription")) g("lvVersInscription").onclick = function () { ouvrir("inscription"); };
+
+    if (g("lvCreer")) g("lvCreer").onclick = function () {
+      var nom = g("lvNom").value.trim(), age = parseInt(g("lvAge").value, 10), ville = g("lvVille").value.trim();
+      var sexe = g("lvSexe").value, tel = g("lvTel").value.trim();
+      var m1 = g("lvMdp").value, m2 = g("lvMdp2").value;
+      if (nom.length < 2) return msg("Indique ton nom.");
+      if (!age || age < 18) return msg("LUMVANA est réservée aux 18 ans et plus.");
+      if (ville.length < 2) return msg("Indique ta ville.");
+      if (tel.length < 6) return msg("Indique un téléphone ou un e-mail valable.");
+      if (m1.length < 6) return msg("Mot de passe : 6 caractères minimum.");
+      if (m1 !== m2) return msg("Les deux mots de passe ne correspondent pas.");
+      var tous = comptes();
+      var dbl = tous.filter(function (c) { return (c.tel || "").toLowerCase() === tel.toLowerCase() || (c.email || "").toLowerCase() === tel.toLowerCase(); })[0];
+      if (dbl) return msg("Ce contact a déjà un compte. Connecte-toi.");
+      var s2 = sel();
+      hacher(m1, s2).then(function (emp) {
+        var nouveau = { id: "u" + Date.now().toString(36), nom: nom, age: age, ville: ville, sexe: sexe, tel: tel,
+          email: tel.indexOf("@") > 0 ? tel : "", role: "membre", sel: s2, empreinte: emp, cree: new Date().toISOString() };
+        tous.push(nouveau); sauver(tous);
+        ecrire(KS, { id: nouveau.id, quand: new Date().toISOString() });
+        badge(); msg("Compte créé. Bienvenue " + nom + " !", true);
+        setTimeout(fermer, 900);
+      });
+    };
+
+    if (g("lvSauvProfil")) g("lvSauvProfil").onclick = function () {
+      var tous = comptes(), c = tous.filter(function (x) { return x.id === s.id; })[0];
+      if (!c) return msg("Compte introuvable.");
+      c.nom = g("lvNom").value.trim() || c.nom;
+      c.ville = g("lvVille").value.trim() || c.ville;
+      c.tel = g("lvTel").value.trim() || c.tel;
+      c.email = g("lvEmail").value.trim();
+      sauver(tous); badge(); msg("Profil enregistré.", true);
+    };
+
+    if (g("lvSauvMdp")) g("lvSauvMdp").onclick = function () {
+      var tous = comptes(), c = tous.filter(function (x) { return x.id === s.id; })[0];
+      var actuel = g("lvMdpActuel").value, neuf = g("lvMdpNeuf").value;
+      if (!c) return msg("Compte introuvable.");
+      if (neuf.length < 6) return msg("Nouveau mot de passe : 6 caractères minimum.");
+      var verif = c.empreinte ? hacher(actuel, c.sel).then(function (x) { return x === c.empreinte; }) : Promise.resolve(true);
+      verif.then(function (ok) {
+        if (!ok) return msg("Mot de passe actuel incorrect.");
+        var ns = sel();
+        hacher(neuf, ns).then(function (emp) {
+          c.sel = ns; c.empreinte = emp; c.motdepasse = "defini";
+          sauver(tous); msg("Mot de passe changé.", true);
+        });
+      });
+    };
+
+    if (g("lvSuppr")) g("lvSuppr").onclick = function () {
+      if (!confirm("Supprimer définitivement ce compte de cet appareil ?")) return;
+      sauver(comptes().filter(function (x) { return x.id !== s.id; }));
+      localStorage.removeItem(KS); badge(); fermer(); ouvrir("connexion");
+    };
+
+    if (g("lvConnecter")) g("lvConnecter").onclick = function () {
+      var qui = g("lvIdent").value.trim(), mdp = g("lvMdpC").value;
+      var c = comptes().filter(function (x) { return (x.tel || "").toLowerCase() === qui.toLowerCase() || (x.email || "").toLowerCase() === qui.toLowerCase(); })[0];
+      if (!c) return msg("Aucun compte avec ce contact.");
+      if (!c.empreinte) {
+        if (mdp.length < 6) return msg("Choisis un mot de passe de 6 caractères minimum.");
+        var s3 = sel();
+        return hacher(mdp, s3).then(function (emp) {
+          var tous = comptes(), cc = tous.filter(function (x) { return x.id === c.id; })[0];
+          cc.sel = s3; cc.empreinte = emp; cc.motdepasse = "defini"; sauver(tous);
+          ecrire(KS, { id: c.id, quand: new Date().toISOString() });
+          badge(); msg("Mot de passe administrateur défini.", true);
+          setTimeout(fermer, 900);
+        });
+      }
+      hacher(mdp, c.sel).then(function (x) {
+        if (x !== c.empreinte) return msg("Mot de passe incorrect.");
+        ecrire(KS, { id: c.id, quand: new Date().toISOString() });
+        badge(); msg("Connecté. Bienvenue " + c.nom + ".", true);
+        setTimeout(fermer, 700);
+      });
+    };
+  }
+
+  function badge() {
+    var s = session(), c = s ? parId(s.id) : null;
+    var b = document.getElementById("lvBadge");
+    if (!b) {
+      b = document.createElement("button");
+      b.id = "lvBadge";
+      b.style.cssText = "position:fixed;left:12px;bottom:12px;z-index:9990;padding:9px 13px;border-radius:999px;border:1px solid #24303f;background:#0f141c;color:#eef1f6;font:12px system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.4)";
+      b.onclick = function () { ouvrir(session() ? "compte" : "connexion"); };
+      document.body.appendChild(b);
+    }
+    b.textContent = c ? "👤 " + c.nom.split(" ")[0] : "Se connecter";
+  }
+
+  function demarrer() {
+    comptes();
+    badge();
+    if (!session()) ouvrir("connexion");
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", demarrer);
+  else demarrer();
+})();
+
+</script>
 </body>
 </html>

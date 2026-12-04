@@ -109,4 +109,6 @@ ALPHATECH ne devient pas « la plus puissante des IA » en lisant des catalogues
     })
     .catch(function(e){ document.getElementById("etat").textContent = "registre illisible : "+e.message; });
 })();
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>

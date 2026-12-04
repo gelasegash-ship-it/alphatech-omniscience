@@ -103,4 +103,6 @@ function telecharger(){
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob); a.download = NOM_FICHIER; a.click();
 }
-</script></body></html>
+</script><link rel="manifest" href="manifest.webmanifest">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
+</body></html>
