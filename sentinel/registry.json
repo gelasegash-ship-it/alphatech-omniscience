@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T16:57:53Z",
+ "maj": "2026-12-04T23:53:19Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -621,6 +621,17 @@
    "ts": "2026-12-04T16:57:53Z",
    "examines": 60,
    "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-04T23:53:19Z",
+   "examines": 60,
+   "retenus": 17,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2772,6 +2783,24 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "0b1915e7187a708c",
+   "titre": "awais-P/AssistDesk-AI",
+   "url": "https://github.com/awais-P/AssistDesk-AI",
+   "source": "GitHub",
+   "resume": "AssistDesk is an omnichannel automated support platform that deploys autonomous AI agents across text and voice channels to instantly resolve complex customer service inquiries.  It enhances operational efficiency through real-time backend ",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-04T23:53:19Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4359,23 +4388,6 @@
    "url": "https://github.com/allenheltondev/software-factory-cli",
    "source": "GitHub",
    "resume": "CLI that lets you setup and run an autonomous software factory pointed at your repos using your agents",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4b5c02baf9bd3eb0",
-   "titre": "meanusarcanus/apify_m2m_gateway",
-   "url": "https://github.com/meanusarcanus/apify_m2m_gateway",
-   "source": "GitHub",
-   "resume": "Autonomous M2M data intelligence & web scraping suite for AI agents with x402 Base USDC micropayments and ElizaOS plugin",
    "score": 3,
    "mots": [
     "agent",
