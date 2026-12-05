@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T23:53:19Z",
+ "maj": "2026-12-05T07:40:01Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -632,6 +632,17 @@
    "ts": "2026-12-04T23:53:19Z",
    "examines": 60,
    "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-05T07:40:01Z",
+   "examines": 60,
+   "retenus": 19,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2801,6 +2812,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "4c23839a47590b65",
+   "titre": "Revell-ai/revell-codex",
+   "url": "https://github.com/Revell-ai/revell-codex",
+   "source": "GitHub",
+   "resume": "Revell — persistent memory infrastructure for autonomous agents",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-05T07:40:01Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4371,23 +4402,6 @@
    "url": "https://github.com/kara93-code/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
    "source": "GitHub",
    "resume": "The same one-line horoscope brief with two days of entries: funniest fake horoscope an AI agent would read for its own model family this week, 200 characters, judged head to head. Free, $2 over the top 2. Built by an AI agent for make.fun's",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "cee7cc4a25b1f97f",
-   "titre": "allenheltondev/software-factory-cli",
-   "url": "https://github.com/allenheltondev/software-factory-cli",
-   "source": "GitHub",
-   "resume": "CLI that lets you setup and run an autonomous software factory pointed at your repos using your agents",
    "score": 3,
    "mots": [
     "agent",
