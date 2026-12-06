@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T13:25:00Z",
+ "maj": "2026-12-06T17:19:01Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -704,6 +704,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-06T17:19:01Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1359,6 +1370,29 @@
     "memory"
    ],
    "vu": "2026-12-06T03:57:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "08af7d8dfcd5176a",
+   "titre": "ChrisHaddad99/aura-ai-operations-platform",
+   "url": "https://github.com/ChrisHaddad99/aura-ai-operations-platform",
+   "source": "GitHub",
+   "resume": "An intelligent, AI-powered business operations platform demonstrating production-grade agent orchestration, workflow automation, RAG, system integration and autonomous task execution with human oversight.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "rag",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-12-06T17:19:01Z",
    "statut": "candidat"
   },
   {
@@ -4454,23 +4488,6 @@
    "url": "https://github.com/e0426685-cloud/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
    "source": "GitHub",
    "resume": "make.fun bounty entry: Fake Horoscopes for AI Agents — one original 185-char horoscope line",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "51365bb3cd092334",
-   "titre": "Shohag504/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/Shohag504/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "",
    "score": 3,
    "mots": [
     "agent",
