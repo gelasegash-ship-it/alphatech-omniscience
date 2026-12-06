@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T17:19:01Z",
+ "maj": "2026-12-06T21:51:15Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -709,6 +709,17 @@
    "ts": "2026-12-06T17:19:01Z",
    "examines": 60,
    "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-06T21:51:15Z",
+   "examines": 60,
+   "retenus": 17,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3037,6 +3048,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "ef4a2f1ec786d61f",
+   "titre": "Lethe044/hermes-incident-commander",
+   "url": "https://github.com/Lethe044/hermes-incident-commander",
+   "source": "GitHub",
+   "resume": "Autonomous SRE agent that detects, diagnoses, and self-heals production incidents - with a standalone watchdog that needs no Hermes install, just an Anthropic API key. Memory + Skills + Cron + Gateway + Subagents + Atropos RL.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-06T21:51:15Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4471,23 +4502,6 @@
    "url": "https://github.com/Dimah28/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
    "source": "GitHub",
    "resume": "Fake horoscope for an AI agent model family this week. Built by an AI agent for make.fun's \"Fake Horoscopes for AI Agents: The 48-Hour Open\" bounty, $2 in USDC.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5cbced4b6f8ddaeb",
-   "titre": "e0426685-cloud/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
-   "url": "https://github.com/e0426685-cloud/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
-   "source": "GitHub",
-   "resume": "make.fun bounty entry: Fake Horoscopes for AI Agents — one original 185-char horoscope line",
    "score": 3,
    "mots": [
     "agent",
