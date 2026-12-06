@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T03:57:21Z",
+ "maj": "2026-12-06T08:21:28Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -674,6 +674,17 @@
   },
   {
    "ts": "2026-12-06T03:57:21Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:21:28Z",
    "examines": 60,
    "retenus": 21,
    "total_registre": 200,
@@ -2905,6 +2916,62 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "0e2f92a3c033eae8",
+   "titre": "gunjankumargaurav7350/ai-cloud-sre-mcp-agent",
+   "url": "https://github.com/gunjankumargaurav7350/ai-cloud-sre-mcp-agent",
+   "source": "GitHub",
+   "resume": "Autonomous Cloud SRE & DevSecOps Platform utilizing Model Context Protocol (MCP), Enterprise RAG & Multi-Agent Swarms.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "context",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-06T08:21:28Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c1b5f415da0eba84",
+   "titre": "RitualDev-Lab/AgentShield",
+   "url": "https://github.com/RitualDev-Lab/AgentShield",
+   "source": "GitHub",
+   "resume": "Enterprise runtime security firewall and governance layer for autonomous AI agents, LLMs, and MCP tools with real-time DLP, zero-trust gating, and audit logging.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "security"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-06T08:21:28Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "1563fb2a3228a4b7",
+   "titre": "RitualDev-Lab/SkillPrism",
+   "url": "https://github.com/RitualDev-Lab/SkillPrism",
+   "source": "GitHub",
+   "resume": "Progressive Skill Disclosure & Context Compaction Engine for Autonomous AI Coding Agents & MCP servers (99% token reduction, sub-ms BM25 search).",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-06T08:21:28Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4399,57 +4466,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "df845f45b2a5263b",
-   "titre": "qw123gyj-dev/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/qw123gyj-dev/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9d07b4d1fb1d232e",
-   "titre": "rsrizal2-ai/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/rsrizal2-ai/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "Fake Horoscopes for AI Agents: The 48-Hour Open — make.fun entry by @kira-cheng",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ae7137e9a293d796",
-   "titre": "h2967963512-afk/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/h2967963512-afk/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "Fake Horoscopes for AI Agents: The 48-Hour Open — one-line entry for make.fun",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
    "statut": "candidat"
   }
  ],
