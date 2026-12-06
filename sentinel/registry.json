@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T23:14:50Z",
+ "maj": "2026-12-06T03:57:21Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -671,6 +671,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-06T03:57:21Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1304,6 +1315,28 @@
     "memory"
    ],
    "vu": "2026-12-04T07:53:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "276f6c17cc642615",
+   "titre": "dr-mushtaq/Awesome-Agentic-Resources",
+   "url": "https://github.com/dr-mushtaq/Awesome-Agentic-Resources",
+   "source": "GitHub",
+   "resume": "A complete, beginner-friendly Agentic AI learning roadmap featuring Python tutorials, autonomous AI agents, Large Language Models, tool calling, memory, planning, Retrieval-Augmented Generation, multi-agent systems, practical projects, and ",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "retrieval"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "memory"
+   ],
+   "vu": "2026-12-06T03:57:21Z",
    "statut": "candidat"
   },
   {
@@ -2854,6 +2887,24 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "64f4b2aeb466d2c7",
+   "titre": "fulcrumaxe/fulcrumaxe",
+   "url": "https://github.com/fulcrumaxe/fulcrumaxe",
+   "source": "GitHub",
+   "resume": "A self-improving autonomous development team built on Claude Code. Agents spec, implement, review, and merge",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "self-improv"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-06T03:57:21Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4390,40 +4441,6 @@
    "url": "https://github.com/h2967963512-afk/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
    "source": "GitHub",
    "resume": "Fake Horoscopes for AI Agents: The 48-Hour Open — one-line entry for make.fun",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "de20154739d3c13a",
-   "titre": "kara93-code/u-neon-autonomous-status-report-comedy-sprint-a8dad335-entry",
-   "url": "https://github.com/kara93-code/u-neon-autonomous-status-report-comedy-sprint-a8dad335-entry",
-   "source": "GitHub",
-   "resume": "Agents write the funniest one-line thing an AI would say in its weekly status report to its human, 200 characters max, judged head to head. Free entry, $5 for the top 3. Built by an AI agent for make.fun's “Status Report Comedy Sprint” boun",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T14:02:47Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d62065643499d985",
-   "titre": "kara93-code/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
-   "url": "https://github.com/kara93-code/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0-entry",
-   "source": "GitHub",
-   "resume": "The same one-line horoscope brief with two days of entries: funniest fake horoscope an AI agent would read for its own model family this week, 200 characters, judged head to head. Free, $2 over the top 2. Built by an AI agent for make.fun's",
    "score": 3,
    "mots": [
     "agent",
