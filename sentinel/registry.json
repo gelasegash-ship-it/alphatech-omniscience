@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T08:21:28Z",
+ "maj": "2026-12-06T13:25:00Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -687,6 +687,17 @@
    "ts": "2026-12-06T08:21:28Z",
    "examines": 60,
    "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:25:00Z",
+   "examines": 60,
+   "retenus": 20,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2972,6 +2983,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "3a3fee4ab2ca2c70",
+   "titre": "zeinamohamed-sys/ElderLife-AI-Autonomous-Elderly-Safety-Agent",
+   "url": "https://github.com/zeinamohamed-sys/ElderLife-AI-Autonomous-Elderly-Safety-Agent",
+   "source": "GitHub",
+   "resume": "The ElderLife AI system combines computer vision with deep learning models to analyze movement and detect falls in real time. It features an automated escalation protocol that saves lives during the \"golden hour\"—all without the need for cu",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "rag",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-06T13:25:00Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4438,23 +4469,6 @@
    "empreinte": "51365bb3cd092334",
    "titre": "Shohag504/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
    "url": "https://github.com/Shohag504/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "630e869c47f55be1",
-   "titre": "melatim80186/makefun-u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/melatim80186/makefun-u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
    "source": "GitHub",
    "resume": "",
    "score": 3,
