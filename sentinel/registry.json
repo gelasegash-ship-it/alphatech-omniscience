@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T16:03:57Z",
+ "maj": "2026-12-08T16:40:11Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -762,6 +762,17 @@
   },
   {
    "ts": "2026-12-08T16:03:57Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-08T16:40:11Z",
    "examines": 60,
    "retenus": 18,
    "total_registre": 200,
@@ -3294,6 +3305,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "211d0357affb3cbc",
+   "titre": "NipunaBhanuka18/EchoVerse",
+   "url": "https://github.com/NipunaBhanuka18/EchoVerse",
+   "source": "GitHub",
+   "resume": "Interactive 2D Autonomous Civilization Sandbox — Deterministic economy & A* pathfinding engine paired with event-driven Gemini Flash cognitive agents, gossip propagation, and God Mode interventions.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-08T16:40:11Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4561,25 +4592,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-24T00:49:19Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "db8778653ffa3c16",
-   "titre": "Let Vision-Language Models Generate Images through Their Representations",
-   "url": "http://arxiv.org/abs/2611.31237v1",
-   "source": "arXiv",
-   "resume": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained vision-language models offers a way to bu",
-   "score": 3,
-   "mots": [
-    "rag",
-    "multimodal",
-    "vision"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "rag"
-   ],
-   "vu": "2026-11-24T10:54:15Z",
    "statut": "candidat"
   }
  ],
