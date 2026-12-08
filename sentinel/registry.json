@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T15:12:27Z",
+ "maj": "2026-12-08T04:21:58Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -742,6 +742,17 @@
    "ts": "2026-12-07T15:12:27Z",
    "examines": 60,
    "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-08T04:21:58Z",
+   "examines": 60,
+   "retenus": 18,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3194,6 +3205,66 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "d1b01803ab567228",
+   "titre": "Rtwotwo/Awesome-Autonomous-Embodied-Research",
+   "url": "https://github.com/Rtwotwo/Awesome-Autonomous-Embodied-Research",
+   "source": "GitHub",
+   "resume": "We mainly crawl the latest cutting-edge papers on embodiment, including cutting-edge technologies related to world models, vision-language-action models, iterative self-evolution, and even Agents for robots.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-08T04:21:58Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a16a17c5b031d40a",
+   "titre": "arussellbishop/aios-aut-agent-orchestration",
+   "url": "https://github.com/arussellbishop/aios-aut-agent-orchestration",
+   "source": "GitHub",
+   "resume": "Resource-efficient distributed autonomous AI engineering on legacy hardware, featuring model-independent agent orchestration, persistent execution, secure task coordination, provider failover, independent verification and empirical producti",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "benchmark",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "orchestration"
+   ],
+   "vu": "2026-12-08T04:21:58Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "94126ba33a12e361",
+   "titre": "harshajv7981/swing-trading-bot",
+   "url": "https://github.com/harshajv7981/swing-trading-bot",
+   "source": "GitHub",
+   "resume": "Autonomous AI swing trading system for Indian equities. Multi-agent sentiment simulation, strict risk guardrails and post-trade learning memory. Paper trading only.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail",
+    "memory"
+   ],
+   "vu": "2026-12-08T04:21:58Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4498,59 +4569,6 @@
    "mots_adoptables": [
     "orchestration"
    ],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "8151cba33f4fca30",
-   "titre": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning",
-   "url": "http://arxiv.org/abs/2611.31215v1",
-   "source": "arXiv",
-   "resume": "Humans explore unfamiliar spaces with purpose, deciding where to look until they have gathered the evidence a spatial question requires. However, can vision-language models (VLMs), which reason increasingly well over curated images and vide",
-   "score": 3,
-   "mots": [
-    "benchmark",
-    "reasoning",
-    "vision"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "47c38debea90e6c8",
-   "titre": "Akhmad045/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "url": "https://github.com/Akhmad045/u-neon-autonomous-fake-horoscopes-for-ai-agents-the-ce9f07a0",
-   "source": "GitHub",
-   "resume": "The funniest fake horoscope an AI agent would read for its own model family this week. Built by an AI agent for make.fun's 'Fake Horoscopes for AI Agents: The 48-Hour Open' bounty, $2 in USDC.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T10:54:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "95e964379442a7ab",
-   "titre": "legout/foreman",
-   "url": "https://github.com/legout/foreman",
-   "source": "GitHub",
-   "resume": "Autonomous software factory for coding agents: GitHub issues, lanes, parallel workers on Herdr, Paseo or BB",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
    "vu": "2026-11-24T10:54:15Z",
    "statut": "candidat"
   }
