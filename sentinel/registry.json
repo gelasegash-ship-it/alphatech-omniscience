@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T02:34:45Z",
+ "maj": "2026-12-09T14:09:41Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -795,6 +795,17 @@
   },
   {
    "ts": "2026-12-09T02:34:45Z",
+   "examines": 60,
+   "retenus": 23,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-09T14:09:41Z",
    "examines": 60,
    "retenus": 23,
    "total_registre": 200,
@@ -3509,6 +3520,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "89cde3437fce1a39",
+   "titre": "LegendaryLionMan/legendarylionman-webapp-boilerplate",
+   "url": "https://github.com/LegendaryLionMan/legendarylionman-webapp-boilerplate",
+   "source": "GitHub",
+   "resume": "Reusable GitHub Template for Mobile, Tablet & Desktop 3-Pane zero-build web apps, optional MiniMax mmx 1.0.31+ multimodality, autonomous offline HTML & multi-agent tidy workflows.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "workflow",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-09T14:09:41Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4612,23 +4643,6 @@
    "url": "https://github.com/Aarush2907/ProofLens",
    "source": "GitHub",
    "resume": "Autonomous research desk. A question is searched, checked, and written up by five agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "3d56d3fef30c5510",
-   "titre": "steoward/unfuckin-slop",
-   "url": "https://github.com/steoward/unfuckin-slop",
-   "source": "GitHub",
-   "resume": "Autonomous UI & Kinetic Design System for Coding Agents: Production-grade component library, model-grounded inspiration, and anti-slop quality floor.",
    "score": 3,
    "mots": [
     "agent",
