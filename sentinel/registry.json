@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T16:40:11Z",
+ "maj": "2026-12-09T01:58:06Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -775,6 +775,17 @@
    "ts": "2026-12-08T16:40:11Z",
    "examines": 60,
    "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-09T01:58:06Z",
+   "examines": 60,
+   "retenus": 17,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3325,6 +3336,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "5a6287e390eec3a0",
+   "titre": "kazah-png/RedSquad",
+   "url": "https://github.com/kazah-png/RedSquad",
+   "source": "GitHub",
+   "resume": "redsquad — agentic red-team orchestration framework: autonomous agents, escalating capability levels, RoE gate, live SSE dashboard and reports (Go)",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration"
+   ],
+   "vu": "2026-12-09T01:58:06Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e89835f0a516753a",
+   "titre": "AgeOfAlgorithms/Mahoraga-Webapp-Defender",
+   "url": "https://github.com/AgeOfAlgorithms/Mahoraga-Webapp-Defender",
+   "source": "GitHub",
+   "resume": "AI-powered reactive website defense system that detects attacks, analyzes them, and autonomously patches source code in real-time using LLM agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-09T01:58:06Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4549,40 +4600,6 @@
    "url": "https://github.com/avoidwork/madz",
    "source": "GitHub",
    "resume": "A security-first, self-contained autonomous coding agent — with a cinematic soul.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T00:49:19Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "bb6d6b7088e76a38",
-   "titre": "travisboettcher/pip-world",
-   "url": "https://github.com/travisboettcher/pip-world",
-   "source": "GitHub",
-   "resume": "A small world with an autonomous creature in it: an experiment in long-running LLM agents",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T00:49:19Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "bfcae8c750149e73",
-   "titre": "nrysho/trace-social-engineering-agent",
-   "url": "https://github.com/nrysho/trace-social-engineering-agent",
-   "source": "GitHub",
-   "resume": "Autonomous AI agent that researches a person and runs multi-channel social-engineering conversations inside revel8's security-awareness simulation. 🥈 2nd place, START Hack Munich 2026",
    "score": 3,
    "mots": [
     "agent",
