@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T01:58:06Z",
+ "maj": "2026-12-09T02:34:45Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -786,6 +786,17 @@
    "ts": "2026-12-09T01:58:06Z",
    "examines": 60,
    "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-09T02:34:45Z",
+   "examines": 60,
+   "retenus": 23,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3376,6 +3387,128 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "17cce5eb5155dfe5",
+   "titre": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+   "url": "http://arxiv.org/abs/2612.12334v1",
+   "source": "arXiv",
+   "resume": "Wireless-edge vision-language model (VLM) inference enables resource-constrained user devices to access computation-intensive multimodal reasoning at edge servers, but transmitting dense visual tokens from multiple devices over a shared upl",
+   "score": 4,
+   "mots": [
+    "reasoning",
+    "inference",
+    "multimodal",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "inference"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a8ea16ab3ceb049f",
+   "titre": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+   "url": "http://arxiv.org/abs/2612.12320v1",
+   "source": "arXiv",
+   "resume": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have ",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "benchmark",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "149405cc58c30e3b",
+   "titre": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
+   "url": "http://arxiv.org/abs/2612.12317v1",
+   "source": "arXiv",
+   "resume": "Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qu",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "benchmark",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "rag"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "fe88a352ad60c519",
+   "titre": "caishi490-pixel/hello-3dneko",
+   "url": "https://github.com/caishi490-pixel/hello-3dneko",
+   "source": "GitHub",
+   "resume": "AI Agent-driven stylized 3D character orchestration & closed-loop autonomous retopology workflow (Open-Source Core up to Agent Retopology).",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "275dcd00663fce29",
+   "titre": "miku-wwl/voyage-mind",
+   "url": "https://github.com/miku-wwl/voyage-mind",
+   "source": "GitHub",
+   "resume": "An autonomous AI agent for intelligent travel planning, multi-constraint reasoning, dynamic replanning, personalized memory, and agent learning.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "reasoning"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "11550a33944b3854",
+   "titre": "rcortez056-spec/rcortez056-spec",
+   "url": "https://github.com/rcortez056-spec/rcortez056-spec",
+   "source": "GitHub",
+   "resume": "Production-grade AI agent systems, multi-agent pipelines, and autonomous workflow architecture. 59 agents built. Proof of work inside.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-09T02:34:45Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4505,110 +4638,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "b7ce27802f388f1b",
-   "titre": "allenpeng0705/EnvoyMesh",
-   "url": "https://github.com/allenpeng0705/EnvoyMesh",
-   "source": "GitHub",
-   "resume": "Decentralized P2P mesh for autonomous AI agents — self-sovereign identity, peer-to-peer chat, and on-device AI that negotiates tasks on your behalf. No central server.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "034e9b7667885537",
-   "titre": "Wenderson-Werneck/enterprise-ops-rag-agent",
-   "url": "https://github.com/Wenderson-Werneck/enterprise-ops-rag-agent",
-   "source": "GitHub",
-   "resume": "Autonomous Operational AI Agent with Deterministic Tool Execution, Hybrid Search & Factual Verification",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "rag"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "rag"
-   ],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "89a35151e3852f94",
-   "titre": "yenanjing/awesome-ai-for-science",
-   "url": "https://github.com/yenanjing/awesome-ai-for-science",
-   "source": "GitHub",
-   "resume": "A curated list of awesome projects using AI to automate scientific research — AI Scientist, autonomous research agents, paper writing, hypothesis generation, and more.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "cacfbc52f2d5156e",
-   "titre": "coe0718/diaktoros",
-   "url": "https://github.com/coe0718/diaktoros",
-   "source": "GitHub",
-   "resume": "Bounded autonomous maintenance for Hermes: triage issues, propose fixes, review PRs with a second-opinion shadow, gate on CI and policy, adjudicate disputes, recover stalled runs, never auto-merge. Isolated agents on separate GitHub identit",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0a2525c360a7f362",
-   "titre": "bill-kopp-ai-dev/percival-agentmail-mcp",
-   "url": "https://github.com/bill-kopp-ai-dev/percival-agentmail-mcp",
-   "source": "GitHub",
-   "resume": "A MCP server that provides AI agents with their **own autonomous email inbox** using the [AgentMail](https://agentmail.to) API.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T00:49:19Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0f0c567eb11f07a0",
-   "titre": "avoidwork/madz",
-   "url": "https://github.com/avoidwork/madz",
-   "source": "GitHub",
-   "resume": "A security-first, self-contained autonomous coding agent — with a cinematic soul.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-24T00:49:19Z",
    "statut": "candidat"
   }
  ],
