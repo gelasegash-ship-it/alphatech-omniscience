@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T16:34:27Z",
+ "maj": "2026-12-10T05:07:53Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -821,6 +821,17 @@
    "retenus": 9,
    "total_registre": 200,
    "sources": [
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-10T05:07:53Z",
+   "examines": 60,
+   "retenus": 27,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
     "Hacker News",
     "arXiv"
    ]
@@ -3550,6 +3561,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "db363b25bb38626f",
+   "titre": "maxaxionai-ctrl/axion-website",
+   "url": "https://github.com/maxaxionai-ctrl/axion-website",
+   "source": "GitHub",
+   "resume": "Official website for Axion — AI Automation & Autonomous Workflows (5/5 Business System, n8n Pipelines, Jev AI & WhatsApp/CRM Agents).",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-10T05:07:53Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a0fd0fe790c96617",
+   "titre": "hyper-swe/mgit",
+   "url": "https://github.com/hyper-swe/mgit",
+   "source": "GitHub",
+   "resume": "Sandboxed version control for autonomous coding agents: an agent's untrusted code runs in a per-task microVM, its work stays in an isolated, append-only store, and only the reviewed result lands in your git.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-10T05:07:53Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4625,42 +4676,6 @@
    "mots_adoptables": [
     "benchmark"
    ],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "75a823545981f549",
-   "titre": "pareshbhangale/ai-fix-my-wifi",
-   "url": "https://github.com/pareshbhangale/ai-fix-my-wifi",
-   "source": "GitHub",
-   "resume": "\"An autonomous, sequential AI agent prompt that benchmarks Wi-Fi, isolates RF congestion & bufferbloat, guides router fixes, and outputs Before/After metrics.\"",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-11-23T12:29:44Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d024268287e75f23",
-   "titre": "Aarush2907/ProofLens",
-   "url": "https://github.com/Aarush2907/ProofLens",
-   "source": "GitHub",
-   "resume": "Autonomous research desk. A question is searched, checked, and written up by five agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
    "vu": "2026-11-23T12:29:44Z",
    "statut": "candidat"
   }
