@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T05:07:53Z",
+ "maj": "2026-12-10T06:51:17Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -829,6 +829,17 @@
    "ts": "2026-12-10T05:07:53Z",
    "examines": 60,
    "retenus": 27,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-10T06:51:17Z",
+   "examines": 60,
+   "retenus": 23,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3601,6 +3612,63 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "30796e8ad1a5a153",
+   "titre": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+   "url": "http://arxiv.org/abs/2612.15470v1",
+   "source": "arXiv",
+   "resume": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines c",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "reasoning",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-10T06:51:17Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "1f9f2c3de1c99b60",
+   "titre": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+   "url": "http://arxiv.org/abs/2612.15388v1",
+   "source": "arXiv",
+   "resume": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from r",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "reasoning"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-10T06:51:17Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "836edd994e7580f0",
+   "titre": "BitwiseThought-net/the-architect",
+   "url": "https://github.com/BitwiseThought-net/the-architect",
+   "source": "GitHub",
+   "resume": "The Architect is a hardened, production-ready autonomous agent orchestration framework built on an enterprise-grade Abstract Factory Engine. By completely decoupling agent blueprints, custom tools, and RAG ingestion from the underlying plat",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "rag",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "orchestration"
+   ],
+   "vu": "2026-12-10T06:51:17Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4624,59 +4692,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-23T02:44:21Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "7ed48317f00379ce",
-   "titre": "dandisetiawanco/AgentOs",
-   "url": "https://github.com/dandisetiawanco/AgentOs",
-   "source": "GitHub",
-   "resume": "AgentOS is an open-source, local-first AI desktop assistant that securely plans, executes, and verifies real-world computer tasks using autonomous AI agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T02:44:21Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "95239f1b140d66d7",
-   "titre": "maybm-26/Turnstile",
-   "url": "https://github.com/maybm-26/Turnstile",
-   "source": "GitHub",
-   "resume": "Zero-dependency execution locks and fencing tokens for autonomous AI agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T02:44:21Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5d704effebe3b57e",
-   "titre": "TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code?",
-   "url": "http://arxiv.org/abs/2611.27895v1",
-   "source": "arXiv",
-   "resume": "Coding agents increasingly implement rules written by domain experts, and bugs in such code are silent: it runs and returns a plausible answer. We introduce TEA-Bench-BR, a benchmark built on the Brazilian pathway for early autism (TEA) scr",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-11-23T12:29:44Z",
    "statut": "candidat"
   }
  ],
