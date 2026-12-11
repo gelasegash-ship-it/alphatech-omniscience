@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T21:06:44Z",
+ "maj": "2026-12-11T00:05:25Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -857,6 +857,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-11T00:05:25Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -928,6 +939,53 @@
     "workflow"
    ],
    "vu": "2026-11-29T16:35:43Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "cf0166ad6528b2bb",
+   "titre": "JJDSNT/aros-sapience",
+   "url": "https://github.com/JJDSNT/aros-sapience",
+   "source": "GitHub",
+   "resume": "Native AI and intelligent automation suite for AROS, unifying model inference, autonomous agents, workflow orchestration, and protocol interoperability through a modular, Amiga-inspired architecture.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration",
+    "workflow",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration",
+    "inference"
+   ],
+   "vu": "2026-12-11T00:05:25Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a364f79fd4499780",
+   "titre": "rakesh007-DS/agentguard-ai",
+   "url": "https://github.com/rakesh007-DS/agentguard-ai",
+   "source": "GitHub",
+   "resume": "Intelligent control plane for autonomous AI agents with LLM routing, MCP, evaluations, security and observability",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "evaluation",
+    "security",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "observability"
+   ],
+   "vu": "2026-12-11T00:05:25Z",
    "statut": "candidat"
   },
   {
@@ -3680,6 +3738,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "3bea9002c5c6c5e9",
+   "titre": "itsoumya-d/hostshift",
+   "url": "https://github.com/itsoumya-d/hostshift",
+   "source": "GitHub",
+   "resume": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "evaluation"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation"
+   ],
+   "vu": "2026-12-11T00:05:25Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "8d04b04eababdd15",
+   "titre": "vikrambtech2025-png/vikrambtech2025-png",
+   "url": "https://github.com/vikrambtech2025-png/vikrambtech2025-png",
+   "source": "GitHub",
+   "resume": "AI/ML Engineer building production RAG systems, LLM applications, and autonomous agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-11T00:05:25Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4633,76 +4731,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-22T21:47:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4a0d272253760fb5",
-   "titre": "manikanakathala-droid/pipeleap-seo-agents",
-   "url": "https://github.com/manikanakathala-droid/pipeleap-seo-agents",
-   "source": "GitHub",
-   "resume": "Pipeleap SEO agent library — modular engines, connectors, and utilities for autonomous SEO",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T21:47:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5bfc5a516cf3a73f",
-   "titre": "IkrashNoman/Autonomous-Delivery-Agent",
-   "url": "https://github.com/IkrashNoman/Autonomous-Delivery-Agent",
-   "source": "GitHub",
-   "resume": "Autonomous grid-city delivery agent implemented from-scratch A*/UCS/IDS/Greedy search, Minimax + Alpha-Beta adversarial evasion, stochastic slip simulation, and an LLM dispatcher with a validation guardrail layer. Academic project for CS-37",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "guardrail"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "guardrail"
-   ],
-   "vu": "2026-11-22T21:47:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "872740f46e4355b4",
-   "titre": "Learning Adaptive Defense Strategies: Fine-Tuned LLMs for Network Security Games under Network Mobility",
-   "url": "http://arxiv.org/abs/2611.27180v1",
-   "source": "arXiv",
-   "resume": "Large language models(LLM) show promise for strategic reasoning, yet their ability to compute game-theoretic equilibria under dynamic conditions remains largely unexplored. This work investigates whether fine-tuned LLMs can serve as solver-",
-   "score": 3,
-   "mots": [
-    "reasoning",
-    "fine-tun",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T02:44:21Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "38dfb29660021afb",
-   "titre": "jayzamindar/enterprise-ai-agent-blueprint",
-   "url": "https://github.com/jayzamindar/enterprise-ai-agent-blueprint",
-   "source": "GitHub",
-   "resume": "Production-grade governance handbook (GEMINI.md) and 12-phase engineering blueprint (Enterprise_Blueprint.md) for building secure, zero-hallucination, deterministic AI systems with autonomous coding agents.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-23T02:44:21Z",
    "statut": "candidat"
   }
  ],
