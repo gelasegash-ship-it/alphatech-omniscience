@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T10:58:14Z",
+ "maj": "2026-12-11T14:58:50Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -873,6 +873,17 @@
    "ts": "2026-12-11T10:58:14Z",
    "examines": 60,
    "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-11T14:58:50Z",
+   "examines": 60,
+   "retenus": 17,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3833,6 +3844,27 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "5aba8d4e5e20b262",
+   "titre": "Artithera/Agenthera",
+   "url": "https://github.com/Artithera/Agenthera",
+   "source": "GitHub",
+   "resume": "Agenthera is a high performance, local first LLM agent application written in Rust, designed for autonomous task execution, intelligent tool integration, efficient inference, and extensible AI workflows.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "workflow",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "inference"
+   ],
+   "vu": "2026-12-11T14:58:50Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4729,23 +4761,6 @@
     "agent",
     "autonomous",
     "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T16:15:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "f3a3035e06be891f",
-   "titre": "donjonson-hash/kristina-brain-core",
-   "url": "https://github.com/donjonson-hash/kristina-brain-core",
-   "source": "GitHub",
-   "resume": "Dual-timescale affective state, proactive silence policy, and PII-free shadow telemetry engine for autonomous AI agents (Python SDK + MCP)",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
