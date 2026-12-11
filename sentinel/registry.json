@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T00:05:25Z",
+ "maj": "2026-12-11T10:58:14Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -868,6 +868,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-11T10:58:14Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -893,6 +904,30 @@
     "orchestration"
    ],
    "vu": "2026-11-29T17:46:17Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "4ed6f401031787eb",
+   "titre": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+   "url": "http://arxiv.org/abs/2612.17347v1",
+   "source": "arXiv",
+   "resume": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks ty",
+   "score": 7,
+   "mots": [
+    "agent",
+    "benchmark",
+    "reasoning",
+    "retrieval",
+    "rag",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "retrieval",
+    "rag"
+   ],
+   "vu": "2026-12-11T10:58:14Z",
    "statut": "candidat"
   },
   {
@@ -3778,6 +3813,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "b525a2c9cf09e249",
+   "titre": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "url": "http://arxiv.org/abs/2612.17333v1",
+   "source": "arXiv",
+   "resume": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "self-improv",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-11T10:58:14Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4695,42 +4750,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-22T16:15:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9f5e158c0dc7b676",
-   "titre": "smmb7880/hermes-arewe-runner",
-   "url": "https://github.com/smmb7880/hermes-arewe-runner",
-   "source": "GitHub",
-   "resume": "AREWE autonomous marketing department — free-only Hermes Agent runtime and orchestration.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "orchestration"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "orchestration"
-   ],
-   "vu": "2026-11-22T16:15:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "801a306192e1b8cd",
-   "titre": "grapeeater/skyrim-ai-harness",
-   "url": "https://github.com/grapeeater/skyrim-ai-harness",
-   "source": "GitHub",
-   "resume": "Experimental Skyrim Special Edition AI harness featuring autonomous agents, DeepSeek integration, native SKSE bridging, and supervised gameplay testing.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T21:47:32Z",
    "statut": "candidat"
   }
  ],
