@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T07:41:51Z",
+ "maj": "2026-12-12T19:05:04Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -912,6 +912,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-12T19:05:04Z",
+   "examines": 60,
+   "retenus": 16,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1747,6 +1758,28 @@
     "memory"
    ],
    "vu": "2026-12-12T03:55:47Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "8d14942c08768a2d",
+   "titre": "AprileNunzio/Nuxiva",
+   "url": "https://github.com/AprileNunzio/Nuxiva",
+   "source": "GitHub",
+   "resume": "Self-hosted, local-first, Jarvis-inspired AI assistant for home & work on Linux. Offline voice, computer vision, Ollama local LLMs, autonomous multi-agent workflows, Home Assistant automation, MCP server, 3D studio & zero-trust sandbox — bu",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "workflow",
+    "sandbox",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "sandbox"
+   ],
+   "vu": "2026-12-12T19:05:04Z",
    "statut": "candidat"
   },
   {
@@ -3971,6 +4004,24 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "d9be18295e41bccd",
+   "titre": "Srujana2127/AI-Security-Gateway",
+   "url": "https://github.com/Srujana2127/AI-Security-Gateway",
+   "source": "GitHub",
+   "resume": "Security Gateway for Autonomous AI Agents using Prompt Control-Flow Integrity and Honeypot-Based Threat Deception",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "security"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-12T19:05:04Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4760,40 +4811,6 @@
    "url": "https://github.com/1337isnot1337/erdos-99",
    "source": "GitHub",
    "resume": "Collaborative research on Erdős Problem 99 using autonomous agents, reproducible mathematical evidence, and independent review.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T07:58:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "21f9d38bae1e514a",
-   "titre": "platonai/Browser4",
-   "url": "https://github.com/platonai/Browser4",
-   "source": "GitHub",
-   "resume": "Browser4 — an AI-native browser engine for autonomous agents, intelligent extraction, and large-scale web automation.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T07:58:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "404decc46ac8df5c",
-   "titre": "pom11/hscc",
-   "url": "https://github.com/pom11/hscc",
-   "source": "GitHub",
-   "resume": "Turn a DGX Spark GPU cluster into a self-running team of specialized AI agents — cluster control, role-specialized workers, and an autonomous review gate for Hermes",
    "score": 3,
    "mots": [
     "agent",
