@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T14:58:50Z",
+ "maj": "2026-12-12T03:55:47Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -890,6 +890,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-12T03:55:47Z",
+   "examines": 60,
+   "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1681,6 +1692,50 @@
     "planner"
    ],
    "vu": "2026-12-07T15:12:27Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "88e6df3dfb751232",
+   "titre": "lachtarnour/agentic-pentest",
+   "url": "https://github.com/lachtarnour/agentic-pentest",
+   "source": "GitHub",
+   "resume": "Autonomous multi-agent system for web security assessment with evidence-based verification, graph memory and budget-aware orchestration.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-12T03:55:47Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "9a44cbf248bc4d96",
+   "titre": "aacister/MLB_Draft_Oracle_AWS",
+   "url": "https://github.com/aacister/MLB_Draft_Oracle_AWS",
+   "source": "GitHub",
+   "resume": "Autonomous AI fantasy baseball draft simulator. Two GPT-4o-mini agent teams research real MLB stats, query RAG-powered draft memory (S3 vector store), and make strategic picks via Model Context Protocol (MCP) tools. Built on AWS Lambda, RDS",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "context",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "memory"
+   ],
+   "vu": "2026-12-12T03:55:47Z",
    "statut": "candidat"
   },
   {
@@ -4727,40 +4782,6 @@
     "agent",
     "agents",
     "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T16:15:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "a429c793542d46f9",
-   "titre": "ultrastable/ultrastable",
-   "url": "https://github.com/ultrastable/ultrastable",
-   "source": "GitHub",
-   "resume": "The system of record: roadmap, doctrine, foundation code, agents, brand and the self-hosting proof. Ultrastable is the foundation for any autonomous system.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T16:15:23Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9438ed0e4dd82124",
-   "titre": "Proyecto-Laboratorios-Publicos/ATOMUM",
-   "url": "https://github.com/Proyecto-Laboratorios-Publicos/ATOMUM",
-   "source": "GitHub",
-   "resume": "Autonomous, self-evolving cloud agent architecture and autonomous cybersecurity operations center featuring async port scanning, Groq AI-powered threat analysis, and multi-format interactive reporting.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "security"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
