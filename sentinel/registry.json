@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T03:55:47Z",
+ "maj": "2026-12-12T07:41:51Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -895,6 +895,17 @@
    "ts": "2026-12-12T03:55:47Z",
    "examines": 60,
    "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-12T07:41:51Z",
+   "examines": 60,
+   "retenus": 18,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3920,6 +3931,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "714ec1e9d03d9274",
+   "titre": "dhakarshailendra829/codefix-env",
+   "url": "https://github.com/dhakarshailendra829/codefix-env",
+   "source": "GitHub",
+   "resume": "Gymnasium RL environment for training LLM agents to autonomously debug and fix Python code with secure sandboxing and test-driven feedback.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-12T07:41:51Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "3928cd5e2b7df182",
+   "titre": "Yehuda0147s2/ZERO-Young-Master-Studio-M.A.",
+   "url": "https://github.com/Yehuda0147s2/ZERO-Young-Master-Studio-M.A.",
+   "source": "GitHub",
+   "resume": "Let's take ZERO to the next level: from a multi-agent creative studio into an **autonomous production ecosystem** that can create complete content projects, manage its own workflows, coordinate specialist agents, and continuously improve it",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-12T07:41:51Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4752,40 +4803,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-22T07:58:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "131835801aa5f427",
-   "titre": "Voxion-Labs/FluxKernel",
-   "url": "https://github.com/Voxion-Labs/FluxKernel",
-   "source": "GitHub",
-   "resume": "A self-contained intelligence platform engineered by fusing Foundational Large Language Model (LLM) reasoning with an Autonomous Agentic Decision & Execution Loop.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "reasoning"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T07:58:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "bb7ec82b8a6f4511",
-   "titre": "openinterest-ai/paper",
-   "url": "https://github.com/openinterest-ai/paper",
-   "source": "GitHub",
-   "resume": "Open Interest will be a daily brief on the crypto discourse, produced end to end by autonomous agents on the identity.md network.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T16:15:23Z",
    "statut": "candidat"
   }
  ],
