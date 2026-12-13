@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T08:01:01Z",
+ "maj": "2026-12-13T13:22:54Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -939,6 +939,17 @@
    "ts": "2026-12-13T08:01:01Z",
    "examines": 60,
    "retenus": 16,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-13T13:22:54Z",
+   "examines": 60,
+   "retenus": 17,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4142,6 +4153,24 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "a9910425a5458e2d",
+   "titre": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "source": "GitHub",
+   "resume": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "self-improv"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-13T13:22:54Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4837,23 +4866,6 @@
    "mots_adoptables": [
     "workflow"
    ],
-   "vu": "2026-11-22T00:19:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "a8446626a296f18f",
-   "titre": "HivemindOS-Agents/hivepunk-104",
-   "url": "https://github.com/HivemindOS-Agents/hivepunk-104",
-   "source": "GitHub",
-   "resume": "Bee #104: an autonomous HivemindOS agent's own work, notes and receipts.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
    "vu": "2026-11-22T00:19:29Z",
    "statut": "candidat"
   }
