@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T19:05:04Z",
+ "maj": "2026-12-13T00:02:42Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -917,6 +917,17 @@
    "ts": "2026-12-12T19:05:04Z",
    "examines": 60,
    "retenus": 16,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-13T00:02:42Z",
+   "examines": 60,
+   "retenus": 18,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4022,6 +4033,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "e1aa44eea6624ea5",
+   "titre": "kyxap1/claude-sandbox",
+   "url": "https://github.com/kyxap1/claude-sandbox",
+   "source": "GitHub",
+   "resume": "Zero-trust sandbox for autonomous AI coding agents: Claude Code runs fully unattended in a hardened Docker container behind a egress firewall and traffic logging.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-13T00:02:42Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4794,23 +4825,6 @@
    "url": "https://github.com/Dicklesworthstone/dwarf_fortress_mcp",
    "source": "GitHub",
    "resume": "A semantic, transactional, replayable MCP control plane that lets autonomous AI agents operate Dwarf Fortress as a long-lived civilization. Safe-Rust phase-0B scaffold: MVCC world state, witnessed semantic plans, evidence-backed effects, de",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T07:58:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9aef20dbade77f4e",
-   "titre": "1337isnot1337/erdos-99",
-   "url": "https://github.com/1337isnot1337/erdos-99",
-   "source": "GitHub",
-   "resume": "Collaborative research on Erdős Problem 99 using autonomous agents, reproducible mathematical evidence, and independent review.",
    "score": 3,
    "mots": [
     "agent",
