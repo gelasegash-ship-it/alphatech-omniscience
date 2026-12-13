@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T13:22:54Z",
+ "maj": "2026-12-13T23:57:20Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -950,6 +950,17 @@
    "ts": "2026-12-13T13:22:54Z",
    "examines": 60,
    "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-13T23:57:20Z",
+   "examines": 60,
+   "retenus": 15,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4171,6 +4182,27 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "70851df2341cd7c6",
+   "titre": "igorakymenko-create/FlowScout",
+   "url": "https://github.com/igorakymenko-create/FlowScout",
+   "source": "GitHub",
+   "resume": "Autonomous QA agent for web apps. Crawls with Playwright, discovers real user flows, and matches them against your test-case export (TestRail, Zephyr, Xray, CSV) to find coverage gaps. Handles multi-actor scenarios, payment sandboxes and pa",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "rag",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "sandbox"
+   ],
+   "vu": "2026-12-13T23:57:20Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4847,25 +4879,6 @@
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
-   "vu": "2026-11-22T00:19:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "2ad70e727c3af7d9",
-   "titre": "agentjido/jido",
-   "url": "https://github.com/agentjido/jido",
-   "source": "GitHub",
-   "resume": "🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
    "vu": "2026-11-22T00:19:29Z",
    "statut": "candidat"
   }
