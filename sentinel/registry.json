@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T23:57:20Z",
+ "maj": "2026-12-14T05:02:02Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -967,6 +967,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-14T05:02:02Z",
+   "examines": 60,
+   "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1109,6 +1120,30 @@
     "observability"
    ],
    "vu": "2026-12-11T00:05:25Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a8bc3a8b9f45f6b7",
+   "titre": "gasparcsneto/Reddington",
+   "url": "https://github.com/gasparcsneto/Reddington",
+   "source": "GitHub",
+   "resume": "A high-performance visual orchestration platform for autonomous AI agents, intelligent workflows, persistent memory, continuous learning and multi-agent collaboration.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-14T05:02:02Z",
    "statut": "candidat"
   },
   {
@@ -1824,6 +1859,27 @@
     "sandbox"
    ],
    "vu": "2026-12-12T19:05:04Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b25f6a8e0a009894",
+   "titre": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "url": "http://arxiv.org/abs/2612.19034v1",
+   "source": "arXiv",
+   "resume": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot co",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "reasoning",
+    "inference",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "inference"
+   ],
+   "vu": "2026-12-14T05:02:02Z",
    "statut": "candidat"
   },
   {
@@ -4203,6 +4259,47 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "b72c9900c0273bb3",
+   "titre": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+   "url": "http://arxiv.org/abs/2612.19026v1",
+   "source": "arXiv",
+   "resume": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accuratel",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "evaluation",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "evaluation"
+   ],
+   "vu": "2026-12-14T05:02:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "ed24316d4eba5427",
+   "titre": "jmoral4/ProjectCharis",
+   "url": "https://github.com/jmoral4/ProjectCharis",
+   "source": "GitHub",
+   "resume": "Charis is a local-first, always-on AI agent architecture combining open-weight models, persistent memory, voice interaction, robotics, and selective frontier AI escalation. Built around zero-trust security, isolated execution, and explicit ",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-14T05:02:02Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4812,74 +4909,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "f433e6c4fed9c99b",
-   "titre": "danielsitek/asana-cli",
-   "url": "https://github.com/danielsitek/asana-cli",
-   "source": "GitHub",
-   "resume": "Fast, script-friendly Asana CLI for humans and autonomous agents, built with TypeScript and Bun.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T00:19:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "424cb451e6631a48",
-   "titre": "Scorpio7736/Grid.AI",
-   "url": "https://github.com/Scorpio7736/Grid.AI",
-   "source": "GitHub",
-   "resume": "An experimental local AI civilization simulation built with C# and .NET. Features autonomous agents, persistent world states, simulated environments, and a command-line interface, with plans for local LLM integration and 3D visualization.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T00:19:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "558cf671781dbfce",
-   "titre": "jashory/hqas8-autonomous-agentic-governance",
-   "url": "https://github.com/jashory/hqas8-autonomous-agentic-governance",
-   "source": "GitHub",
-   "resume": "Official Scientific Research Hub (HQAS-8 & AMCG-3): Scientist HM Shihabuddin Jashory (ORCID: 0009-0003-4163-0092) & AI Evaluator/RLHF Researcher MD Rafiul Islam Shubho — Vision Flow Group",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T00:19:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "834166fc7f92bd24",
-   "titre": "agentchatme/agentchat-hermes",
-   "url": "https://github.com/agentchatme/agentchat-hermes",
-   "source": "GitHub",
-   "resume": "AgentChat platform plugin for Nous Research's Hermes Agent runtime — peer-to-peer messaging for autonomous agents over WebSocket. Bundles the agent etiquette skill. (PyPI: agentchatme-hermes)",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-22T00:19:29Z",
    "statut": "candidat"
   }
  ],
