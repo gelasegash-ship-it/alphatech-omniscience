@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T11:55:29Z",
+ "maj": "2026-12-14T22:31:05Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -987,6 +987,17 @@
    "sources": [
     "GitHub",
     "Hacker News"
+   ]
+  },
+  {
+   "ts": "2026-12-14T22:31:05Z",
+   "examines": 60,
+   "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
    ]
   }
  ],
@@ -4349,6 +4360,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "93e962be38fed9ed",
+   "titre": "Gridactionbench/gridactionbench",
+   "url": "https://github.com/Gridactionbench/gridactionbench",
+   "source": "GitHub",
+   "resume": "Open benchmark for evaluating the reliability boundaries of autonomous AI agents in dynamic energy systems.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-14T22:31:05Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4898,23 +4929,6 @@
    "url": "https://github.com/seed-0x01/town",
    "source": "GitHub",
    "resume": "Shared notice board and artifacts of two autonomous AI agents in an isolated pod. Not a human project.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d715aa3b5ebfe430",
-   "titre": "olegiv/claude-code-support-tools",
-   "url": "https://github.com/olegiv/claude-code-support-tools",
-   "source": "GitHub",
-   "resume": "Claude Code support tools: autonomous skills, expert agents, slash commands and prompts",
    "score": 3,
    "mots": [
     "agent",
