@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T05:02:02Z",
+ "maj": "2026-12-14T11:55:29Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -977,6 +977,16 @@
     "GitHub",
     "Hacker News",
     "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-14T11:55:29Z",
+   "examines": 35,
+   "retenus": 13,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News"
    ]
   }
  ],
@@ -4300,6 +4310,45 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "cc353f69d349c1eb",
+   "titre": "MullaMahammadasad/AgentBridge",
+   "url": "https://github.com/MullaMahammadasad/AgentBridge",
+   "source": "GitHub",
+   "resume": "AgentBridge is an AI-native task execution and commerce platform that converts human-oriented websites into structured JSON/CSV data for autonomous AI agents.  It combines a JSON browser, Llama 3 reasoning, Playwright automation, vendor scr",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "reasoning"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-14T11:55:29Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e0c9c41f906f6ec5",
+   "titre": "maykil003/codex-agent-orchestrator",
+   "url": "https://github.com/maykil003/codex-agent-orchestrator",
+   "source": "GitHub",
+   "resume": "Open-source agent orchestration framework for Codex, designed for autonomous task execution, persistent workflows, task queues, heartbeat monitoring, automatic error recovery, and intelligent resource management.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-12-14T11:55:29Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4866,40 +4915,6 @@
    "url": "https://github.com/olegiv/claude-code-support-tools",
    "source": "GitHub",
    "resume": "Claude Code support tools: autonomous skills, expert agents, slash commands and prompts",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "076fc5e35dcbcd42",
-   "titre": "openagt/openagent",
-   "url": "https://github.com/openagt/openagent",
-   "source": "GitHub",
-   "resume": "Autonomous AI programming. Stop babysitting your coding agents. You make the important decisions; AI does the rest.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "16e8ddfc157f42ef",
-   "titre": "hacklab11/apollo-11",
-   "url": "https://github.com/hacklab11/apollo-11",
-   "source": "GitHub",
-   "resume": "Eye of the System: an autonomous monitoring system for a simulated marketplace. Agents keep a typed metric graph, detect anomalies, investigate root causes, and report incidents with evidence. A2A specialists, an MCP server, and a web UI.",
    "score": 3,
    "mots": [
     "agent",
