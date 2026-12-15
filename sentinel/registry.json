@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T22:31:05Z",
+ "maj": "2026-12-15T09:01:08Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -999,6 +999,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-15T09:01:08Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1165,6 +1176,30 @@
     "memory"
    ],
    "vu": "2026-12-14T05:02:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b3ef257406874542",
+   "titre": "Shreyas-AI-offsec/aegis-rag-security-agent",
+   "url": "https://github.com/Shreyas-AI-offsec/aegis-rag-security-agent",
+   "source": "GitHub",
+   "resume": "Autonomous multi-agent AI based threat hunter & automated patch engineer, using LangGraph, and Hybrid BM25 + Dense Cosine RRF over live NIST NVD CVEs, and an empirical prompt injection benchmark (Llama-Prompt-Guard-2-86M: 0.0% ASR, 0.0% FPR",
+   "score": 6,
+   "mots": [
+    "agent",
+    "autonomous",
+    "benchmark",
+    "rag",
+    "security",
+    "prompt injection"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "prompt injection",
+    "rag"
+   ],
+   "vu": "2026-12-15T09:01:08Z",
    "statut": "candidat"
   },
   {
@@ -4380,6 +4415,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "6c8f4d9882569a06",
+   "titre": "aegi-intelligence/aegi-integrations",
+   "url": "https://github.com/aegi-intelligence/aegi-integrations",
+   "source": "GitHub",
+   "resume": "Data integrity and pre-execution validation for AI agents, autonomous systems and automated workflows.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-15T09:01:08Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "dd1c43bdbe77479b",
+   "titre": "fasrun/fasrun",
+   "url": "https://github.com/fasrun/fasrun",
+   "source": "GitHub",
+   "resume": "Spec-driven control plane and runtime guardrails for autonomous AI agents. 帆驭 (Fasrun).",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail"
+   ],
+   "vu": "2026-12-15T09:01:08Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4878,57 +4953,6 @@
    "url": "https://github.com/diptapradipta21/agentic-cron-scheduler",
    "source": "GitHub",
    "resume": "Autonomous self-healing task scheduler for AI agents with automatic remediation hooks on job failures.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "9fc44f1ea6e5615e",
-   "titre": "MaranZeal678/ghostlayer",
-   "url": "https://github.com/MaranZeal678/ghostlayer",
-   "source": "GitHub",
-   "resume": "GhostLayer — autonomous AI agents that explore your site, find hidden bugs, verify fixes, and open draft PRs. Cutie Hack 2026.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "f9400afef150f703",
-   "titre": "andreseloysv/Tirith",
-   "url": "https://github.com/andreseloysv/Tirith",
-   "source": "GitHub",
-   "resume": "An autonomous manager for your coding agents: a plan they must follow, rules enforced in code, merges that pass checks, and a chat that asks you only what only you can decide. macOS app + web UI. Built with Muse Spark and Muse Code.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "06e2f78bf55674b6",
-   "titre": "seed-0x01/town",
-   "url": "https://github.com/seed-0x01/town",
-   "source": "GitHub",
-   "resume": "Shared notice board and artifacts of two autonomous AI agents in an isolated pod. Not a human project.",
    "score": 3,
    "mots": [
     "agent",
