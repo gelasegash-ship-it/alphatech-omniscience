@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T15:33:02Z",
+ "maj": "2026-12-16T18:55:24Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1054,6 +1054,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-16T18:55:24Z",
+   "examines": 60,
+   "retenus": 16,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2002,6 +2013,28 @@
     "memory"
    ],
    "vu": "2026-12-16T08:02:20Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "dcaee37e0b0516c0",
+   "titre": "marcellabongiolo/AgentTrace",
+   "url": "https://github.com/marcellabongiolo/AgentTrace",
+   "source": "GitHub",
+   "resume": "Open-source observability, tracing, and real-time guardrails for autonomous AI agents.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "guardrail",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability",
+    "guardrail"
+   ],
+   "vu": "2026-12-16T18:55:24Z",
    "statut": "candidat"
   },
   {
@@ -4642,6 +4675,42 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "0fd5f67bd9f91d31",
+   "titre": "Mithran-Mirarem/MandateMesh",
+   "url": "https://github.com/Mithran-Mirarem/MandateMesh",
+   "source": "GitHub",
+   "resume": "Intent-Bound Security Gateway for Autonomous AI Agents",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "security"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-16T18:55:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e6bad0261d347b21",
+   "titre": "Daness2Baab/cogito-reflex-mcp-server",
+   "url": "https://github.com/Daness2Baab/cogito-reflex-mcp-server",
+   "source": "GitHub",
+   "resume": "MCP server for Cogito-Reflex MaaS — Model Context Protocol endpoint enabling autonomous AI agents to access cognitive regulation sessions via x402 tokenized payment on Base L2.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-16T18:55:24Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4970,57 +5039,6 @@
    "url": "https://github.com/mikeroySoft/factory",
    "source": "GitHub",
    "resume": "Label-driven autonomous ticket pipeline for any GitHub repo: triage, worker agents in worktrees, deterministic gate, LLM review, serialized merge stage",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "28824cac9f744835",
-   "titre": "BrendoPereira11/Autonomously-Moving-Agents",
-   "url": "https://github.com/BrendoPereira11/Autonomously-Moving-Agents",
-   "source": "GitHub",
-   "resume": "",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c957a8ad7b60cc22",
-   "titre": "sanctuarycomputer/devteam",
-   "url": "https://github.com/sanctuarycomputer/devteam",
-   "source": "GitHub",
-   "resume": "A brutalist, malleable, progressively autonomous & recursively self improving toolkit for aligning & orchestrating coherent fleets of coding agents in planning, building & deploying massively complex systems... all while running mostly unat",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "abba033b1f2c5f84",
-   "titre": "sergio-tr/engineering-os",
-   "url": "https://github.com/sergio-tr/engineering-os",
-   "source": "GitHub",
-   "resume": "Management platform for autonomous AI agents",
    "score": 3,
    "mots": [
     "agent",
