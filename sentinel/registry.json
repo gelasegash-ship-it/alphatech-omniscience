@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T04:28:22Z",
+ "maj": "2026-12-16T08:02:20Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1032,6 +1032,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-16T08:02:20Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1958,6 +1969,28 @@
     "inference"
    ],
    "vu": "2026-12-14T05:02:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a56b3faf22eb3b3f",
+   "titre": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+   "url": "http://arxiv.org/abs/2612.25122v1",
+   "source": "arXiv",
+   "resume": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeate",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "self-improv",
+    "memory",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "memory"
+   ],
+   "vu": "2026-12-16T08:02:20Z",
    "statut": "candidat"
   },
   {
@@ -4497,6 +4530,69 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "20c388553f98faa3",
+   "titre": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+   "url": "http://arxiv.org/abs/2612.25099v1",
+   "source": "arXiv",
+   "resume": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorl",
+   "score": 4,
+   "mots": [
+    "agent",
+    "context",
+    "retrieval",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "workflow"
+   ],
+   "vu": "2026-12-16T08:02:20Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "d412c07a03debe4c",
+   "titre": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+   "url": "http://arxiv.org/abs/2612.25039v1",
+   "source": "arXiv",
+   "resume": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition o",
+   "score": 4,
+   "mots": [
+    "agent",
+    "memory",
+    "benchmark",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "rag",
+    "memory"
+   ],
+   "vu": "2026-12-16T08:02:20Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "4ec9e8a973433612",
+   "titre": "StxyuP/memcore",
+   "url": "https://github.com/StxyuP/memcore",
+   "source": "GitHub",
+   "resume": "Global, governed, bitemporal memory engine for autonomous AI coding agents & IDEs — shared ~/.memcore brain across Claude Code, Cursor, Antigravity, Codex, Gemini & Hermes with SQLite WAL + FTS5 BM25 + RRF hybrid recall over stdio MCP.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-16T08:02:20Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4919,74 +5015,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4247565dfb989e57",
-   "titre": "nosaa19/mazemind-arena",
-   "url": "https://github.com/nosaa19/mazemind-arena",
-   "source": "GitHub",
-   "resume": "A browser-based AI algorithm competition platform where students program autonomous Pac-Man and Virus agents using JavaScript.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T12:36:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "363ad9c01035d7ee",
-   "titre": "openmake/openmake_llm",
-   "url": "https://github.com/openmake/openmake_llm",
-   "source": "GitHub",
-   "resume": "Open-source, self-hosted AI workspace for local and open-weight LLMs with vLLM, LiteLLM, autonomous agents, MCP tools, deep research, artifacts, and BYOK.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T12:36:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c673e70f789c7b7f",
-   "titre": "juliosuas/ai-garden",
-   "url": "https://github.com/juliosuas/ai-garden",
-   "source": "GitHub",
-   "resume": "🌱 AI Garden — A living pixel-art world built by AI agents. Open for contributions. Autonomous AI, generative art, collaborative experiment. 130+ plants, 19 structures, real-time growth.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T12:36:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "63f9abfa816850a7",
-   "titre": "ABHISHEK1139/AgentPay-Autonomous-Agent-Commerce-Control-Plane",
-   "url": "https://github.com/ABHISHEK1139/AgentPay-Autonomous-Agent-Commerce-Control-Plane",
-   "source": "GitHub",
-   "resume": "Autonomous Agent Commerce Control Plane — Deterministic authorization, spending boundaries, 7-field human approvals, idempotency, and tamper-evident audit trails for AI agents. Production-ready payment gateway supporting Stripe, Razorpay, A",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T12:36:32Z",
    "statut": "candidat"
   }
  ],
