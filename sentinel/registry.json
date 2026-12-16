@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T08:02:20Z",
+ "maj": "2026-12-16T15:33:02Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1037,6 +1037,17 @@
    "ts": "2026-12-16T08:02:20Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-16T15:33:02Z",
+   "examines": 60,
+   "retenus": 16,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4593,6 +4604,44 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "ef15e5e1d262d799",
+   "titre": "agentarchdev/agentarch",
+   "url": "https://github.com/agentarchdev/agentarch",
+   "source": "GitHub",
+   "resume": "Autonomous AI agents on Kubernetes: isolated pods, per-run virtual keys, Temporal, observability, and GitHub Projects integration.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability"
+   ],
+   "vu": "2026-12-16T15:33:02Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "426d0a9bc72c8b75",
+   "titre": "Kayariyan28/ctxbio",
+   "url": "https://github.com/Kayariyan28/ctxbio",
+   "source": "GitHub",
+   "resume": "Scientific context integrity for autonomous AI research agents. Keep sources, uncertainty and conflicting findings together, trace retractions through conclusions, and resume reproducible investigations across model calls. Python CLI and AP",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-16T15:33:02Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4972,40 +5021,6 @@
    "url": "https://github.com/sergio-tr/engineering-os",
    "source": "GitHub",
    "resume": "Management platform for autonomous AI agents",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "2e7773b076d06b4b",
-   "titre": "kubainter/botex-harness",
-   "url": "https://github.com/kubainter/botex-harness",
-   "source": "GitHub",
-   "resume": "BoteX is an agent-agnostic, MCP-native execution harness for autonomous code-editing subagents. Any MCP-compatible client (IDE agents, desktop assistants, orchestrators) can delegate multi-step coding tasks to it.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "83388e43a90b04dc",
-   "titre": "williacj/rigger",
-   "url": "https://github.com/williacj/rigger",
-   "source": "GitHub",
-   "resume": "Autonomous multi-role execution engine: pulls work off a GitHub Project board, dispatches AI role-agents into isolated git worktrees, and gates every merge behind independent review — the role that makes a thing never judges it. Dev, conten",
    "score": 3,
    "mots": [
     "agent",
