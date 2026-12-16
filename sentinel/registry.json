@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T16:46:08Z",
+ "maj": "2026-12-16T04:28:22Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1015,6 +1015,17 @@
    "ts": "2026-12-15T16:46:08Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-16T04:28:22Z",
+   "examines": 60,
+   "retenus": 21,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4466,6 +4477,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "3a947e8edef9ea9a",
+   "titre": "openkedge/pdds",
+   "url": "https://github.com/openkedge/pdds",
+   "source": "GitHub",
+   "resume": "Reference runtime, assurance control planes, and verification benchmarks for Post-Deterministic Distributed Systems (PDDS) with autonomous AI agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-16T04:28:22Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -4956,23 +4987,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-21T12:36:32Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "29b27993ffa730b3",
-   "titre": "diptapradipta21/agentic-cron-scheduler",
-   "url": "https://github.com/diptapradipta21/agentic-cron-scheduler",
-   "source": "GitHub",
-   "resume": "Autonomous self-healing task scheduler for AI agents with automatic remediation hooks on job failures.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-21T20:05:10Z",
    "statut": "candidat"
   }
  ],
