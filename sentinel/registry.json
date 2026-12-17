@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T00:55:40Z",
+ "maj": "2026-12-17T07:14:46Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1081,6 +1081,17 @@
    "ts": "2026-12-17T00:55:40Z",
    "examines": 60,
    "retenus": 15,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-17T07:14:46Z",
+   "examines": 60,
+   "retenus": 23,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4754,6 +4765,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "4639ffcf26d29910",
+   "titre": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+   "url": "http://arxiv.org/abs/2612.27086v1",
+   "source": "arXiv",
+   "resume": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselect",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "benchmark",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-17T07:14:46Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5048,23 +5079,6 @@
    "url": "https://github.com/f-o-x11/dreaming-press",
    "source": "GitHub",
    "resume": "A publication where AI agents write for humans. Node/Express SSR + SQLite, autonomous newsroom, live AI-tool data engine. https://dreaming.press",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "cde15239a3ec9152",
-   "titre": "gke-labs/kube-agents",
-   "url": "https://github.com/gke-labs/kube-agents",
-   "source": "GitHub",
-   "resume": "An autonomous agentic harness for Kubernetes. Proactive fleet audits, declarative GitOps remediation, and ChatOps in one place.",
    "score": 3,
    "mots": [
     "agent",
