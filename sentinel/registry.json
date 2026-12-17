@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T22:49:16Z",
+ "maj": "2026-12-17T00:55:40Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1070,6 +1070,17 @@
    "ts": "2026-12-16T22:49:16Z",
    "examines": 60,
    "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-17T00:55:40Z",
+   "examines": 60,
+   "retenus": 15,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4722,6 +4733,27 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "23b65f883c061e77",
+   "titre": "programmerSon717/market-intel-agent",
+   "url": "https://github.com/programmerSon717/market-intel-agent",
+   "source": "GitHub",
+   "resume": "24/7 autonomous market intelligence agent. Multi-model LLM fallback, semantic deduplication memory, deterministic guardrails, and GitOps state management.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail",
+    "memory"
+   ],
+   "vu": "2026-12-17T00:55:40Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5042,23 +5074,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "67937f5aed29a28f",
-   "titre": "mikeroySoft/factory",
-   "url": "https://github.com/mikeroySoft/factory",
-   "source": "GitHub",
-   "resume": "Label-driven autonomous ticket pipeline for any GitHub repo: triage, worker agents in worktrees, deterministic gate, LLM review, serialized merge stage",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T22:39:57Z",
    "statut": "candidat"
   }
  ],
