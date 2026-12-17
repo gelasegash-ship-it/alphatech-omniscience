@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T14:22:42Z",
+ "maj": "2026-12-17T19:43:22Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1103,6 +1103,17 @@
    "ts": "2026-12-17T14:22:42Z",
    "examines": 60,
    "retenus": 24,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-17T19:43:22Z",
+   "examines": 60,
+   "retenus": 22,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4859,6 +4870,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "5b7a362959f33dce",
+   "titre": "Hanan0014/airline-ops-agents",
+   "url": "https://github.com/Hanan0014/airline-ops-agents",
+   "source": "GitHub",
+   "resume": "Multi-agent autonomous AI for airline ops: guardrails, human-in-the-loop, multi-turn evals",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "guardrail"
+   ],
+   "vu": "2026-12-17T19:43:22Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5090,23 +5121,6 @@
     "agent",
     "agents",
     "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "822b3ed8929660fe",
-   "titre": "MADHacker912/Local_RAVAN",
-   "url": "https://github.com/MADHacker912/Local_RAVAN",
-   "source": "GitHub",
-   "resume": "⚡ Local_RAVAN // Autonomous Cybersecurity AI Agent powered by AirLLM, Uncensored Local Models & HexStrike FastMCP",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "security"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
