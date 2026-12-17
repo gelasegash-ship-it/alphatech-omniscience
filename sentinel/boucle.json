@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T08:59:38+00:00",
+ "ts": "2026-12-17T15:38:24+00:00",
  "sante": 1.0,
  "erreur": 0.0,
  "capteurs": [
@@ -7,35 +7,35 @@
    "nom": "accueil",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/",
    "code": 200,
-   "ms": 303,
+   "ms": 169,
    "ok": true
   },
   {
    "nom": "hub système",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/systeme/",
    "code": 200,
-   "ms": 205,
+   "ms": 179,
    "ok": true
   },
   {
    "nom": "gestion",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/gestion/",
    "code": 200,
-   "ms": 105,
+   "ms": 126,
    "ok": true
   },
   {
    "nom": "pharmacie",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/pharmacie/",
    "code": 200,
-   "ms": 138,
+   "ms": 111,
    "ok": true
   },
   {
    "nom": "hôpital",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/hopital/",
    "code": 200,
-   "ms": 136,
+   "ms": 148,
    "ok": true
   },
   {
@@ -49,35 +49,35 @@
    "nom": "modèles",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/modeles/",
    "code": 200,
-   "ms": 127,
+   "ms": 180,
    "ok": true
   },
   {
    "nom": "banc",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/banc/",
    "code": 200,
-   "ms": 118,
+   "ms": 113,
    "ok": true
   },
   {
    "nom": "arsenal",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/arsenal/",
    "code": 200,
-   "ms": 246,
+   "ms": 116,
    "ok": true
   },
   {
    "nom": "couche commune",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/apps-plus.js",
    "code": 200,
-   "ms": 104,
+   "ms": 102,
    "ok": true
   },
   {
    "nom": "registre veille",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/sentinel/registry.json",
    "code": 200,
-   "ms": 119,
+   "ms": 114,
    "ok": true
   },
   {
@@ -89,7 +89,7 @@
   }
  ],
  "veille": {
-  "fraicheur_heures": 1.75,
+  "fraicheur_heures": 1.26,
   "capacites": 200
  },
  "cibles": {
@@ -421,7 +421,13 @@
    "sante": 1.0,
    "erreur": 0.0,
    "actions": 0
+  },
+  {
+   "ts": "2026-12-17T15:38:24+00:00",
+   "sante": 1.0,
+   "erreur": 0.0,
+   "actions": 0
   }
  ],
- "empreinte": "2b136aec816dc3a4"
+ "empreinte": "a14fa24381950b57"
 }
