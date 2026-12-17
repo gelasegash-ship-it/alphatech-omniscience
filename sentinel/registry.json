@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T07:14:46Z",
+ "maj": "2026-12-17T14:22:42Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1098,6 +1098,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-17T14:22:42Z",
+   "examines": 60,
+   "retenus": 24,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1288,6 +1299,29 @@
     "rag"
    ],
    "vu": "2026-12-15T09:01:08Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c4eaa37b45e656ce",
+   "titre": "farhan-nisher/AI-ASSISTANT",
+   "url": "https://github.com/farhan-nisher/AI-ASSISTANT",
+   "source": "GitHub",
+   "resume": "NEXORA AI is an advanced AI-powered personal assistant designed to combine conversational intelligence, long-term memory, autonomous AI agents, voice interaction, web research, productivity management, and workflow automation. Featuring mul",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "workflow",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "memory"
+   ],
+   "vu": "2026-12-17T14:22:42Z",
    "statut": "candidat"
   },
   {
@@ -4785,6 +4819,46 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "16f437516c449d45",
+   "titre": "paridasoumya16-prog/ManeyAgentAI",
+   "url": "https://github.com/paridasoumya16-prog/ManeyAgentAI",
+   "source": "GitHub",
+   "resume": "An AI-powered autonomous business platform designed to research market opportunities, create digital products, automate marketing workflows, manage customers, and track business performance using intelligent AI agents.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-17T14:22:42Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e7e44d6186f1f93a",
+   "titre": "howlcipher/howlplane",
+   "url": "https://github.com/howlcipher/howlplane",
+   "source": "GitHub",
+   "resume": "Autonomous AI engineering control plane: orchestration, persistent coding agents, adversarial falsification, and governance.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration"
+   ],
+   "vu": "2026-12-17T14:22:42Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5033,57 +5107,6 @@
     "agent",
     "autonomous",
     "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "715b6bc81ab4b4ff",
-   "titre": "crewAIInc/crewAI",
-   "url": "https://github.com/crewAIInc/crewAI",
-   "source": "GitHub",
-   "resume": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c86282330f22bd99",
-   "titre": "mushroomTW/RimAgent",
-   "url": "https://github.com/mushroomTW/RimAgent",
-   "source": "GitHub",
-   "resume": "An in-game AI agent for RimWorld: manage your colony in natural language with tool calling, autonomous goals, subagents, and MCP extensions. Powered by RimLLM Framework.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "613fe4de4f3b6120",
-   "titre": "f-o-x11/dreaming-press",
-   "url": "https://github.com/f-o-x11/dreaming-press",
-   "source": "GitHub",
-   "resume": "A publication where AI agents write for humans. Node/Express SSR + SQLite, autonomous newsroom, live AI-tool data engine. https://dreaming.press",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
