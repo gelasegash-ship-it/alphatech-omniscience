@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T05:15:58Z",
+ "maj": "2026-12-18T09:02:39Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1153,6 +1153,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-18T09:02:39Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2169,6 +2180,27 @@
     "guardrail"
    ],
    "vu": "2026-12-16T18:55:24Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "7a7026740460d347",
+   "titre": "OneNessQBAI/AnonymousV2",
+   "url": "https://github.com/OneNessQBAI/AnonymousV2",
+   "source": "GitHub",
+   "resume": "Agentic Pentest Software, multi-agent security workbench 10x vs Artex: one objective in, a fleet of autonomous agents out, every command executed inside a Kali sandbox and every result shared on one board so the agents build on each other i",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "security",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-18T09:02:39Z",
    "statut": "candidat"
   },
   {
@@ -5150,23 +5182,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-20T07:11:17Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "7a66a5c8c71d0bb9",
-   "titre": "Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub",
-   "url": "https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub",
-   "source": "GitHub",
-   "resume": "🦾🤖🪽  1. Artificial Intelligence, Robotics & Intelligent Agents ➝ Research & Consulting Hub: Exploring intelligent systems, robotics, autonomous and multi-agent architectures through research, consulting, experimentation, and real-world AI a",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
    "statut": "candidat"
   }
  ],
