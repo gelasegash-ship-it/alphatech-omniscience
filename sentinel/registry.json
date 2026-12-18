@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T15:52:54Z",
+ "maj": "2026-12-18T17:41:48Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1180,6 +1180,17 @@
    "ts": "2026-12-18T15:52:54Z",
    "examines": 60,
    "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-18T17:41:48Z",
+   "examines": 60,
+   "retenus": 19,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -5040,6 +5051,64 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "7cc9e67070755fd7",
+   "titre": "ATaylorAerospace/Factor-AI",
+   "url": "https://github.com/ATaylorAerospace/Factor-AI",
+   "source": "GitHub",
+   "resume": "Autonomous AI agents that batch analyze legal contracts for risk, missing provisions, and cross document inconsistencies. Built on AWS Bedrock + Strands Agents SDK. This app is NOT legal advice, just a really fast first pass.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-18T17:41:48Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "4708c4c7150021d8",
+   "titre": "robertbackhaus-a11y/REAPER-AI",
+   "url": "https://github.com/robertbackhaus-a11y/REAPER-AI",
+   "source": "GitHub",
+   "resume": "Lightweight, local-first autonomous AI coding agent with persistent project memory, context-aware execution, checkpoint recovery, and native MCP integration. Built for long-running software development tasks beyond the LLM context window.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "context"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-18T17:41:48Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "793b0a7caa8be168",
+   "titre": "anurmatov/phleet",
+   "url": "https://github.com/anurmatov/phleet",
+   "source": "GitHub",
+   "resume": "Open-source autonomous multi-agent AI platform. Dockerized agents driven by Claude, Codex or Gemini, orchestrated with Temporal workflows and coordinated via Telegram.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-18T17:41:48Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5156,57 +5225,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-11-20T07:10:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "1d08b2a6b57ac2c6",
-   "titre": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-   "url": "http://arxiv.org/abs/2611.26624v1",
-   "source": "arXiv",
-   "resume": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework t",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:45Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "2c7619273522d7ac",
-   "titre": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)",
-   "url": "http://arxiv.org/abs/2611.26553v1",
-   "source": "arXiv",
-   "resume": "Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:45Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5a05797065d30631",
-   "titre": "obekt/obekt-terminal",
-   "url": "https://github.com/obekt/obekt-terminal",
-   "source": "GitHub",
-   "resume": "▚ Obekt Autonomous Trading Platform — a real AI agent trading live crypto capital, unattended: typed LLM decisions (Jev System-One), news/sentiment/macro context, code-enforced risk — plus a Bloomberg-style read-only terminal to watch every",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:11:17Z",
    "statut": "candidat"
   }
  ],
