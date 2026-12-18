@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T17:41:48Z",
+ "maj": "2026-12-18T21:55:58Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1191,6 +1191,17 @@
    "ts": "2026-12-18T17:41:48Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-18T21:55:58Z",
+   "examines": 60,
+   "retenus": 20,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -5109,6 +5120,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "ee6bf0c70f238a64",
+   "titre": "bitbyone/uniflow",
+   "url": "https://github.com/bitbyone/uniflow",
+   "source": "GitHub",
+   "resume": "Self-hosted software factory: autonomous AI agents in unibox sandboxes, human-in-the-loop over Slack and a real-time web control plane.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-18T21:55:58Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5199,23 +5230,6 @@
    "url": "https://github.com/julie-ng/ai-native-sdlc",
    "source": "GitHub",
    "resume": "Architecture and design for running autonomous coding agents - on my local machine and in the cloud",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c5f3adb30fe6423f",
-   "titre": "shivvanshh/Nexus",
-   "url": "https://github.com/shivvanshh/Nexus",
-   "source": "GitHub",
-   "resume": "Real-time quantitative trading pipeline and autonomous causal analysis engine built with Apache Kafka, TimescaleDB, Python agents, and a live Streamlit/Plotly dashboard.",
    "score": 3,
    "mots": [
     "agent",
