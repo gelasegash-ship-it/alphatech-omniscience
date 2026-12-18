@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T02:57:26Z",
+ "maj": "2026-12-18T05:15:58Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1142,6 +1142,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-18T05:15:58Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1355,6 +1366,29 @@
     "memory"
    ],
    "vu": "2026-12-17T14:22:42Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "abdcd8284d71f734",
+   "titre": "HA2345567/awesome-autonomus-ai-agents",
+   "url": "https://github.com/HA2345567/awesome-autonomus-ai-agents",
+   "source": "GitHub",
+   "resume": "1,200+ curated autonomous AI agents, orchestration frameworks, production MCP servers, A2A protocols, sandboxes, and OWASP ASI security tools across 20+ verticals.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration",
+    "security",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration",
+    "sandbox"
+   ],
+   "vu": "2026-12-18T05:15:58Z",
    "statut": "candidat"
   },
   {
@@ -4912,6 +4946,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "5bb7e1516f9b1dee",
+   "titre": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+   "url": "http://arxiv.org/abs/2612.29424v1",
+   "source": "arXiv",
+   "resume": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-cl",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "benchmark",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-18T05:15:58Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5104,40 +5158,6 @@
    "url": "https://github.com/Mindful-AI-Research/1-ai-robotics-intelligent-agents-consulting-hub",
    "source": "GitHub",
    "resume": "🦾🤖🪽  1. Artificial Intelligence, Robotics & Intelligent Agents ➝ Research & Consulting Hub: Exploring intelligent systems, robotics, autonomous and multi-agent architectures through research, consulting, experimentation, and real-world AI a",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "1d8de737a1c7c8d5",
-   "titre": "sx4im/BMO",
-   "url": "https://github.com/sx4im/BMO",
-   "source": "GitHub",
-   "resume": "Introducing Bimo 5 (Autonomous Multi-Modal AI Agent with real-time voice, vision processing, document analysis, image generation, and web search/fetch).",
-   "score": 3,
-   "mots": [
-    "agent",
-    "autonomous",
-    "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T16:08:00Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "288705a621140353",
-   "titre": "ai-openshell/OpenShell",
-   "url": "https://github.com/ai-openshell/OpenShell",
-   "source": "GitHub",
-   "resume": "OpenShell is the safe, private runtime for autonomous AI agents.",
    "score": 3,
    "mots": [
     "agent",
