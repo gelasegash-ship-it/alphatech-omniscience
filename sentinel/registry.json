@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:02:39Z",
+ "maj": "2026-12-18T11:21:57Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1158,6 +1158,17 @@
    "ts": "2026-12-18T09:02:39Z",
    "examines": 60,
    "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-18T11:21:57Z",
+   "examines": 60,
+   "retenus": 18,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -4998,6 +5009,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "5c11ac803075acf1",
+   "titre": "satvikpathak/Northstar",
+   "url": "https://github.com/satvikpathak/Northstar",
+   "source": "GitHub",
+   "resume": "Northstar: an autonomous multi-agent project mentor. Five tool-using agents, two neural networks trained from scratch, local retrieval and reranking. Bring your own Claude, OpenAI or Gemini key.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "retrieval"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval"
+   ],
+   "vu": "2026-12-18T11:21:57Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5161,23 +5192,6 @@
     "agent",
     "autonomous",
     "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:11:17Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d119c21c0456611f",
-   "titre": "Emmanuel-webDev/LatticeWard-protocol",
-   "url": "https://github.com/Emmanuel-webDev/LatticeWard-protocol",
-   "source": "GitHub",
-   "resume": "Post-Quantum Spend-Governance & Q-Day Immunity Engine for Autonomous AI Agents on QoreChain (ML-DSA-87 / 0x0A01 / 0x0A02)",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
