@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T16:59:37Z",
+ "maj": "2026-12-19T20:14:52Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1252,6 +1252,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-19T20:14:52Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2289,6 +2300,28 @@
     "sandbox"
    ],
    "vu": "2026-12-18T09:02:39Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "d0a4de2bfa565edc",
+   "titre": "kurzemnek/mrm-guardbench",
+   "url": "https://github.com/kurzemnek/mrm-guardbench",
+   "source": "GitHub",
+   "resume": "MRM-GuardBench v1.0: Empirical Benchmark, Runtime Guardrails & Working Paper for Autonomous Ad-Spend AI Agents (Machine-Readable Marketing Standard)",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark",
+    "guardrail"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "guardrail"
+   ],
+   "vu": "2026-12-19T20:14:52Z",
    "statut": "candidat"
   },
   {
@@ -5263,37 +5296,23 @@
    "statut": "candidat"
   },
   {
-   "empreinte": "f316ec570c1a0671",
-   "titre": "pym96/Pan-agent",
-   "url": "https://github.com/pym96/Pan-agent",
+   "empreinte": "0f88bfc6fbae1ac0",
+   "titre": "ManpreetS2/Minecraft-Ai-Civilization",
+   "url": "https://github.com/ManpreetS2/Minecraft-Ai-Civilization",
    "source": "GitHub",
-   "resume": "A replayable, recoverable, and general Runtime for autonomous agents.",
-   "score": 3,
+   "resume": "Autonomous AI civilization simulation in Minecraft with persistent agents, memory, skills, social systems, and emergent society.",
+   "score": 4,
    "mots": [
     "agent",
     "agents",
-    "autonomous"
+    "autonomous",
+    "memory"
    ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "89ab162b6c4ef85a",
-   "titre": "J3n5en/EnsoCode",
-   "url": "https://github.com/J3n5en/EnsoCode",
-   "source": "GitHub",
-   "resume": "One Developer. An Entire Fleet of Autonomous Coding Agents. Local-first desktop agent workbench built on Electron + pi.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
    ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:37Z",
+   "vu": "2026-12-19T20:14:52Z",
    "statut": "candidat"
   }
  ],
