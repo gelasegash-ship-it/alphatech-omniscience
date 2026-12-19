@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T12:07:15Z",
+ "maj": "2026-12-19T16:59:37Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1235,6 +1235,17 @@
    "ts": "2026-12-19T12:07:15Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-19T16:59:37Z",
+   "examines": 60,
+   "retenus": 18,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -5234,6 +5245,24 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "a91dff63e5747e21",
+   "titre": "bestspear/Zero",
+   "url": "https://github.com/bestspear/Zero",
+   "source": "GitHub",
+   "resume": "Autonomous desktop AI agent workspace with tail-anchored pinned context (~99% KV cache hit), plan gates, subagents, native MCP, progressive skills, and shared-session browser automation.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-19T16:59:37Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5256,23 +5285,6 @@
    "url": "https://github.com/J3n5en/EnsoCode",
    "source": "GitHub",
    "resume": "One Developer. An Entire Fleet of Autonomous Coding Agents. Local-first desktop agent workbench built on Electron + pi.",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "27b68c536e077de4",
-   "titre": "AetherraLabs/Aetherra",
-   "url": "https://github.com/AetherraLabs/Aetherra",
-   "source": "GitHub",
-   "resume": "A self-evolving, AI-native language and platform for intelligent agents and autonomous software.",
    "score": 3,
    "mots": [
     "agent",
