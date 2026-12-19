@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T01:15:30Z",
+ "maj": "2026-12-19T06:14:17Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1211,6 +1211,17 @@
   },
   {
    "ts": "2026-12-19T01:15:30Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-19T06:14:17Z",
    "examines": 60,
    "retenus": 20,
    "total_registre": 200,
