@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T21:55:58Z",
+ "maj": "2026-12-19T01:15:30Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1200,6 +1200,17 @@
   },
   {
    "ts": "2026-12-18T21:55:58Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-19T01:15:30Z",
    "examines": 60,
    "retenus": 20,
    "total_registre": 200,
@@ -5140,6 +5151,26 @@
    "statut": "candidat"
   },
   {
+   "empreinte": "48e968830e6c2b10",
+   "titre": "SamuelOlagbenro/ForgeCode-AI-",
+   "url": "https://github.com/SamuelOlagbenro/ForgeCode-AI-",
+   "source": "GitHub",
+   "resume": "An autonomous AI coding agent powered by fine-tuned open-source models, QLoRA, and LangGraph. ForgeCode AI understands repositories, generates and reviews code, debugs issues, and automates software development workflows.",
+   "score": 4,
+   "mots": [
+    "agent",
+    "autonomous",
+    "workflow",
+    "fine-tun"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow"
+   ],
+   "vu": "2026-12-19T01:15:30Z",
+   "statut": "candidat"
+  },
+  {
    "empreinte": "f316ec570c1a0671",
    "titre": "pym96/Pan-agent",
    "url": "https://github.com/pym96/Pan-agent",
@@ -5213,23 +5244,6 @@
    "url": "https://github.com/shinagawa-web/twinx",
    "source": "GitHub",
    "resume": "An experiment: how far autonomous agents can take an HTTP server that behaves like nginx, compared against nginx itself",
-   "score": 3,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-11-20T07:10:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "c1e40ea97aa615d6",
-   "titre": "julie-ng/ai-native-sdlc",
-   "url": "https://github.com/julie-ng/ai-native-sdlc",
-   "source": "GitHub",
-   "resume": "Architecture and design for running autonomous coding agents - on my local machine and in the cloud",
    "score": 3,
    "mots": [
     "agent",
