@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T20:14:52Z",
+ "maj": "2026-12-19T23:02:47Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1263,6 +1263,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-19T23:02:47Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2322,6 +2333,29 @@
     "guardrail"
    ],
    "vu": "2026-12-19T20:14:52Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "33a4a073b0f8cd59",
+   "titre": "brunogcar/agent",
+   "url": "https://github.com/brunogcar/agent",
+   "source": "GitHub",
+   "resume": "Local-first Cognitive Execution Platform for Multi-LLM Orchestration, Autonomous Workflows, Persistent Memory & Offline Learning",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-19T23:02:47Z",
    "statut": "candidat"
   },
   {
@@ -5293,26 +5327,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-19T16:59:37Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0f88bfc6fbae1ac0",
-   "titre": "ManpreetS2/Minecraft-Ai-Civilization",
-   "url": "https://github.com/ManpreetS2/Minecraft-Ai-Civilization",
-   "source": "GitHub",
-   "resume": "Autonomous AI civilization simulation in Minecraft with persistent agents, memory, skills, social systems, and emergent society.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "memory"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
-   "vu": "2026-12-19T20:14:52Z",
    "statut": "candidat"
   }
  ],
