@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T23:02:47Z",
+ "maj": "2026-12-20T01:53:53Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1274,6 +1274,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-20T01:53:53Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2356,6 +2367,28 @@
     "memory"
    ],
    "vu": "2026-12-19T23:02:47Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "708a798a4ac1b1b9",
+   "titre": "aldomartell/Cognitive-Computing-Fabric",
+   "url": "https://github.com/aldomartell/Cognitive-Computing-Fabric",
+   "source": "GitHub",
+   "resume": "Evolving agentic computing platform exploring the future of human-computer interaction through multimodal AI, autonomous task execution, cross-device intelligence, persistent memory, adaptive model orchestration, and immersive interfaces.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-20T01:53:53Z",
    "statut": "candidat"
   },
   {
@@ -5309,24 +5342,6 @@
     "guardrail"
    ],
    "vu": "2026-12-19T12:07:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "a91dff63e5747e21",
-   "titre": "bestspear/Zero",
-   "url": "https://github.com/bestspear/Zero",
-   "source": "GitHub",
-   "resume": "Autonomous desktop AI agent workspace with tail-anchored pinned context (~99% KV cache hit), plan gates, subagents, native MCP, progressive skills, and shared-session browser automation.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "context"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-19T16:59:37Z",
    "statut": "candidat"
   }
  ],
