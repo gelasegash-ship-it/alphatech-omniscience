@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-20T19:18:46Z",
+ "maj": "2026-12-20T22:55:53Z",
  "scans": [
-  {
-   "ts": "2026-11-20T07:11:17Z",
-   "examines": 60,
-   "retenus": 3,
-   "total_registre": 23,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-20T07:16:26Z",
    "examines": 60,
@@ -1308,6 +1297,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-20T22:55:53Z",
+   "examines": 60,
+   "retenus": 17,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1544,6 +1544,29 @@
     "sandbox"
    ],
    "vu": "2026-12-18T05:15:58Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "003cc7441485cb20",
+   "titre": "AhmedSabz/DeepResearchAI",
+   "url": "https://github.com/AhmedSabz/DeepResearchAI",
+   "source": "GitHub",
+   "resume": "An autonomous multi-agent AI research system leveraging hybrid RAG, fine-tuned transformers, GPU-accelerated inference, iterative reasoning, and automated evidence verification.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "autonomous",
+    "reasoning",
+    "rag",
+    "fine-tun",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "inference"
+   ],
+   "vu": "2026-12-20T22:55:53Z",
    "statut": "candidat"
   },
   {
@@ -5347,26 +5370,6 @@
     "sandbox"
    ],
    "vu": "2026-12-18T21:55:58Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "48e968830e6c2b10",
-   "titre": "SamuelOlagbenro/ForgeCode-AI-",
-   "url": "https://github.com/SamuelOlagbenro/ForgeCode-AI-",
-   "source": "GitHub",
-   "resume": "An autonomous AI coding agent powered by fine-tuned open-source models, QLoRA, and LangGraph. ForgeCode AI understands repositories, generates and reviews code, debugs issues, and automates software development workflows.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "workflow",
-    "fine-tun"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
-   "vu": "2026-12-19T01:15:30Z",
    "statut": "candidat"
   }
  ],
