@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T01:53:53Z",
+ "maj": "2026-12-20T05:25:18Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1285,6 +1285,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-20T05:25:18Z",
+   "examines": 60,
+   "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2389,6 +2400,28 @@
     "memory"
    ],
    "vu": "2026-12-20T01:53:53Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "f9dfda0313a87321",
+   "titre": "MichaLie/autonomous-stem-agents-wiki",
+   "url": "https://github.com/MichaLie/autonomous-stem-agents-wiki",
+   "source": "GitHub",
+   "resume": "A curated, filterable catalog of autonomous and agentic scientific systems, self-driving laboratories, and evaluation benchmarks across STEM.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "evaluation",
+    "benchmark"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "evaluation"
+   ],
+   "vu": "2026-12-20T05:25:18Z",
    "statut": "candidat"
   },
   {
@@ -5319,27 +5352,6 @@
    "adoptable_localement": true,
    "mots_adoptables": [
     "orchestration"
-   ],
-   "vu": "2026-12-19T12:07:15Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ae62ce9932eb9af1",
-   "titre": "panjo-labs/ai-revenue-recovery",
-   "url": "https://github.com/panjo-labs/ai-revenue-recovery",
-   "source": "GitHub",
-   "resume": "An autonomous payment recovery agent built with Google Antigravity & Python. It diagnoses payment failures, enforces bounded recovery actions (retries, nudges, abstentions), and guarantees 100% idempotency using SQLite WAL locks. Features d",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "evaluation",
-    "guardrail"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "evaluation",
-    "guardrail"
    ],
    "vu": "2026-12-19T12:07:15Z",
    "statut": "candidat"
