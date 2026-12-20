@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T05:25:18Z",
+ "maj": "2026-12-20T08:04:25Z",
  "scans": [
   {
    "ts": "2026-11-20T07:10:37Z",
@@ -1296,6 +1296,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-20T08:04:25Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2422,6 +2433,27 @@
     "evaluation"
    ],
    "vu": "2026-12-20T05:25:18Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "d4f72e7e9df52260",
+   "titre": "bhesaniaaarish/dance-of-dragons",
+   "url": "https://github.com/bhesaniaaarish/dance-of-dragons",
+   "source": "GitHub",
+   "resume": "Dance of Dragons: evidence-grade, reversible security assessment harness (defense) and sanitizer-instrumented fuzzing harness builder (forge) as skills for AI autonomous agents. Defensive only.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-20T08:04:25Z",
    "statut": "candidat"
   },
   {
@@ -5334,26 +5366,6 @@
     "workflow"
    ],
    "vu": "2026-12-19T01:15:30Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "63dcaba66d312167",
-   "titre": "kshitijOH/GHOST",
-   "url": "https://github.com/kshitijOH/GHOST",
-   "source": "GitHub",
-   "resume": "An autonomous agentic AI digital employee capable of planning, executing, verifying and delivering complex tasks using specialised agents and dynamic tool orchestration.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "orchestration"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "orchestration"
-   ],
-   "vu": "2026-12-19T12:07:15Z",
    "statut": "candidat"
   }
  ],
