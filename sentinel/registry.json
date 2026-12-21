@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-21T15:07:41Z",
+ "maj": "2026-12-21T22:36:46Z",
  "scans": [
-  {
-   "ts": "2026-11-21T03:57:19Z",
-   "examines": 45,
-   "retenus": 0,
-   "total_registre": 56,
-   "sources": [
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-21T12:36:32Z",
    "examines": 60,
@@ -1303,6 +1293,17 @@
    "ts": "2026-12-21T15:07:41Z",
    "examines": 60,
    "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-21T22:36:46Z",
+   "examines": 60,
+   "retenus": 21,
    "total_registre": 200,
    "sources": [
     "GitHub",
