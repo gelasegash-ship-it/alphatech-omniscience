@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-21T17:39:09+00:00",
+ "ts": "2026-12-21T23:53:01+00:00",
  "sante": 1.0,
  "erreur": 0.0,
  "capteurs": [
@@ -7,89 +7,89 @@
    "nom": "accueil",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/",
    "code": 200,
-   "ms": 198,
+   "ms": 281,
    "ok": true
   },
   {
    "nom": "hub système",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/systeme/",
    "code": 200,
-   "ms": 72,
+   "ms": 137,
    "ok": true
   },
   {
    "nom": "gestion",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/gestion/",
    "code": 200,
-   "ms": 69,
+   "ms": 189,
    "ok": true
   },
   {
    "nom": "pharmacie",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/pharmacie/",
    "code": 200,
-   "ms": 87,
+   "ms": 119,
    "ok": true
   },
   {
    "nom": "hôpital",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/hopital/",
    "code": 200,
-   "ms": 86,
+   "ms": 127,
    "ok": true
   },
   {
    "nom": "routeur",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/routeur/",
    "code": 200,
-   "ms": 122,
+   "ms": 144,
    "ok": true
   },
   {
    "nom": "modèles",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/modeles/",
    "code": 200,
-   "ms": 74,
+   "ms": 114,
    "ok": true
   },
   {
    "nom": "banc",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/banc/",
    "code": 200,
-   "ms": 54,
+   "ms": 126,
    "ok": true
   },
   {
    "nom": "arsenal",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/arsenal/",
    "code": 200,
-   "ms": 50,
+   "ms": 140,
    "ok": true
   },
   {
    "nom": "couche commune",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/apps-plus.js",
    "code": 200,
-   "ms": 54,
+   "ms": 134,
    "ok": true
   },
   {
    "nom": "registre veille",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/sentinel/registry.json",
    "code": 200,
-   "ms": 94,
+   "ms": 141,
    "ok": true
   },
   {
    "nom": "registre modèles",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/sentinel/models.json",
    "code": 200,
-   "ms": 71,
+   "ms": 156,
    "ok": true
   }
  ],
  "veille": {
-  "fraicheur_heures": 2.52,
+  "fraicheur_heures": 1.27,
   "capacites": 200
  },
  "cibles": {
@@ -553,7 +553,13 @@
    "sante": 1.0,
    "erreur": 0.0,
    "actions": 0
+  },
+  {
+   "ts": "2026-12-21T23:53:01+00:00",
+   "sante": 1.0,
+   "erreur": 0.0,
+   "actions": 0
   }
  ],
- "empreinte": "15edca9379238035"
+ "empreinte": "868aa8f172cec343"
 }
