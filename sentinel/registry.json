@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-20T23:30:13Z",
+ "maj": "2026-12-21T05:31:57Z",
  "scans": [
-  {
-   "ts": "2026-11-20T16:08:00Z",
-   "examines": 35,
-   "retenus": 14,
-   "total_registre": 43,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-11-20T22:39:57Z",
    "examines": 60,
@@ -1308,6 +1298,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-21T05:31:57Z",
+   "examines": 60,
+   "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2478,6 +2479,48 @@
     "rag"
    ],
    "vu": "2026-12-20T08:04:25Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "02ad09eec34611c8",
+   "titre": "whitegoal8858/Com-Vision",
+   "url": "https://github.com/whitegoal8858/Com-Vision",
+   "source": "GitHub",
+   "resume": "An open-source computer-use AI agent powered by screen intelligence, contextual reasoning, and autonomous task execution.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "context",
+    "reasoning",
+    "vision"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-21T05:31:57Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e599ada8361b769c",
+   "titre": "dileepdannana18-tech/ResearchPilot",
+   "url": "https://github.com/dileepdannana18-tech/ResearchPilot",
+   "source": "GitHub",
+   "resume": "An autonomous AI research agent powered by LangGraph, FastAPI, Ollama and PostgreSQL with RAG, dynamic tool calling, persistent memory and automated LLM evaluation.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "evaluation",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "rag",
+    "memory"
+   ],
+   "vu": "2026-12-21T05:31:57Z",
    "statut": "candidat"
   },
   {
@@ -5330,46 +5373,6 @@
     "memory"
    ],
    "vu": "2026-12-18T17:41:48Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "793b0a7caa8be168",
-   "titre": "anurmatov/phleet",
-   "url": "https://github.com/anurmatov/phleet",
-   "source": "GitHub",
-   "resume": "Open-source autonomous multi-agent AI platform. Dockerized agents driven by Claude, Codex or Gemini, orchestrated with Temporal workflows and coordinated via Telegram.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
-   "vu": "2026-12-18T17:41:48Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ee6bf0c70f238a64",
-   "titre": "bitbyone/uniflow",
-   "url": "https://github.com/bitbyone/uniflow",
-   "source": "GitHub",
-   "resume": "Self-hosted software factory: autonomous AI agents in unibox sandboxes, human-in-the-loop over Slack and a real-time web control plane.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "sandbox"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "sandbox"
-   ],
-   "vu": "2026-12-18T21:55:58Z",
    "statut": "candidat"
   }
  ],
