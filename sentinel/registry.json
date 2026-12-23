@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-23T18:01:16Z",
+ "maj": "2026-12-23T19:57:06Z",
  "scans": [
-  {
-   "ts": "2026-11-24T10:54:15Z",
-   "examines": 60,
-   "retenus": 22,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-24T14:02:47Z",
    "examines": 60,
@@ -1310,6 +1299,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-23T19:57:06Z",
+   "examines": 60,
+   "retenus": 25,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2545,6 +2545,28 @@
     "memory"
    ],
    "vu": "2026-12-23T18:01:16Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "50008e8c05a1ed75",
+   "titre": "siddharth2580/Agent-Arena",
+   "url": "https://github.com/siddharth2580/Agent-Arena",
+   "source": "GitHub",
+   "resume": "Adversarial AI Security Sandbox: Simulating Red-Team prompt injection and obfuscation attacks against autonomous Blue-Team defense monitors.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "security",
+    "prompt injection",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "prompt injection",
+    "sandbox"
+   ],
+   "vu": "2026-12-23T19:57:06Z",
    "statut": "candidat"
   },
   {
@@ -5359,24 +5381,6 @@
     "retrieval"
    ],
    "vu": "2026-12-18T11:21:57Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "7cc9e67070755fd7",
-   "titre": "ATaylorAerospace/Factor-AI",
-   "url": "https://github.com/ATaylorAerospace/Factor-AI",
-   "source": "GitHub",
-   "resume": "Autonomous AI agents that batch analyze legal contracts for risk, missing provisions, and cross document inconsistencies. Built on AWS Bedrock + Strands Agents SDK. This app is NOT legal advice, just a really fast first pass.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "vision"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-18T17:41:48Z",
    "statut": "candidat"
   }
  ],
