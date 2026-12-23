@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-23T13:42:04Z",
+ "maj": "2026-12-23T18:01:16Z",
  "scans": [
-  {
-   "ts": "2026-11-24T00:49:19Z",
-   "examines": 60,
-   "retenus": 11,
-   "total_registre": 184,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-24T10:54:15Z",
    "examines": 60,
@@ -1310,6 +1299,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-23T18:01:16Z",
+   "examines": 60,
+   "retenus": 25,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2522,6 +2522,29 @@
     "memory"
    ],
    "vu": "2026-12-21T05:31:57Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "01edb1820f714604",
+   "titre": "dhruvshah11/Noesis-An-Operating-System-for-Autonomous-Intelligence",
+   "url": "https://github.com/dhruvshah11/Noesis-An-Operating-System-for-Autonomous-Intelligence",
+   "source": "GitHub",
+   "resume": "Noesis (Greek νόησις) \"the act of thinking\" is a production-grade multi-agent platform that gives autonomous AI its first real operating system a typed 12-agent roster with Mandatory Access Control, six-tier memory, hybrid RAG, pluggable LL",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "rag",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability",
+    "rag",
+    "memory"
+   ],
+   "vu": "2026-12-23T18:01:16Z",
    "statut": "candidat"
   },
   {
@@ -5353,26 +5376,6 @@
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
-   "vu": "2026-12-18T17:41:48Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4708c4c7150021d8",
-   "titre": "robertbackhaus-a11y/REAPER-AI",
-   "url": "https://github.com/robertbackhaus-a11y/REAPER-AI",
-   "source": "GitHub",
-   "resume": "Lightweight, local-first autonomous AI coding agent with persistent project memory, context-aware execution, checkpoint recovery, and native MCP integration. Built for long-running software development tasks beyond the LLM context window.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory",
-    "context"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
    "vu": "2026-12-18T17:41:48Z",
    "statut": "candidat"
   }
