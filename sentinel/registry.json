@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-24T03:31:36Z",
+ "maj": "2026-12-24T07:24:20Z",
  "scans": [
-  {
-   "ts": "2026-11-25T04:10:23Z",
-   "examines": 60,
-   "retenus": 21,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-25T14:17:41Z",
    "examines": 60,
@@ -1311,6 +1300,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-24T07:24:20Z",
+   "examines": 60,
+   "retenus": 25,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2568,6 +2568,28 @@
     "sandbox"
    ],
    "vu": "2026-12-23T19:57:06Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c188b1bfe8d364ee",
+   "titre": "KLN-9999999/AgentOps",
+   "url": "https://github.com/KLN-9999999/AgentOps",
+   "source": "GitHub",
+   "resume": " AgentOps – Autonomous Business Operations  - AI agents automate repetitive business workflows. - Planner, executor and reviewer agents. - Visual workflow builder and execution history. - Human approval for critical operations.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "planner",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "planner",
+    "workflow"
+   ],
+   "vu": "2026-12-24T07:24:20Z",
    "statut": "candidat"
   },
   {
@@ -5362,26 +5384,6 @@
     "benchmark"
    ],
    "vu": "2026-12-18T05:15:58Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5c11ac803075acf1",
-   "titre": "satvikpathak/Northstar",
-   "url": "https://github.com/satvikpathak/Northstar",
-   "source": "GitHub",
-   "resume": "Northstar: an autonomous multi-agent project mentor. Five tool-using agents, two neural networks trained from scratch, local retrieval and reranking. Bring your own Claude, OpenAI or Gemini key.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "retrieval"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "retrieval"
-   ],
-   "vu": "2026-12-18T11:21:57Z",
    "statut": "candidat"
   }
  ],
