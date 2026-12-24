@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-24T07:24:20Z",
+ "maj": "2026-12-24T11:01:57Z",
  "scans": [
-  {
-   "ts": "2026-11-25T14:17:41Z",
-   "examines": 60,
-   "retenus": 19,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-25T23:37:03Z",
    "examines": 60,
@@ -1311,6 +1300,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-24T11:01:57Z",
+   "examines": 60,
+   "retenus": 25,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -2590,6 +2590,29 @@
     "workflow"
    ],
    "vu": "2026-12-24T07:24:20Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b0ed0ce1179431c7",
+   "titre": "winterwithouther/RepoPilot",
+   "url": "https://github.com/winterwithouther/RepoPilot",
+   "source": "GitHub",
+   "resume": "A local-first, autonomous AI software engineering platform featuring multi-agent orchestration, sandboxed code execution, persistent workflows, and human-supervised development.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "orchestration",
+    "workflow",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration",
+    "sandbox"
+   ],
+   "vu": "2026-12-24T11:01:57Z",
    "statut": "candidat"
   },
   {
@@ -5364,26 +5387,6 @@
     "guardrail"
    ],
    "vu": "2026-12-17T19:43:22Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5bb7e1516f9b1dee",
-   "titre": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-   "url": "http://arxiv.org/abs/2612.29424v1",
-   "source": "arXiv",
-   "resume": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-cl",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "benchmark",
-    "multimodal"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-12-18T05:15:58Z",
    "statut": "candidat"
   }
  ],
