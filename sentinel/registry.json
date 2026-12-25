@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-25T01:24:05Z",
+ "maj": "2026-12-25T08:57:55Z",
  "scans": [
-  {
-   "ts": "2026-11-27T01:59:28Z",
-   "examines": 60,
-   "retenus": 21,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-27T02:09:57Z",
    "examines": 60,
@@ -1305,6 +1294,17 @@
    "ts": "2026-12-25T01:24:05Z",
    "examines": 60,
    "retenus": 23,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-25T08:57:55Z",
+   "examines": 60,
+   "retenus": 21,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2613,6 +2613,27 @@
     "sandbox"
    ],
    "vu": "2026-12-24T11:01:57Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "ab2f0062b8dd3d82",
+   "titre": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "http://arxiv.org/abs/2612.41368v1",
+   "source": "arXiv",
+   "resume": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Ga",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "tool-use",
+    "memory",
+    "context"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-25T08:57:55Z",
    "statut": "candidat"
   },
   {
@@ -5367,26 +5388,6 @@
     "orchestration"
    ],
    "vu": "2026-12-17T14:22:42Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "5b7a362959f33dce",
-   "titre": "Hanan0014/airline-ops-agents",
-   "url": "https://github.com/Hanan0014/airline-ops-agents",
-   "source": "GitHub",
-   "resume": "Multi-agent autonomous AI for airline ops: guardrails, human-in-the-loop, multi-turn evals",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "guardrail"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "guardrail"
-   ],
-   "vu": "2026-12-17T19:43:22Z",
    "statut": "candidat"
   }
  ],
