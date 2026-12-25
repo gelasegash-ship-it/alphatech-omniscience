@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-25T02:40:31+00:00",
+ "ts": "2026-12-25T09:38:36+00:00",
  "sante": 1.0,
  "erreur": 0.0,
  "capteurs": [
@@ -7,14 +7,14 @@
    "nom": "accueil",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/",
    "code": 200,
-   "ms": 571,
+   "ms": 371,
    "ok": true
   },
   {
    "nom": "hub système",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/systeme/",
    "code": 200,
-   "ms": 134,
+   "ms": 80,
    "ok": true
   },
   {
@@ -28,68 +28,68 @@
    "nom": "pharmacie",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/pharmacie/",
    "code": 200,
-   "ms": 187,
+   "ms": 86,
    "ok": true
   },
   {
    "nom": "hôpital",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/hopital/",
    "code": 200,
-   "ms": 144,
+   "ms": 94,
    "ok": true
   },
   {
    "nom": "routeur",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/routeur/",
    "code": 200,
-   "ms": 176,
+   "ms": 67,
    "ok": true
   },
   {
    "nom": "modèles",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/modeles/",
    "code": 200,
-   "ms": 165,
+   "ms": 95,
    "ok": true
   },
   {
    "nom": "banc",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/banc/",
    "code": 200,
-   "ms": 122,
+   "ms": 82,
    "ok": true
   },
   {
    "nom": "arsenal",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/arsenal/",
    "code": 200,
-   "ms": 133,
+   "ms": 96,
    "ok": true
   },
   {
    "nom": "couche commune",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/apps-plus.js",
    "code": 200,
-   "ms": 120,
+   "ms": 97,
    "ok": true
   },
   {
    "nom": "registre veille",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/sentinel/registry.json",
    "code": 200,
-   "ms": 127,
+   "ms": 258,
    "ok": true
   },
   {
    "nom": "registre modèles",
    "url": "https://gelasegash-ship-it.github.io/alphatech-omniscience/sentinel/models.json",
    "code": 200,
-   "ms": 288,
+   "ms": 193,
    "ok": true
   }
  ],
  "veille": {
-  "fraicheur_heures": 1.27,
+  "fraicheur_heures": 0.68,
   "capacites": 200
  },
  "cibles": {
@@ -98,12 +98,6 @@
  },
  "actions": [],
  "historique": [
-  {
-   "ts": "2026-11-27T10:33:42+00:00",
-   "sante": 1.0,
-   "erreur": 0.0,
-   "actions": 1
-  },
   {
    "ts": "2026-11-27T19:42:51+00:00",
    "sante": 1.0,
@@ -577,7 +571,13 @@
    "sante": 1.0,
    "erreur": 0.0,
    "actions": 0
+  },
+  {
+   "ts": "2026-12-25T09:38:36+00:00",
+   "sante": 1.0,
+   "erreur": 0.0,
+   "actions": 0
   }
  ],
- "empreinte": "d5ffc3132e4d4e08"
+ "empreinte": "cd7996f422b8c6e3"
 }
