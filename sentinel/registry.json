@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-25T16:32:52Z",
+ "maj": "2026-12-25T21:46:09Z",
  "scans": [
-  {
-   "ts": "2026-11-27T10:33:54Z",
-   "examines": 60,
-   "retenus": 16,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-27T10:49:36Z",
    "examines": 60,
@@ -1309,6 +1298,16 @@
    "sources": [
     "GitHub",
     "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-25T21:46:09Z",
+   "examines": 40,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
     "arXiv"
    ]
   }
@@ -2634,6 +2633,29 @@
     "memory"
    ],
    "vu": "2026-12-25T08:57:55Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a8af33eac0337981",
+   "titre": "willmakes1/Pandora-Station",
+   "url": "https://github.com/willmakes1/Pandora-Station",
+   "source": "GitHub",
+   "resume": "Local AI agent workbench for Windows and macOS. Customize HarleyQwen or your own agent with local models, knowledge-graph memory, sandboxed Python/Blender tools and visual Harness editing. Run creative projects, autonomous-task experiments ",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "benchmark",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark",
+    "memory",
+    "sandbox"
+   ],
+   "vu": "2026-12-25T21:46:09Z",
    "statut": "candidat"
   },
   {
@@ -5366,26 +5388,6 @@
    "adoptable_localement": true,
    "mots_adoptables": [
     "workflow"
-   ],
-   "vu": "2026-12-17T14:22:42Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e7e44d6186f1f93a",
-   "titre": "howlcipher/howlplane",
-   "url": "https://github.com/howlcipher/howlplane",
-   "source": "GitHub",
-   "resume": "Autonomous AI engineering control plane: orchestration, persistent coding agents, adversarial falsification, and governance.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "orchestration"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "orchestration"
    ],
    "vu": "2026-12-17T14:22:42Z",
    "statut": "candidat"
