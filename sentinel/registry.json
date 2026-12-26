@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-26T02:18:50Z",
+ "maj": "2026-12-26T07:55:21Z",
  "scans": [
-  {
-   "ts": "2026-11-28T02:19:32Z",
-   "examines": 60,
-   "retenus": 17,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-28T02:40:44Z",
    "examines": 60,
@@ -1302,6 +1291,17 @@
   },
   {
    "ts": "2026-12-26T02:18:50Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-26T07:55:21Z",
    "examines": 60,
    "retenus": 20,
    "total_registre": 200,
@@ -2656,6 +2656,50 @@
     "sandbox"
    ],
    "vu": "2026-12-25T21:46:09Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "772ed876e577ab4b",
+   "titre": "Rupasingh22/RK-NEURAL-OS",
+   "url": "https://github.com/Rupasingh22/RK-NEURAL-OS",
+   "source": "GitHub",
+   "resume": "RK-NEURAL OS is an AI-powered autonomous multi-agent platform built with FastAPI, React, LangGraph, and Gemini. It features intelligent task orchestration, RAG-based document intelligence, vector search, persistent memory, and real-time AI ",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "rag",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-26T07:55:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "b092abdafd13325a",
+   "titre": "fmicalizzi/moolmesh",
+   "url": "https://github.com/fmicalizzi/moolmesh",
+   "source": "GitHub",
+   "resume": "The context mesh for autonomous agents — unified observability, telemetry, and inter-agent coordination https://fmicalizzi.github.io/moolmesh/",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability"
+   ],
+   "vu": "2026-12-26T07:55:21Z",
    "statut": "candidat"
   },
   {
@@ -5350,46 +5394,6 @@
     "memory"
    ],
    "vu": "2026-12-17T00:55:40Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4639ffcf26d29910",
-   "titre": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
-   "url": "http://arxiv.org/abs/2612.27086v1",
-   "source": "arXiv",
-   "resume": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselect",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "benchmark",
-    "vision"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-12-17T07:14:46Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "16f437516c449d45",
-   "titre": "paridasoumya16-prog/ManeyAgentAI",
-   "url": "https://github.com/paridasoumya16-prog/ManeyAgentAI",
-   "source": "GitHub",
-   "resume": "An AI-powered autonomous business platform designed to research market opportunities, create digital products, automate marketing workflows, manage customers, and track business performance using intelligent AI agents.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
-   "vu": "2026-12-17T14:22:42Z",
    "statut": "candidat"
   }
  ],
