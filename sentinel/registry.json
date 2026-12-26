@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-26T07:55:21Z",
+ "maj": "2026-12-26T09:51:39Z",
  "scans": [
-  {
-   "ts": "2026-11-28T02:40:44Z",
-   "examines": 60,
-   "retenus": 19,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-28T10:41:20Z",
    "examines": 60,
@@ -1302,6 +1291,17 @@
   },
   {
    "ts": "2026-12-26T07:55:21Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-26T09:51:39Z",
    "examines": 60,
    "retenus": 20,
    "total_registre": 200,
@@ -2700,6 +2700,27 @@
     "observability"
    ],
    "vu": "2026-12-26T07:55:21Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "1549d8328cb54454",
+   "titre": "Anilg1997/sentinelforge-ai-security",
+   "url": "https://github.com/Anilg1997/sentinelforge-ai-security",
+   "source": "GitHub",
+   "resume": "AI-Powered Cybersecurity Platform for Web Application Security, API Security, OSINT, ML, RAG and Autonomous Security Agents.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "rag",
+    "security"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag"
+   ],
+   "vu": "2026-12-26T09:51:39Z",
    "statut": "candidat"
   },
   {
@@ -5373,27 +5394,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-16T18:55:24Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "23b65f883c061e77",
-   "titre": "programmerSon717/market-intel-agent",
-   "url": "https://github.com/programmerSon717/market-intel-agent",
-   "source": "GitHub",
-   "resume": "24/7 autonomous market intelligence agent. Multi-model LLM fallback, semantic deduplication memory, deterministic guardrails, and GitOps state management.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory",
-    "guardrail"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "guardrail",
-    "memory"
-   ],
-   "vu": "2026-12-17T00:55:40Z",
    "statut": "candidat"
   }
  ],
