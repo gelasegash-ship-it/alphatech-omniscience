@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-27T00:42:00Z",
+ "maj": "2026-12-27T07:09:10Z",
  "scans": [
-  {
-   "ts": "2026-11-29T00:08:52Z",
-   "examines": 60,
-   "retenus": 16,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-29T01:14:49Z",
    "examines": 60,
@@ -1304,6 +1293,17 @@
    "ts": "2026-12-27T00:42:00Z",
    "examines": 60,
    "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-27T07:09:10Z",
+   "examines": 60,
+   "retenus": 21,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2721,6 +2721,27 @@
     "rag"
    ],
    "vu": "2026-12-26T09:51:39Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "97aeddbd1eab5fc2",
+   "titre": "tuukka-miettinen/moeon",
+   "url": "https://github.com/tuukka-miettinen/moeon",
+   "source": "GitHub",
+   "resume": "A from-scratch, high-performance MoE inference engine for AMD GPUs, optimized for long-context inference and autonomous agents.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "inference"
+   ],
+   "vu": "2026-12-27T07:09:10Z",
    "statut": "candidat"
   },
   {
@@ -5372,24 +5393,6 @@
     "agents",
     "autonomous",
     "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-16T18:55:24Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e6bad0261d347b21",
-   "titre": "Daness2Baab/cogito-reflex-mcp-server",
-   "url": "https://github.com/Daness2Baab/cogito-reflex-mcp-server",
-   "source": "GitHub",
-   "resume": "MCP server for Cogito-Reflex MaaS — Model Context Protocol endpoint enabling autonomous AI agents to access cognitive regulation sessions via x402 tokenized payment on Base L2.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "context"
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
