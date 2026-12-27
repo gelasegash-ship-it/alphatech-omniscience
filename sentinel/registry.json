@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-27T14:30:19Z",
+ "maj": "2026-12-27T19:43:06Z",
  "scans": [
-  {
-   "ts": "2026-11-29T07:46:24Z",
-   "examines": 60,
-   "retenus": 19,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-29T08:48:31Z",
    "examines": 60,
@@ -1302,6 +1291,17 @@
   },
   {
    "ts": "2026-12-27T14:30:19Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-27T19:43:06Z",
    "examines": 60,
    "retenus": 21,
    "total_registre": 200,
@@ -2742,6 +2742,28 @@
     "inference"
    ],
    "vu": "2026-12-27T07:09:10Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "531ed2162c7bf818",
+   "titre": "MeetJain0170/TradeAI",
+   "url": "https://github.com/MeetJain0170/TradeAI",
+   "source": "GitHub",
+   "resume": "Enterprise-grade AI-powered autonomous trading platform with multi-model forecasting, Retrieval-Augmented Generation (RAG), multi-agent reasoning, explainable AI, and broker integration for algorithmic trading.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "reasoning",
+    "retrieval",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "rag"
+   ],
+   "vu": "2026-12-27T19:43:06Z",
    "statut": "candidat"
   },
   {
@@ -5379,24 +5401,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-16T15:33:02Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "0fd5f67bd9f91d31",
-   "titre": "Mithran-Mirarem/MandateMesh",
-   "url": "https://github.com/Mithran-Mirarem/MandateMesh",
-   "source": "GitHub",
-   "resume": "Intent-Bound Security Gateway for Autonomous AI Agents",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-16T18:55:24Z",
    "statut": "candidat"
   }
  ],
