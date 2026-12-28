@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-27T23:48:37Z",
+ "maj": "2026-12-28T06:18:32Z",
  "scans": [
-  {
-   "ts": "2026-11-29T16:35:43Z",
-   "examines": 60,
-   "retenus": 18,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-29T17:46:17Z",
    "examines": 60,
@@ -1302,6 +1291,17 @@
   },
   {
    "ts": "2026-12-27T23:48:37Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-28T06:18:32Z",
    "examines": 60,
    "retenus": 21,
    "total_registre": 200,
@@ -2785,6 +2785,28 @@
     "orchestration"
    ],
    "vu": "2026-12-27T23:48:37Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "93053b8cab13b24c",
+   "titre": "devmrko/adb-agent-knowledge",
+   "url": "https://github.com/devmrko/adb-agent-knowledge",
+   "source": "GitHub",
+   "resume": "Agent knowledge and memory for Oracle Autonomous Database: Kev routing, vector and graph retrieval, provenance and revision history.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "retrieval",
+    "vision"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "memory"
+   ],
+   "vu": "2026-12-28T06:18:32Z",
    "statut": "candidat"
   },
   {
@@ -5384,26 +5406,6 @@
     "memory"
    ],
    "vu": "2026-12-16T08:02:20Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ef15e5e1d262d799",
-   "titre": "agentarchdev/agentarch",
-   "url": "https://github.com/agentarchdev/agentarch",
-   "source": "GitHub",
-   "resume": "Autonomous AI agents on Kubernetes: isolated pods, per-run virtual keys, Temporal, observability, and GitHub Projects integration.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "observability"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "observability"
-   ],
-   "vu": "2026-12-16T15:33:02Z",
    "statut": "candidat"
   }
  ],
