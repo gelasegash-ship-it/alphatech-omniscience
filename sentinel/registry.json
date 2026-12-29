@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-29T08:39:17Z",
+ "maj": "2026-12-29T09:29:19Z",
  "scans": [
-  {
-   "ts": "2026-11-30T08:12:45Z",
-   "examines": 60,
-   "retenus": 19,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-30T14:41:18Z",
    "examines": 40,
@@ -1305,6 +1294,17 @@
    "ts": "2026-12-29T08:39:17Z",
    "examines": 60,
    "retenus": 22,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-29T09:29:19Z",
+   "examines": 60,
+   "retenus": 28,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2831,6 +2831,49 @@
     "inference"
    ],
    "vu": "2026-12-29T01:50:25Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "e1f9749e6c0c000e",
+   "titre": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+   "url": "http://arxiv.org/abs/2612.45300v1",
+   "source": "arXiv",
+   "resume": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, whil",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "self-improv",
+    "memory",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory",
+    "inference"
+   ],
+   "vu": "2026-12-29T09:29:19Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "2518aef6743d5fa3",
+   "titre": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+   "url": "http://arxiv.org/abs/2612.45258v1",
+   "source": "arXiv",
+   "resume": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement r",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "benchmark",
+    "reasoning"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "benchmark"
+   ],
+   "vu": "2026-12-29T09:29:19Z",
    "statut": "candidat"
   },
   {
@@ -5367,49 +5410,6 @@
     "benchmark"
    ],
    "vu": "2026-12-16T04:28:22Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "20c388553f98faa3",
-   "titre": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-   "url": "http://arxiv.org/abs/2612.25099v1",
-   "source": "arXiv",
-   "resume": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorl",
-   "score": 4,
-   "mots": [
-    "agent",
-    "context",
-    "retrieval",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "retrieval",
-    "workflow"
-   ],
-   "vu": "2026-12-16T08:02:20Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d412c07a03debe4c",
-   "titre": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
-   "url": "http://arxiv.org/abs/2612.25039v1",
-   "source": "arXiv",
-   "resume": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition o",
-   "score": 4,
-   "mots": [
-    "agent",
-    "memory",
-    "benchmark",
-    "rag"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark",
-    "rag",
-    "memory"
-   ],
-   "vu": "2026-12-16T08:02:20Z",
    "statut": "candidat"
   }
  ],
