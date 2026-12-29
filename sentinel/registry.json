@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-29T01:28:30Z",
+ "maj": "2026-12-29T01:50:25Z",
  "scans": [
-  {
-   "ts": "2026-11-30T00:08:06Z",
-   "examines": 35,
-   "retenus": 12,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-11-30T03:51:46Z",
    "examines": 60,
@@ -1302,6 +1292,17 @@
   },
   {
    "ts": "2026-12-29T01:28:30Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-29T01:50:25Z",
    "examines": 60,
    "retenus": 20,
    "total_registre": 200,
@@ -2807,6 +2808,29 @@
     "memory"
    ],
    "vu": "2026-12-28T06:18:32Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "162a8fe5117bab0a",
+   "titre": "sved07/RelayCode",
+   "url": "https://github.com/sved07/RelayCode",
+   "source": "GitHub",
+   "resume": "An open-source terminal AI coding agent with free-tier inference, automatic model failover, multi-agent orchestration, persistent project memory, reusable skills, and autonomous debugging.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "inference"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "orchestration",
+    "memory",
+    "inference"
+   ],
+   "vu": "2026-12-29T01:50:25Z",
    "statut": "candidat"
   },
   {
@@ -5383,26 +5407,6 @@
    "mots_adoptables": [
     "benchmark",
     "rag",
-    "memory"
-   ],
-   "vu": "2026-12-16T08:02:20Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "4ec9e8a973433612",
-   "titre": "StxyuP/memcore",
-   "url": "https://github.com/StxyuP/memcore",
-   "source": "GitHub",
-   "resume": "Global, governed, bitemporal memory engine for autonomous AI coding agents & IDEs — shared ~/.memcore brain across Claude Code, Cursor, Antigravity, Codex, Gemini & Hermes with SQLite WAL + FTS5 BM25 + RRF hybrid recall over stdio MCP.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "memory"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
     "memory"
    ],
    "vu": "2026-12-16T08:02:20Z",
