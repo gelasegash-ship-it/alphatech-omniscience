@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-29T09:29:19Z",
+ "maj": "2026-12-29T16:51:41Z",
  "scans": [
-  {
-   "ts": "2026-11-30T14:41:18Z",
-   "examines": 40,
-   "retenus": 17,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-11-30T21:24:37Z",
    "examines": 40,
@@ -1305,6 +1295,17 @@
    "ts": "2026-12-29T09:29:19Z",
    "examines": 60,
    "retenus": 28,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-29T16:51:41Z",
+   "examines": 60,
+   "retenus": 24,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2874,6 +2875,29 @@
     "benchmark"
    ],
    "vu": "2026-12-29T09:29:19Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "2c13e8067b4c05dc",
+   "titre": "JODO1208/hotel-agent-lab",
+   "url": "https://github.com/JODO1208/hotel-agent-lab",
+   "source": "GitHub",
+   "resume": "An interactive AI Agent laboratory featuring an autonomous hotel receptionist, LangChain, LangGraph, RAG, tool calling, memory and AI workflow visualization.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "rag",
+    "workflow"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "workflow",
+    "memory"
+   ],
+   "vu": "2026-12-29T16:51:41Z",
    "statut": "candidat"
   },
   {
@@ -5390,26 +5414,6 @@
     "guardrail"
    ],
    "vu": "2026-12-15T09:01:08Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "3a947e8edef9ea9a",
-   "titre": "openkedge/pdds",
-   "url": "https://github.com/openkedge/pdds",
-   "source": "GitHub",
-   "resume": "Reference runtime, assurance control planes, and verification benchmarks for Post-Deterministic Distributed Systems (PDDS) with autonomous AI agents.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-12-16T04:28:22Z",
    "statut": "candidat"
   }
  ],
