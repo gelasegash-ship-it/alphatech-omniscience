@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-29T16:51:41Z",
+ "maj": "2026-12-29T17:57:06Z",
  "scans": [
-  {
-   "ts": "2026-11-30T21:24:37Z",
-   "examines": 40,
-   "retenus": 15,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-12-01T05:17:21Z",
    "examines": 60,
@@ -1306,6 +1296,17 @@
    "ts": "2026-12-29T16:51:41Z",
    "examines": 60,
    "retenus": 24,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-29T17:57:06Z",
+   "examines": 60,
+   "retenus": 26,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2898,6 +2899,27 @@
     "memory"
    ],
    "vu": "2026-12-29T16:51:41Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "fd9d486f1aef8259",
+   "titre": "Tusharparihar05/swarmsec",
+   "url": "https://github.com/Tusharparihar05/swarmsec",
+   "source": "GitHub",
+   "resume": "Autonomous multi-agent cloud security system using LLM-based reasoning, Neo4j graph topology, and Docker sandbox verifications.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "reasoning",
+    "security",
+    "sandbox"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "sandbox"
+   ],
+   "vu": "2026-12-29T17:57:06Z",
    "statut": "candidat"
   },
   {
@@ -5392,26 +5414,6 @@
    "adoptable_localement": true,
    "mots_adoptables": [
     "workflow"
-   ],
-   "vu": "2026-12-15T09:01:08Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "dd1c43bdbe77479b",
-   "titre": "fasrun/fasrun",
-   "url": "https://github.com/fasrun/fasrun",
-   "source": "GitHub",
-   "resume": "Spec-driven control plane and runtime guardrails for autonomous AI agents. 帆驭 (Fasrun).",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "guardrail"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "guardrail"
    ],
    "vu": "2026-12-15T09:01:08Z",
    "statut": "candidat"
