@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-29T23:32:33Z",
+ "maj": "2026-12-30T03:07:34Z",
  "scans": [
-  {
-   "ts": "2026-12-02T00:05:58Z",
-   "examines": 35,
-   "retenus": 11,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-12-02T08:58:02Z",
    "examines": 35,
@@ -1307,6 +1297,17 @@
    "ts": "2026-12-29T23:32:33Z",
    "examines": 60,
    "retenus": 26,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2026-12-30T03:07:34Z",
+   "examines": 60,
+   "retenus": 23,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -2920,6 +2921,29 @@
     "sandbox"
    ],
    "vu": "2026-12-29T17:57:06Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "5d47cb84727105fe",
+   "titre": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "url": "http://arxiv.org/abs/2612.45911v1",
+   "source": "arXiv",
+   "resume": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "memory",
+    "evaluation",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "evaluation",
+    "rag",
+    "memory"
+   ],
+   "vu": "2026-12-30T03:07:34Z",
    "statut": "candidat"
   },
   {
@@ -5396,26 +5420,6 @@
     "benchmark"
    ],
    "vu": "2026-12-14T22:31:05Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "6c8f4d9882569a06",
-   "titre": "aegi-intelligence/aegi-integrations",
-   "url": "https://github.com/aegi-intelligence/aegi-integrations",
-   "source": "GitHub",
-   "resume": "Data integrity and pre-execution validation for AI agents, autonomous systems and automated workflows.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow"
-   ],
-   "vu": "2026-12-15T09:01:08Z",
    "statut": "candidat"
   }
  ],
