@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-30T14:20:14Z",
+ "maj": "2026-12-30T18:17:18Z",
  "scans": [
-  {
-   "ts": "2026-12-03T21:15:42Z",
-   "examines": 35,
-   "retenus": 15,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-12-04T07:53:02Z",
    "examines": 35,
@@ -1314,6 +1304,17 @@
     "GitHub",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-30T18:17:18Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1619,6 +1620,30 @@
     "memory"
    ],
    "vu": "2026-12-30T14:20:14Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "c9bd44f5f49806d8",
+   "titre": "sahilsan95/autonomous-it-incident-intelligence",
+   "url": "https://github.com/sahilsan95/autonomous-it-incident-intelligence",
+   "source": "GitHub",
+   "resume": "Agentic AIOps platform featuring multi-agent LangGraph orchestration, Advanced RAG, MCP, persistent memory, self-correcting reasoning, and human-in-the-loop remediation planning.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "reasoning",
+    "rag",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-30T18:17:18Z",
    "statut": "candidat"
   },
   {
@@ -2990,6 +3015,25 @@
     "memory"
    ],
    "vu": "2026-12-30T03:07:34Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "03d5a46532d54b20",
+   "titre": "RobinaMirbahar/gemma4-dev-agent",
+   "url": "https://github.com/RobinaMirbahar/gemma4-dev-agent",
+   "source": "GitHub",
+   "resume": "Quantized reasoning and context-efficient autonomous software engineering agents built on open-weights Gemma 4 (31B & E4B) for consumer GPUs",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "context",
+    "reasoning"
+   ],
+   "adoptable_localement": false,
+   "mots_adoptables": [],
+   "vu": "2026-12-30T18:17:18Z",
    "statut": "candidat"
   },
   {
@@ -5387,44 +5431,6 @@
     "evaluation"
    ],
    "vu": "2026-12-14T05:02:02Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "ed24316d4eba5427",
-   "titre": "jmoral4/ProjectCharis",
-   "url": "https://github.com/jmoral4/ProjectCharis",
-   "source": "GitHub",
-   "resume": "Charis is a local-first, always-on AI agent architecture combining open-weight models, persistent memory, voice interaction, robotics, and selective frontier AI escalation. Built around zero-trust security, isolated execution, and explicit ",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "memory",
-    "security"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "memory"
-   ],
-   "vu": "2026-12-14T05:02:02Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "cc353f69d349c1eb",
-   "titre": "MullaMahammadasad/AgentBridge",
-   "url": "https://github.com/MullaMahammadasad/AgentBridge",
-   "source": "GitHub",
-   "resume": "AgentBridge is an AI-native task execution and commerce platform that converts human-oriented websites into structured JSON/CSV data for autonomous AI agents.  It combines a JSON browser, Llama 3 reasoning, Playwright automation, vendor scr",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "reasoning"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-14T11:55:29Z",
    "statut": "candidat"
   }
  ],
