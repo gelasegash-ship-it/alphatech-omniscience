@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-30T18:17:18Z",
+ "maj": "2026-12-30T21:18:59Z",
  "scans": [
-  {
-   "ts": "2026-12-04T07:53:02Z",
-   "examines": 35,
-   "retenus": 13,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-12-04T16:57:53Z",
    "examines": 60,
@@ -1315,6 +1305,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-30T21:18:59Z",
+   "examines": 60,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1644,6 +1645,31 @@
     "memory"
    ],
    "vu": "2026-12-30T18:17:18Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "4a945036b000da2d",
+   "titre": "frankalcantara/Arestrix",
+   "url": "https://github.com/frankalcantara/Arestrix",
+   "source": "GitHub",
+   "resume": "Arestrix is an AI Agent Operating System that provides a visual environment for building, coordinating, and running autonomous and multi-agent applications. It combines workflow orchestration, episodic memory, real-time observability, and L",
+   "score": 6,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "orchestration",
+    "workflow",
+    "observability"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "observability",
+    "workflow",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-30T21:18:59Z",
    "statut": "candidat"
   },
   {
@@ -3034,6 +3060,27 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-30T18:17:18Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "a908f4b12513b6b2",
+   "titre": "dchrnv/axmg",
+   "url": "https://github.com/dchrnv/axmg",
+   "source": "GitHub",
+   "resume": "Deterministic Merkle DAG associative memory engine with Model Context Protocol (MCP) for local LLMs and autonomous agents.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "context"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2026-12-30T21:18:59Z",
    "statut": "candidat"
   },
   {
@@ -5389,48 +5436,6 @@
    "adoptable_localement": false,
    "mots_adoptables": [],
    "vu": "2026-12-13T13:22:54Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "70851df2341cd7c6",
-   "titre": "igorakymenko-create/FlowScout",
-   "url": "https://github.com/igorakymenko-create/FlowScout",
-   "source": "GitHub",
-   "resume": "Autonomous QA agent for web apps. Crawls with Playwright, discovers real user flows, and matches them against your test-case export (TestRail, Zephyr, Xray, CSV) to find coverage gaps. Handles multi-actor scenarios, payment sandboxes and pa",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "rag",
-    "sandbox"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "rag",
-    "sandbox"
-   ],
-   "vu": "2026-12-13T23:57:20Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "b72c9900c0273bb3",
-   "titre": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-   "url": "http://arxiv.org/abs/2612.19026v1",
-   "source": "arXiv",
-   "resume": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accuratel",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "evaluation",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark",
-    "evaluation"
-   ],
-   "vu": "2026-12-14T05:02:02Z",
    "statut": "candidat"
   }
  ],
