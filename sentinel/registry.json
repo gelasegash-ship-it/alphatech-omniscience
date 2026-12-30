@@ -1,16 +1,6 @@
 {
- "maj": "2026-12-30T03:07:34Z",
+ "maj": "2026-12-30T06:14:34Z",
  "scans": [
-  {
-   "ts": "2026-12-02T08:58:02Z",
-   "examines": 35,
-   "retenus": 12,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News"
-   ]
-  },
   {
    "ts": "2026-12-02T21:47:48Z",
    "examines": 60,
@@ -1314,6 +1304,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-30T06:14:34Z",
+   "examines": 60,
+   "retenus": 20,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1573,6 +1574,29 @@
     "inference"
    ],
    "vu": "2026-12-20T22:55:53Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "3191f0d8b6ade148",
+   "titre": "abhijitbathe1989-svg/advanced-ai-agents-autopilots-factory-",
+   "url": "https://github.com/abhijitbathe1989-svg/advanced-ai-agents-autopilots-factory-",
+   "source": "GitHub",
+   "resume": "advanced-ai-agents-autopilots-factory Description An autonomous multimodal multi-agent AI software development factory with code generation, debugging, testing, orchestration and deployment workflows.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "orchestration",
+    "workflow",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "orchestration"
+   ],
+   "vu": "2026-12-30T06:14:34Z",
    "statut": "candidat"
   },
   {
@@ -5400,26 +5424,6 @@
     "orchestration"
    ],
    "vu": "2026-12-14T11:55:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "93e962be38fed9ed",
-   "titre": "Gridactionbench/gridactionbench",
-   "url": "https://github.com/Gridactionbench/gridactionbench",
-   "source": "GitHub",
-   "resume": "Open benchmark for evaluating the reliability boundaries of autonomous AI agents in dynamic energy systems.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "benchmark"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "benchmark"
-   ],
-   "vu": "2026-12-14T22:31:05Z",
    "statut": "candidat"
   }
  ],
