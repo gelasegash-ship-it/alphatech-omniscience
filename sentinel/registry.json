@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-30T10:59:25Z",
+ "maj": "2026-12-30T14:20:14Z",
  "scans": [
-  {
-   "ts": "2026-12-03T11:30:27Z",
-   "examines": 60,
-   "retenus": 21,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-12-03T21:15:42Z",
    "examines": 35,
@@ -1315,6 +1304,16 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-30T14:20:14Z",
+   "examines": 40,
+   "retenus": 21,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1597,6 +1596,29 @@
     "orchestration"
    ],
    "vu": "2026-12-30T06:14:34Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "455256611512ad70",
+   "titre": "ayush-barot/Nox.AI",
+   "url": "https://github.com/ayush-barot/Nox.AI",
+   "source": "GitHub",
+   "resume": "Nox — An advanced AI assistant platform featuring intelligent conversations, autonomous agents, deep research, persistent memory, multimodal tools and productivity workflows.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "memory",
+    "workflow",
+    "multimodal"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "workflow",
+    "memory"
+   ],
+   "vu": "2026-12-30T14:20:14Z",
    "statut": "candidat"
   },
   {
@@ -5402,27 +5424,6 @@
    ],
    "adoptable_localement": false,
    "mots_adoptables": [],
-   "vu": "2026-12-14T11:55:29Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "e0c9c41f906f6ec5",
-   "titre": "maykil003/codex-agent-orchestrator",
-   "url": "https://github.com/maykil003/codex-agent-orchestrator",
-   "source": "GitHub",
-   "resume": "Open-source agent orchestration framework for Codex, designed for autonomous task execution, persistent workflows, task queues, heartbeat monitoring, automatic error recovery, and intelligent resource management.",
-   "score": 4,
-   "mots": [
-    "agent",
-    "autonomous",
-    "orchestration",
-    "workflow"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "workflow",
-    "orchestration"
-   ],
    "vu": "2026-12-14T11:55:29Z",
    "statut": "candidat"
   }
