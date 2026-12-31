@@ -1,17 +1,6 @@
 {
- "maj": "2026-12-31T02:38:28Z",
+ "maj": "2026-12-31T10:47:03Z",
  "scans": [
-  {
-   "ts": "2026-12-04T23:53:19Z",
-   "examines": 60,
-   "retenus": 17,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-12-05T07:40:01Z",
    "examines": 60,
@@ -1316,6 +1305,17 @@
     "Hacker News",
     "arXiv"
    ]
+  },
+  {
+   "ts": "2026-12-31T10:47:03Z",
+   "examines": 60,
+   "retenus": 19,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
   }
  ],
  "capacites": [
@@ -1670,6 +1670,30 @@
     "memory"
    ],
    "vu": "2026-12-30T21:18:59Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "390f071a58b7ff28",
+   "titre": "Nexora-Apparel/AETHER",
+   "url": "https://github.com/Nexora-Apparel/AETHER",
+   "source": "GitHub",
+   "resume": "A next-generation autonomous personal AI agent featuring advanced reasoning, multi-agent orchestration, persistent memory, autonomous coding, browser automation, secure private storage, and self-correcting task execution.",
+   "score": 6,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "reasoning",
+    "rag",
+    "orchestration"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "rag",
+    "orchestration",
+    "memory"
+   ],
+   "vu": "2026-12-31T10:47:03Z",
    "statut": "candidat"
   },
   {
@@ -5418,24 +5442,6 @@
     "sandbox"
    ],
    "vu": "2026-12-13T08:01:01Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "a9910425a5458e2d",
-   "titre": "future-agi/omega",
-   "url": "https://github.com/future-agi/omega",
-   "source": "GitHub",
-   "resume": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "self-improv"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-13T13:22:54Z",
    "statut": "candidat"
   }
  ],
