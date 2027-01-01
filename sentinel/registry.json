@@ -1,17 +1,6 @@
 {
- "maj": "2027-01-01T00:29:24Z",
+ "maj": "2027-01-01T08:12:43Z",
  "scans": [
-  {
-   "ts": "2026-12-05T23:14:50Z",
-   "examines": 60,
-   "retenus": 19,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-12-06T03:57:21Z",
    "examines": 60,
@@ -1310,6 +1299,17 @@
    "ts": "2027-01-01T00:29:24Z",
    "examines": 60,
    "retenus": 18,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2027-01-01T08:12:43Z",
+   "examines": 60,
+   "retenus": 24,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3130,6 +3130,48 @@
     "memory"
    ],
    "vu": "2026-12-30T21:18:59Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "08c90d2316101d3e",
+   "titre": "3bo0d7/agency-init",
+   "url": "https://github.com/3bo0d7/agency-init",
+   "source": "GitHub",
+   "resume": "OpenCode skill that scaffolds an autonomous research & marketing agency on any project: orchestrator + researcher/strategist/reviewer subagents, a 4-file memory core, scorecard, task contracts, capability registry, and eval-gated self-impro",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "self-improv",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2027-01-01T08:12:43Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "3d8c04b23bacdf4c",
+   "titre": "bhodgens/meept",
+   "url": "https://github.com/bhodgens/meept",
+   "source": "GitHub",
+   "resume": "Autonomous agentic platform for software development and other activities. Specialist agents, constitution-bound AI Employees, evidence-based execution, multi-transport RPC/HTTP/WebSocket, 5-tier memory, full self-improvement cycle. CLI + T",
+   "score": 5,
+   "mots": [
+    "agent",
+    "agents",
+    "autonomous",
+    "self-improv",
+    "memory"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "memory"
+   ],
+   "vu": "2027-01-01T08:12:43Z",
    "statut": "candidat"
   },
   {
@@ -5407,44 +5449,6 @@
    "adoptable_localement": true,
    "mots_adoptables": [
     "guardrail"
-   ],
-   "vu": "2026-12-13T08:01:01Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "89e4b9d8191b7c3d",
-   "titre": "jh-infosec/Shadowfax",
-   "url": "https://github.com/jh-infosec/Shadowfax",
-   "source": "GitHub",
-   "resume": "A security operations platform that treats autonomous AI agents as first-class identities. It gives you visibility, investigation and explainability over what agents actually do, with a rule-based detection engine, policy management, risk s",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-13T08:01:01Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "864a54158240f702",
-   "titre": "MatrixFounder/Universal-skills",
-   "url": "https://github.com/MatrixFounder/Universal-skills",
-   "source": "GitHub",
-   "resume": "Collection of high-leverage \"Meta-Skills\" designed to upgrade AI Agents from simple chat bots to autonomous engineers",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "rag"
-   ],
-   "adoptable_localement": true,
-   "mots_adoptables": [
-    "rag"
    ],
    "vu": "2026-12-13T08:01:01Z",
    "statut": "candidat"
