@@ -1,17 +1,6 @@
 {
- "maj": "2027-01-02T02:58:38Z",
+ "maj": "2027-01-02T03:26:40Z",
  "scans": [
-  {
-   "ts": "2026-12-06T21:51:15Z",
-   "examines": 60,
-   "retenus": 17,
-   "total_registre": 200,
-   "sources": [
-    "GitHub",
-    "Hacker News",
-    "arXiv"
-   ]
-  },
   {
    "ts": "2026-12-07T03:27:00Z",
    "examines": 60,
@@ -1310,6 +1299,17 @@
    "ts": "2027-01-02T02:58:38Z",
    "examines": 60,
    "retenus": 24,
+   "total_registre": 200,
+   "sources": [
+    "GitHub",
+    "Hacker News",
+    "arXiv"
+   ]
+  },
+  {
+   "ts": "2027-01-02T03:26:40Z",
+   "examines": 60,
+   "retenus": 25,
    "total_registre": 200,
    "sources": [
     "GitHub",
@@ -3218,6 +3218,29 @@
     "sandbox"
    ],
    "vu": "2027-01-01T16:39:51Z",
+   "statut": "candidat"
+  },
+  {
+   "empreinte": "5f7bfffe32ce0cbf",
+   "titre": "lgcorzo/R2R-Application",
+   "url": "https://github.com/lgcorzo/R2R-Application",
+   "source": "GitHub",
+   "resume": "Dark Gravity Storage & RAG UI: Full-stack dashboard for inspecting autonomous RAG retrieval pipelines, documents, and agent semantic memory.",
+   "score": 5,
+   "mots": [
+    "agent",
+    "autonomous",
+    "memory",
+    "retrieval",
+    "rag"
+   ],
+   "adoptable_localement": true,
+   "mots_adoptables": [
+    "retrieval",
+    "rag",
+    "memory"
+   ],
+   "vu": "2027-01-02T03:26:40Z",
    "statut": "candidat"
   },
   {
@@ -5439,24 +5462,6 @@
     "workflow"
    ],
    "vu": "2026-12-12T07:41:51Z",
-   "statut": "candidat"
-  },
-  {
-   "empreinte": "d9be18295e41bccd",
-   "titre": "Srujana2127/AI-Security-Gateway",
-   "url": "https://github.com/Srujana2127/AI-Security-Gateway",
-   "source": "GitHub",
-   "resume": "Security Gateway for Autonomous AI Agents using Prompt Control-Flow Integrity and Honeypot-Based Threat Deception",
-   "score": 4,
-   "mots": [
-    "agent",
-    "agents",
-    "autonomous",
-    "security"
-   ],
-   "adoptable_localement": false,
-   "mots_adoptables": [],
-   "vu": "2026-12-12T19:05:04Z",
    "statut": "candidat"
   }
  ],
